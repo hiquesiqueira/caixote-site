@@ -855,19 +855,16 @@ a.card{text-decoration:none;color:inherit}
 a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--link)}
 
 /* depoimentos */
-.deps{background:#000;padding:clamp(70px,9vw,130px) 0}
-.deps .dhead{text-align:center}
-.deps h2.disp{margin:0 auto}
-.dcar{position:relative;max-width:900px;margin:clamp(40px,5vw,64px) auto 0}
-.dvp{overflow:hidden;border-radius:28px}
+.dcar{position:relative;max-width:900px;margin:clamp(48px,6vw,80px) auto 0;padding-top:clamp(36px,4vw,56px);border-top:1px solid var(--line)}
+.dvp{overflow:hidden}
 .dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
-.dslide{flex:0 0 100%;min-width:0;background:var(--bg2);padding:clamp(34px,5vw,64px) clamp(24px,5vw,72px) clamp(30px,4vw,48px);text-align:center;display:flex;flex-direction:column;align-items:center}
+.dslide{flex:0 0 100%;min-width:0;background:transparent;padding:0 clamp(8px,4vw,56px);text-align:center;display:flex;flex-direction:column;align-items:center}
 .dslide blockquote{margin:0}
-.dslide blockquote p{font-size:clamp(22px,2.6vw,34px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink);max-width:30ch;margin:0 auto}
+.dslide blockquote p{font-size:clamp(20px,2.2vw,28px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink);max-width:30ch;margin:0 auto}
 .dslide blockquote p::before{content:"\201C"}.dslide blockquote p::after{content:"\201D"}
 .dslide .dsob{margin-top:14px;font-size:15px;color:var(--gold)}
 .dslide figcaption{margin-top:clamp(24px,3vw,34px);display:flex;align-items:center;gap:16px;text-align:left}
-.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--bg2),0 0 0 3px rgba(43,184,230,.55)}
+.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px #000,0 0 0 3px rgba(43,184,230,.55)}
 .dslide figcaption b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
 .dslide figcaption span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
 .dctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
@@ -944,15 +941,6 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
   <blockquote class="quote rv">
    <p>“Um projeto deu certo quando a pessoa tira os óculos e passa a enxergar o mundo aqui fora de outro jeito.”</p>
   </blockquote>
- </div>
-</section>
-
-<section class="deps" id="depoimentos" aria-label="Depoimentos">
- <div class="wrap">
-  <div class="dhead">
-   <div class="kick rv">Depoimentos</div>
-   <h2 class="disp rv">Quem viu, sentiu.</h2>
-  </div>
   <div class="dcar rv" aria-roledescription="carrossel" aria-label="Depoimentos do público">
    <div class="dvp"><div class="dtrack" aria-live="off">
    <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
@@ -964,7 +952,6 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
   </div>
  </div>
 </section>
-
 <section class="what" id="fazemos">
  <div class="wrap">
   <div class="kick rv">O que fazemos</div>
