@@ -471,7 +471,7 @@ nav ul a:hover{color:#fff}
 .q3sec{background:#000;overflow-x:clip;padding:clamp(40px,5vw,72px) 0 clamp(20px,3vw,40px)}.q3sec .q3{position:relative;width:min(680px,84%);margin:0 auto;pointer-events:none}
 .q3sec .q3 .vrf-in{animation:vrfloat 6.5s ease-in-out infinite alternate}
 .what{overflow-x:clip}
-.q3sec .q3 img{display:block;width:100%;height:auto;transform-origin:50% 50%;will-change:transform;filter:drop-shadow(0 40px 60px rgba(43,184,230,.18))}
+.q3sec .q3 img{display:block;width:100%;height:auto;transform-origin:50% 50%;will-change:transform;}
 .q3sec .q3 figcaption{text-align:center;font-size:12px;color:var(--dim);margin-top:-6px}
 .q3sec .q3 figcaption a{color:inherit;text-underline-offset:3px}
 .what .kick,.what h2{text-align:center;margin-left:auto;margin-right:auto}
@@ -927,6 +927,12 @@ section{padding:clamp(64px,7.5vw,112px) 0}
 .aclip .outlets{flex:1;min-width:0;margin:0!important;padding:0!important;border:0!important;background:none!important}
 .aclip .more{margin:0!important;flex:none;white-space:nowrap}
 @media (max-width:760px){.aclip{flex-direction:column;align-items:stretch;text-align:center;gap:16px}.aclip .more{align-self:center}}
+
+/* Catálogo destacado com a superfície do design system */
+.films{background:var(--bg2)}
+.films::before,.films::after{display:none}
+.films .chip:not([aria-pressed="true"]){background:#2a2a2d}
+.films .chip:not([aria-pressed="true"]):hover{background:#36363a}
 </style>
 </head>
 <body>
