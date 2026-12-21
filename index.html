@@ -920,6 +920,13 @@ section{padding:clamp(64px,7.5vw,112px) 0}
 
 /* blog em uma coluna, só títulos */
 .posts .plist{grid-template-columns:minmax(0,1fr)!important;max-width:820px;gap:8px}
+
+/* Na mídia como banner horizontal */
+.aclip{display:flex;align-items:center;gap:clamp(20px,3vw,40px);background:var(--bg2);border-radius:28px;padding:clamp(20px,2.4vw,28px) clamp(22px,3vw,40px)}
+.aclip>.kick{margin:0!important;flex:none;white-space:nowrap}
+.aclip .outlets{flex:1;min-width:0;margin:0!important;padding:0!important;border:0!important;background:none!important}
+.aclip .more{margin:0!important;flex:none;white-space:nowrap}
+@media (max-width:760px){.aclip{flex-direction:column;align-items:stretch;text-align:center;gap:16px}.aclip .more{align-self:center}}
 </style>
 </head>
 <body>
