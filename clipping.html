@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<script>
+(function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+var top=function(){var d=document.documentElement,b=d.style.scrollBehavior;d.style.scrollBehavior='auto';window.scrollTo(0,0);d.scrollTop=0;if(document.body)document.body.scrollTop=0;d.style.scrollBehavior=b};
+top();document.addEventListener('DOMContentLoaded',top);
+addEventListener('load',function(){top();setTimeout(top,60);setTimeout(top,300)});
+addEventListener('pageshow',function(){top()});
+if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}})();
+</script>
+<meta charset="utf-8">
+<title>Clipping · Caixote Histórias Imersivas</title>
+<meta name="claude:search" content="Apresentação publicitária de um estúdio brasiliense de cinema em realidade virtual, em fundo preto e visual limpo inspirado nas páginas Pro da Apple: abertura com foto real, quem somos, o que fazemos com um Quest 3 real e ícones abstratos, presença, narrativa e empatia, panorama 360° que gira com a rolagem num quadro próprio, portfólio filtrável com imagem e texto separados, laurels dos prêmios, exibição e circulação com a Ilha VR Autônoma, clipping, parceiros, direção e contato.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0d;--bg2:#141317;--bg3:#1c1b20;--ink:#eaf5fa;--mute:#a19d96;--dim:#6f6b66;--line:rgba(234,245,250,.14);--w:1320px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 100;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{width:min(var(--w),calc(100% - 48px));margin:0 auto}
+.disp{font-variation-settings:"wdth" 68;font-weight:800;letter-spacing:-.01em;line-height:.92;text-transform:uppercase}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;text-transform:none;letter-spacing:0}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.5;color:var(--ink);max-width:40ch}
+.muted{color:var(--mute)}
+h2.disp{font-size:clamp(44px,7.4vw,112px)}
+section{padding:clamp(80px,11vw,150px) 0;position:relative}
+body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;opacity:.09;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.what,.awards,.partners,.press,.circ,.films{isolation:isolate;overflow:clip}
+.what::before,.awards::before,.partners::before,.press::before,.films::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/topo.svg) center/cover no-repeat;opacity:.13}
+.awards::before{opacity:.1;transform:scaleX(-1)}
+.partners::before{opacity:.2;background-position:right bottom}
+.films::before{opacity:.07}
+.what::after,.press::after,.circ::after,.films::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(60% 50% at 85% 10%,rgba(24,180,226,.12),transparent 70%),radial-gradient(50% 45% at 5% 95%,rgba(120,150,190,.10),transparent 70%)}
+.circ::after{background:radial-gradient(55% 45% at 10% 5%,rgba(24,180,226,.11),transparent 70%),radial-gradient(50% 45% at 95% 90%,rgba(120,150,190,.10),transparent 70%)}
+.amb{position:absolute;inset:-12% 0;z-index:-2;pointer-events:none;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.amb img{width:100%;height:100%;object-fit:cover;opacity:.42;filter:saturate(.8)}
+.amb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(11,11,13,.82) 38%,rgba(11,11,13,.35) 100%),linear-gradient(180deg,var(--bg) 0%,rgba(11,11,13,0) 25%,rgba(11,11,13,0) 70%,var(--bg) 100%)}
+.about{isolation:isolate;overflow:clip}
+.kick{font-size:15px;color:var(--mute);margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.kick::before{content:"";width:28px;height:1px;background:var(--mute)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .35s,backdrop-filter .35s}
+nav.solid{background:rgba(8,8,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+nav .logo img{height:26px;width:auto}
+nav ul{display:flex;gap:6px;list-style:none}
+nav ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;text-decoration:none;font-size:15px;color:var(--mute);transition:color .2s}
+nav ul a:hover{color:var(--ink)}
+@media (max-width:860px){nav ul li:not(.keep){display:none}}
+
+/* hero */
+.hero{height:100svh;min-height:620px;padding:0;display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:-6% 0;z-index:-2;will-change:transform}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 35%;transform:scale(1.08);animation:kb 22s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,.55) 0%,rgba(8,8,10,.1) 30%,rgba(8,8,10,.55) 62%,var(--bg) 100%),linear-gradient(90deg,rgba(8,8,10,.75) 0%,rgba(8,8,10,0) 60%)}
+.hero .wrap{padding-bottom:clamp(48px,8vh,96px);will-change:transform,opacity}
+.hero h1{font-size:clamp(58px,11.5vw,184px);max-width:11ch}
+.hero h1 .serif{font-size:.9em;display:block;font-style:italic;text-transform:none;letter-spacing:-.01em;line-height:1}
+.hero p{margin-top:26px;max-width:46ch;font-size:clamp(17px,1.6vw,21px);color:#ddd9d2}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--ink);transition:transform .2s,background .2s,color .2s;cursor:pointer;font-family:inherit}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:rgba(234,245,250,.45)}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost:hover{border-color:var(--ink)}
+.btn svg{width:14px;height:14px;fill:currentColor}
+.cap{position:absolute;right:24px;bottom:22px;font-size:12px;color:rgba(234,245,250,.55);max-width:30ch;text-align:right}
+
+/* stats */
+.stats{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.stat b .pre{display:block;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:.36em;letter-spacing:0;color:var(--gold);line-height:1;margin-bottom:4px;font-variation-settings:normal;text-transform:none}
+.stat{padding:34px 22px 30px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(40px,4.6vw,68px);line-height:1}
+.stat span{display:block;margin-top:10px;font-size:14px;color:var(--mute);line-height:1.4}
+@media (max-width:900px){.stats .wrap{grid-template-columns:repeat(3,1fr)}.stat{border-left:0;padding-left:0;border-top:1px solid var(--line)}.stat:nth-child(-n+2){border-top:0}}
+
+/* about */
+.about .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:end}
+.about .grid p+p{margin-top:18px}
+.quote{margin-top:clamp(70px,9vw,120px);border-top:1px solid var(--line);padding-top:40px}
+.quote p{font-family:"Instrument Serif",Georgia,serif;font-size:clamp(34px,4.8vw,72px);line-height:1.05;letter-spacing:-.01em;max-width:22ch}
+.quote cite{display:block;margin-top:22px;font-style:normal;color:var(--mute);font-size:15px}
+@media (max-width:900px){.about .grid{grid-template-columns:1fr}}
+
+/* what */
+.what{background:var(--bg2)}
+.cols{background:rgba(234,245,250,.14)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);margin-top:56px;border:1px solid var(--line)}
+.col{background:rgba(20,19,23,.78);backdrop-filter:blur(6px);padding:36px 30px 40px;min-height:260px;display:flex;flex-direction:column}
+.col .ico{width:72px;height:72px;margin-bottom:26px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .5s}
+.col:hover .ico{transform:translateY(-4px) rotate(-4deg)}
+.col h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:34px;text-transform:uppercase;line-height:1}
+.col p{margin-top:auto;padding-top:40px;color:#cfcbc4}
+@media (max-width:900px){.cols{grid-template-columns:1fr}.col{min-height:0}}
+
+/* how */
+.how{padding-bottom:0}
+.pillars{margin-top:56px}
+.pillar{position:sticky;top:0;height:100svh;min-height:520px;overflow:hidden;display:flex;align-items:flex-end;isolation:isolate;border-top:1px solid var(--line);background:var(--bg)}
+.pillar.rv{opacity:1;transform:none}
+.pillar .wrap{transition:opacity 1s,transform 1s cubic-bezier(.2,.7,.2,1);opacity:0;transform:translateY(40px)}
+.pillar.in .wrap{opacity:1;transform:none}
+.pillar .num{position:absolute;top:96px;right:clamp(20px,4vw,56px);font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(20px,2vw,26px);color:var(--mute)}
+.pillar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.pillar.in img{transform:scale(1)}
+.pillar .ill{position:absolute;inset:-12% 0;width:100%;height:124%;z-index:-2;display:block;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.ill .spin{transform-box:view-box;transform-origin:1120px 450px;animation:spin 120s linear infinite}
+.ill .pulse{transform-box:fill-box;transform-origin:center;animation:pulse 4s ease-out infinite}
+.ill .pulse2{animation:breathe 5s ease-in-out infinite}
+.ill .draw{stroke-dasharray:2400;stroke-dashoffset:2400}
+.pillar.in .ill .draw{animation:draw 3.2s cubic-bezier(.3,.6,.2,1) .2s forwards}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{transform:scale(.6);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+@keyframes breathe{0%,100%{fill-opacity:.12}50%{fill-opacity:.3}}
+@keyframes draw{to{stroke-dashoffset:0}}
+.pillar::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,8,10,.86) 0%,rgba(8,8,10,.35) 55%,rgba(8,8,10,.05) 100%)}
+.pillar .wrap{padding-bottom:clamp(40px,7vw,80px)}
+.pillar h3{font-size:clamp(70px,14vw,220px)}
+.pillar p{max-width:38ch;font-size:clamp(17px,1.6vw,21px);margin-top:14px;color:#e2ded7}
+.pillar small{position:absolute;right:20px;bottom:16px;font-size:12px;color:rgba(234,245,250,.5)}
+.motto{padding:clamp(70px,9vw,120px) 0;text-align:center}
+.motto p{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:clamp(40px,6vw,88px);line-height:1}
+
+/* genres marquee */
+.marq{padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;white-space:nowrap}
+.marq .track{display:inline-flex;gap:0;animation:mq 46s linear infinite}
+.marq span{font-variation-settings:"wdth" 66;font-weight:800;font-size:clamp(34px,5vw,64px);text-transform:uppercase;padding:0 .45em;line-height:1.05}
+.marq span:nth-child(even){font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-style:italic;text-transform:none;color:var(--mute)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.genres-note{margin-top:18px;color:var(--mute);font-size:15px}
+
+/* films */
+.films .head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);font:inherit;font-size:15px;cursor:pointer;transition:all .2s}
+.chip:hover{color:var(--ink);border-color:rgba(234,245,250,.4)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#list{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+#list li[hidden]{display:none}
+.card{position:relative;display:block;width:100%;aspect-ratio:3/4;overflow:hidden;border:0;padding:0;background:var(--bg3);color:var(--ink);cursor:pointer;text-align:left;font:inherit;border-radius:4px;isolation:isolate}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s cubic-bezier(.2,.7,.2,1),filter .5s;filter:saturate(.92)}
+.card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,0) 35%,rgba(8,8,10,.92) 100%)}
+.card:hover img,.card:focus-visible img{transform:scale(1.05);filter:saturate(1.05)}
+.card .txt{position:absolute;left:18px;right:18px;bottom:18px}
+.card .yr{font-size:13px;color:rgba(234,245,250,.7)}
+.card h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(22px,2vw,28px);line-height:1;text-transform:uppercase;margin-top:6px}
+.card .g{font-size:14px;color:rgba(234,245,250,.75);margin-top:8px}
+.card .badge{position:absolute;top:14px;left:14px;font-size:12px;padding:5px 10px;border-radius:999px;background:rgba(8,8,10,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(234,245,250,.2)}
+.card.type{background:radial-gradient(120% 90% at 20% 0%,#2a2a30 0%,#121215 60%,#0b0b0d 100%)}
+.card.type::after{background:none}
+.card.type .big{position:absolute;left:18px;right:18px;top:54px;font-variation-settings:"wdth" 62;font-weight:900;font-size:clamp(40px,4.2vw,64px);line-height:.86;text-transform:uppercase;color:rgba(234,245,250,.1);word-break:break-word}
+.card.type .ring{position:absolute;width:62%;aspect-ratio:1;right:-14%;top:16%;border:1px solid rgba(234,245,250,.16);border-radius:50%}
+.card.type .ring::before{content:"";position:absolute;inset:0;border:1px solid rgba(234,245,250,.12);border-radius:50%;transform:scaleY(.32)}
+.card.type .ring::after{content:"";position:absolute;inset:0;border:1px solid rgba(234,245,250,.12);border-radius:50%;transform:scaleX(.32)}
+@media (max-width:1100px){#list{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){#list{grid-template-columns:repeat(2,1fr);gap:12px}.card .txt{left:12px;right:12px;bottom:12px}}
+.note{margin-top:22px;font-size:14px;color:var(--dim)}
+
+/* dialog */
+dialog{border:0;padding:0;background:var(--bg2);color:var(--ink);width:min(880px,calc(100% - 24px));max-height:calc(100% - 32px);border-radius:6px;overflow:auto}
+dialog::backdrop{background:rgba(4,4,6,.86);backdrop-filter:blur(4px)}
+.dimg{position:relative;aspect-ratio:16/8;overflow:hidden;background:var(--bg3)}
+.dimg img{width:100%;height:100%;object-fit:cover}
+.dimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(17,17,20,0) 45%,var(--bg2) 100%)}
+.dbody{padding:0 clamp(22px,4vw,44px) 40px;margin-top:-56px;position:relative}
+.dbody h3{font-variation-settings:"wdth" 68;font-weight:800;font-size:clamp(38px,6vw,68px);line-height:.95;text-transform:uppercase}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:14px;color:var(--mute);font-size:15px}
+.dbody .syn{margin-top:22px;font-size:18px;max-width:60ch}
+.dbody h4{font-size:14px;color:var(--mute);font-weight:600;margin-top:28px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.dbody ul{list-style:none;margin-top:10px}
+.dbody li{padding:6px 0;color:#d9d5ce}
+.dlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.x{position:absolute;top:14px;right:14px;z-index:2;width:46px;height:46px;border-radius:50%;border:1px solid rgba(234,245,250,.3);background:rgba(8,8,10,.6);color:var(--ink);font-size:22px;cursor:pointer;display:grid;place-items:center}
+.ctx{margin-top:18px;padding-left:18px;border-left:2px solid var(--gold)}
+.ctx p{color:#cfcbc4;font-size:16px}
+.ctx p+p{margin-top:12px}
+.credit{font-size:12px;color:var(--dim);margin-top:24px}
+
+/* awards */
+.awards{background:var(--bg2)}
+.aw{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:start;margin-top:56px}
+.aw .poster{border-radius:4px;overflow:hidden;position:sticky;top:100px;aspect-ratio:900/1154}
+.aw .poster img{width:100%;height:118%;max-width:none;object-fit:cover;margin-top:-9%;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.aw .poster figcaption{position:absolute;left:14px;bottom:12px;font-size:12px;color:rgba(234,245,250,.75);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.laurels{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.lau{background:rgba(20,19,23,.85);padding:30px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
+.lau svg{width:150px;height:auto;margin-bottom:6px;fill:none;stroke:var(--ink);stroke-width:1.3}
+.lau b{font-variation-settings:"wdth" 70;font-weight:800;font-size:22px;text-transform:uppercase;line-height:1.05}
+.lau span{font-size:14px;color:var(--mute)}
+.lau em{font-style:normal;font-size:13px;color:var(--dim)}
+.sel{margin-top:30px;color:#cfcbc4}
+.sel b{color:var(--ink)}
+@media (max-width:900px){.aw{grid-template-columns:1fr}.aw .poster{position:static;max-width:360px}.laurels{grid-template-columns:1fr}}
+
+/* circulation */
+.circ .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:56px}
+.tile{position:relative;overflow:hidden;border-radius:4px;isolation:isolate;min-height:460px;display:flex;align-items:flex-end;background:var(--bg3)}
+.tile img{position:absolute;inset:-14% 0;width:100%;height:128%;max-width:none;object-fit:cover;z-index:-2;transform:translate3d(0,var(--py,0px),0);transition:filter .6s;will-change:transform}
+.tile:hover img{filter:brightness(1.08)}
+.tile::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,.05) 25%,rgba(8,8,10,.9) 100%)}
+.tile .in{padding:28px}
+.tile h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(28px,3vw,42px);text-transform:uppercase;line-height:.98}
+.tile p{margin-top:10px;color:#dedad3;max-width:46ch;font-size:16px}
+.tile ul{list-style:none;margin-top:12px}
+.tile li{font-size:15px;color:#dedad3;padding:4px 0;border-top:1px solid rgba(234,245,250,.16)}
+.tile small{position:absolute;top:14px;right:16px;font-size:12px;color:rgba(234,245,250,.6)}
+.t1{grid-column:span 7;min-height:620px}.t4{grid-column:span 5;min-height:620px}
+.station{grid-column:span 12;margin-bottom:0;display:grid;grid-template-columns:1.15fr .85fr;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--bg2)}
+.station .ph{position:relative;overflow:hidden;min-height:560px}
+.station .ph img{position:absolute;inset:-12% 0;width:100%;height:124%;max-width:none;object-fit:cover;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.station .ph small{position:absolute;left:16px;bottom:14px;font-size:12px;color:rgba(234,245,250,.75);text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.station .tx{padding:clamp(28px,4vw,52px);display:flex;flex-direction:column;justify-content:center}
+.station .badge{align-self:flex-start;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--bg);background:var(--gold);padding:7px 12px;border-radius:999px}
+.station h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(34px,4vw,58px);text-transform:uppercase;line-height:.95;margin-top:20px}
+.station h3 .serif{display:block;text-transform:none;font-weight:400;color:var(--gold)}
+.station p{margin-top:16px;color:#dedad3}
+.station ul{list-style:none;margin-top:20px;counter-reset:f}
+.station li{counter-increment:f;display:grid;grid-template-columns:34px 1fr;gap:8px;padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:#dedad3}
+.station li::before{content:counter(f,decimal-leading-zero);font-size:12px;color:var(--gold);padding-top:3px}
+.station .where{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.station .where div{border:1px solid var(--line);border-radius:4px;padding:14px 16px}
+.station .where b{display:block;font-size:15px}
+.station .where span{font-size:13px;color:var(--mute)}
+@media (max-width:900px){.station{grid-template-columns:1fr}.station .ph{min-height:380px}}
+.t5{grid-column:span 12;min-height:420px;justify-content:flex-end}
+.t5 .in{display:grid;grid-template-columns:1fr 1fr;gap:30px;width:100%;align-items:end}
+@media (max-width:900px){.t1,.t4,.t5{grid-column:1/-1;min-height:480px}.t5 .in{grid-template-columns:1fr}}
+
+
+/* scroll progress */
+.prog{position:fixed;left:0;top:0;height:2px;width:100%;z-index:30;background:linear-gradient(90deg,#18b4e2,var(--ink));transform-origin:0 50%;transform:scaleX(var(--p,0));pointer-events:none}
+
+/* VR.Zen em destaque */
+.spot{padding:0 0 clamp(80px,11vw,150px);background:var(--bg)}
+.pano{position:relative;height:clamp(440px,86svh,820px);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end}
+.pano img{position:absolute;top:-8%;left:0;height:116%;width:auto;max-width:none;z-index:-2;transform:translate3d(var(--px,0px),var(--py,0px),0);will-change:transform}
+.pano::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,8,10,.45) 0%,rgba(8,8,10,0) 30%,rgba(8,8,10,.25) 60%,var(--bg) 100%)}
+.pano .wrap{padding-bottom:clamp(30px,5vw,60px)}
+.pano h2{font-size:clamp(64px,13vw,210px);text-shadow:0 2px 40px rgba(8,8,10,.35)}
+.pano h2 .serif{display:block;font-size:.36em;font-style:italic;line-height:1.05;margin-top:.15em}
+.pano .tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(8,8,10,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(234,245,250,.25);margin-bottom:20px}
+.pano .tag i{width:7px;height:7px;border-radius:50%;background:#18b4e2;box-shadow:0 0 0 4px rgba(24,180,226,.25)}
+.pano .hint{position:absolute;right:24px;top:96px;font-size:12px;color:rgba(8,8,10,.75);background:rgba(234,245,250,.78);padding:6px 10px;border-radius:999px}
+.spot .grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,6vw,90px);margin-top:clamp(40px,5vw,70px);align-items:start}
+.spot .lead{max-width:44ch}
+.spot .who{margin-top:22px;color:var(--mute);max-width:52ch}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px}
+.kpis div{background:var(--bg);padding:22px 18px}
+.kpis b{display:block;font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(34px,3.6vw,52px);line-height:1}
+.kpis span{display:block;margin-top:8px;font-size:14px;color:var(--mute);line-height:1.35}
+.route{list-style:none;position:relative;padding-left:28px}
+.route::before{content:"";position:absolute;left:6px;top:52px;bottom:22px;width:1px;background:linear-gradient(180deg,#18b4e2,rgba(234,245,250,.15))}
+.route li{position:relative;padding:12px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:baseline}
+.route li::before{content:"";position:absolute;left:-26px;top:20px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid #18b4e2}
+.route .rh{display:block;border-bottom:0;padding-top:0}.route .rh::before{display:none}
+.route time{font-size:14px;color:var(--mute)}
+.route b{font-weight:600;font-size:17px}
+.route .h{display:block;font-size:14px;color:var(--mute);font-weight:400}
+.spot .cta{margin-top:30px}
+@media (max-width:900px){.spot .grid2{grid-template-columns:1fr}.pano .hint{display:none}}
+@media (max-width:520px){.route li{grid-template-columns:1fr;gap:2px}.kpis{grid-template-columns:1fr}}
+
+/* clipping */
+.outlets{display:flex;flex-wrap:wrap;align-items:center;gap:26px 46px;margin-top:44px;padding:30px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.outlets .lb{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-right:6px}
+.outlets img{width:auto;height:auto;max-height:42px;max-width:150px;opacity:.75;transition:opacity .3s}
+.outlets img:hover{opacity:1}
+.outlets{flex-wrap:nowrap}.omq{flex:1;min-width:0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}.otrack{display:inline-flex;align-items:center;gap:56px;padding-right:56px;white-space:nowrap;animation:mq 38s linear infinite}.otrack .odup{display:inline-flex;align-items:center;gap:56px}.otrack img{flex:none}.omq:hover .otrack{animation-play-state:paused}@media (prefers-reduced-motion:reduce){.otrack{animation:none;flex-wrap:wrap;white-space:normal}.otrack .odup{display:none}}
+.pstats{display:flex;gap:46px;margin-top:34px;flex-wrap:wrap}
+.pstats b{display:block;font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(40px,5vw,64px);line-height:1;color:var(--gold)}
+.pstats span{font-size:14px;color:var(--mute)}
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:44px}
+.fc{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:300px;padding:30px;border:1px solid var(--line);border-radius:4px;background:linear-gradient(160deg,var(--bg3),var(--bg2));text-decoration:none;overflow:hidden;isolation:isolate;transition:border-color .3s,transform .4s}
+.fc:hover{border-color:rgba(24,180,226,.55);transform:translateY(-4px)}
+.fc.big{grid-row:span 2;min-height:620px}
+.fc .ph{position:absolute;inset:0;z-index:-1;opacity:.28;transition:opacity .5s}
+.fc .ph img{width:100%;height:100%;object-fit:cover}
+.fc .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.2),rgba(8,8,10,.92) 75%)}
+.fc:hover .ph{opacity:.42}
+.fc .lg{height:auto;width:auto;max-height:46px;max-width:200px;align-self:flex-start}
+.fc .badge{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fc h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(26px,2.6vw,36px);line-height:1.08}
+.fc.big h3{font-size:clamp(34px,3.6vw,52px)}
+.fc .meta{margin-top:14px;font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:60px}
+.chips button{font:inherit;font-size:14px;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--mute);cursor:pointer;transition:all .2s}
+.chips button:hover{color:var(--ink);border-color:var(--mute)}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips em{font-style:normal;opacity:.6;margin-left:6px}
+.more{margin-top:26px}
+@media (max-width:900px){.feat{grid-template-columns:1fr}.fc.big{grid-row:auto;min-height:420px}}
+.clip .pj{display:block;font-size:12px;color:var(--gold);margin-top:4px}
+.clip{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.clip li{border-bottom:1px solid var(--line)}
+.clip a{display:grid;grid-template-columns:180px 1fr auto;gap:20px;align-items:center;padding:14px 0;text-decoration:none;transition:padding .3s}
+.clip a:hover{padding-left:12px}
+.clip .src{font-size:13px;color:var(--mute)}
+.clip .tt{font-size:clamp(15px,1.3vw,18px);line-height:1.3;font-weight:500}
+.clip .go{width:36px;height:36px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .2s,color .2s}
+.clip a:hover .go{background:var(--ink);color:var(--bg)}
+.clip .go svg{width:14px;height:14px;fill:currentColor}
+@media (max-width:760px){.clip a{grid-template-columns:1fr auto;gap:6px 16px}.clip .src{grid-column:1/-1}}
+
+/* partners */
+.partners{background:var(--bg2)}
+.pgroup{margin-top:50px}
+.pgroup h3{font-size:15px;font-weight:600;color:var(--mute);margin-bottom:16px}
+.logos{display:flex;flex-wrap:wrap;align-items:center;gap:30px clamp(40px,5vw,76px);padding:8px 0 10px}
+.logos>*{min-height:84px;display:flex;align-items:center;justify-content:center;text-align:center}
+.logos img{width:auto;height:auto;max-width:230px;max-height:56px;opacity:.86;transition:opacity .3s,transform .3s}
+.logos img.tall{max-height:74px}
+.logos>*:hover img{opacity:1;transform:scale(1.04)}
+.logos .wm{color:#fff;opacity:.86;transition:opacity .3s,color .3s;line-height:1}
+.logos>*:hover .wm{opacity:1;color:var(--ink)}
+.wm.w1{font-variation-settings:"wdth" 75;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:.02em}
+.wm.w2{font-family:"Instrument Serif",serif;font-size:31px;letter-spacing:-.01em}
+.wm.w3{font-variation-settings:"wdth" 100;font-weight:300;font-size:20px;text-transform:uppercase;letter-spacing:.32em}
+.wm.w4{font-variation-settings:"wdth" 62;font-weight:900;font-size:30px;text-transform:uppercase;letter-spacing:-.01em}
+.wm small{display:block;font-family:Archivo,sans-serif;font-variation-settings:"wdth" 100;font-weight:500;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-top:8px}
+.pnote{margin-top:16px;font-size:13px;color:var(--dim)}
+
+/* directors */
+.dir .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(40px,6vw,90px);align-items:center;margin-top:56px}
+.dir figure img{border-radius:4px}
+.dir figcaption{font-size:13px;color:var(--dim);margin-top:10px}
+.person+.person{margin-top:38px;padding-top:38px;border-top:1px solid var(--line)}
+.person h3{font-variation-settings:"wdth" 70;font-weight:800;font-size:clamp(32px,3.4vw,46px);text-transform:uppercase;line-height:1}
+.person .role{color:var(--mute);margin-top:6px;font-size:15px}
+.person p{margin-top:14px;color:#d6d2cb}
+.person .hl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;list-style:none}
+.person .hl li{font-size:12px;letter-spacing:.04em;color:var(--gold);border:1px solid rgba(24,180,226,.35);border-radius:999px;padding:6px 12px}
+@media (max-width:900px){.dir .grid{grid-template-columns:1fr}}
+
+/* contact */
+.contact{min-height:90svh;display:flex;align-items:center;overflow:hidden;isolation:isolate}
+.contact .bg{position:absolute;inset:-12% 0;z-index:-2;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.contact .bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:.58}
+.contact::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 70% at 50% 50%,rgba(8,8,10,.35),var(--bg) 92%)}
+.contact h2{font-size:clamp(52px,9.4vw,150px);max-width:12ch}
+.contact .cta{margin-top:40px}
+.contact .mail{margin-top:18px;font-size:15px;color:var(--mute)}
+.contact .mail a{color:inherit;text-underline-offset:4px}
+.contact .mail a:hover{color:var(--ink)}
+footer{border-top:1px solid var(--line);padding:30px 0 40px;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:20px;width:auto;opacity:.7}
+
+/* floating headset */
+.vrf{position:absolute;right:clamp(8px,4vw,70px);top:clamp(46px,7vw,100px);width:clamp(230px,30vw,440px);z-index:1;pointer-events:none;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+.vrf-in{animation:vrfloat 6.5s ease-in-out infinite alternate}
+.vrf svg{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.vrf-sh{display:block;margin:6% auto 0;width:52%;height:16px;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent);animation:vrshadow 6.5s ease-in-out infinite alternate}
+@keyframes vrfloat{0%{transform:translateY(-12px) rotate(-5deg)}100%{transform:translateY(14px) rotate(3deg)}}
+@keyframes vrshadow{0%{transform:scale(.82);opacity:.55}100%{transform:scale(1.05);opacity:.9}}
+@media (max-width:900px){.vrf{position:relative;right:auto;top:auto;width:min(70vw,340px);margin:28px auto -10px}}
+
+/* panorama 360 */
+.r360{position:relative;height:clamp(460px,84svh,800px);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#111}
+.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.jpg) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
+.r360-view.drag{cursor:grabbing}
+.r360::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(8,8,10,0) 18%,rgba(8,8,10,0) 50%,rgba(8,8,10,.55) 78%,var(--bg) 100%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(8,8,10,.55) 100%)}
+.r360 .wrap{pointer-events:none;padding-bottom:clamp(30px,5vw,64px)}
+.r360 h2{font-size:clamp(54px,10vw,160px);text-shadow:0 2px 40px rgba(8,8,10,.45)}
+.r360 p{margin-top:14px;max-width:46ch;color:#e6e2db;text-shadow:0 1px 12px rgba(8,8,10,.6)}
+.r360 p small{display:block;margin-top:8px;font-size:13px;color:rgba(234,245,250,.7)}
+.r360 .tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;padding:8px 14px;border-radius:999px;background:rgba(8,8,10,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(234,245,250,.25);margin-bottom:20px}
+.r360 .tag i{width:7px;height:7px;border-radius:50%;background:#18b4e2;box-shadow:0 0 0 4px rgba(24,180,226,.25)}
+.r360 .deg{position:absolute;right:clamp(16px,3vw,36px);top:clamp(70px,9vw,110px);display:grid;place-items:center;width:74px;height:74px;border-radius:50%;border:1px solid rgba(234,245,250,.4);background:rgba(8,8,10,.45);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:14px;font-weight:600;pointer-events:none}
+.r360 .deg::before{content:"";position:absolute;inset:6px;border-radius:50%;border:2px solid transparent;border-top-color:#18b4e2;transform:rotate(var(--rot,0deg))}
+.r360 .drag-hint{position:absolute;left:50%;top:clamp(70px,9vw,110px);transform:translateX(-50%);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(234,245,250,.8);background:rgba(8,8,10,.45);padding:7px 12px;border-radius:999px;pointer-events:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.sfade .rv{transition:none}
+@media (prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important}
+ .rv{opacity:1;transform:none}
+ .hero .bg img,.pillar img{transform:none}
+ .pillar{position:relative;height:clamp(460px,78vh,760px)}.pillar .wrap{opacity:1;transform:none}
+ .prog{display:none}
+ .pano img{left:50%;transform:translateX(-50%)}
+ .ill .spin,.ill .pulse,.ill .pulse2{animation:none}.ill .draw{stroke-dashoffset:0;animation:none}
+ .marq{white-space:normal}.marq .track{flex-wrap:wrap}.marq .dup{display:none}
+}
+@media (max-width:520px){.wrap{width:calc(100% - 32px)}.cap,.pillar small{display:none}.hero h1{font-size:clamp(50px,15vw,80px)}}
+/* ===== v14: fundo escuro, limpo, inspirado nas páginas Pro da Apple ===== */
+:root{color-scheme:dark;--sf:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,"Helvetica Neue",Arial,sans-serif;--bg:#000;--bg2:#161617;--bg3:#1d1d1f;--ink:#f5f5f7;--mute:#a1a1a6;--dim:#86868b;--line:rgba(255,255,255,.14);--gold:#2bb8e6;--blue:#0079b0;--link:#2bb8e6;--body:#d2d2d7;--w:1180px}
+.dk,.tile,.card,.fc{--bg:#000;--bg2:#161617;--bg3:#1d1d1f;--ink:#f5f5f7;--mute:#a1a1a6;--line:rgba(255,255,255,.14);--gold:#2bb8e6;--link:#2bb8e6;color:var(--ink)}
+html,body{background:#000}
+body{color:var(--ink);font-family:var(--sf);font-variation-settings:normal;font-size:17px;line-height:1.47;letter-spacing:-.012em}
+body::after{display:none}
+:where(body *):not(.wm,.wm *){text-transform:none!important}
+*{font-variation-settings:normal!important}
+.serif,.quote p,.stat b .pre,.pillar .num,.motto p,.marq span,.fc h3,.wm.w2,.wm small,.station h3 .serif,.hero h1 .serif{font-family:var(--sf)!important;font-style:normal!important}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.wrap{width:min(var(--w),calc(100% - 48px))}
+section{padding:clamp(90px,11vw,160px) 0;background:#000}
+.what::before,.what::after,.awards::before,.press::before,.press::after,.films::before,.films::after,.circ::after{display:none}
+.amb{display:none}
+.disp{font-weight:700;letter-spacing:-.03em;line-height:1.05}
+h2.disp{font-size:clamp(40px,5.6vw,80px);max-width:18ch}
+.kick{font-size:clamp(17px,1.4vw,21px);font-weight:600;color:var(--mute);margin-bottom:10px;letter-spacing:-.01em;display:block}
+.kick::before{display:none}
+.lead{color:var(--mute);font-size:clamp(19px,1.8vw,24px);font-weight:500;line-height:1.38;max-width:44ch}
+.muted{color:var(--mute)}
+
+/* nav */
+nav,nav.solid{background:rgba(22,22,23,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{height:48px}
+nav .logo img{height:17px;filter:none}
+nav ul{gap:2px}
+nav ul a{font-size:12px;color:rgba(255,255,255,.78);padding:0 12px;letter-spacing:-.01em}
+nav ul a:hover{color:#fff}
+.prog{height:2px;background:var(--link)}
+
+/* botões */
+.btn{min-height:44px;padding:0 22px;gap:8px;font-size:17px;font-weight:400;border:0;letter-spacing:-.01em;transition:background .2s,color .2s}
+.btn:hover{transform:none}
+.btn.solid{background:var(--blue);color:#fff}
+.btn.solid:hover{background:#0a8cc8}
+.btn.ghost{background:none;border:0;color:var(--link);padding:0 4px;gap:4px}
+.btn.ghost::after{content:"\203A";font-size:1.2em;line-height:1}
+.btn.ghost:hover{text-decoration:underline;text-underline-offset:3px}
+.cta{gap:14px 26px;align-items:center}
+
+/* abertura */
+.hero{height:auto;min-height:0;display:block;overflow:visible;background:#000;text-align:center;padding:calc(48px + clamp(60px,9vw,120px)) 0 clamp(40px,6vw,72px)}
+.hero::after{display:none}
+.hero .wrap{padding:0}
+.hero h1{font-size:clamp(46px,7.6vw,104px);max-width:none;margin:0 auto;line-height:1.02;letter-spacing:-.038em}
+.hero h1 .serif{display:block;font-size:1em;letter-spacing:-.038em;line-height:1.02;color:var(--mute)}
+.hero p{margin:24px auto 0;color:var(--mute);font-size:clamp(19px,1.9vw,24px);font-weight:500;line-height:1.35;max-width:40ch}
+.hero .cta{justify-content:center;margin-top:32px}
+.hero .frame{position:relative;width:min(var(--w),calc(100% - 48px));margin:clamp(48px,6vw,80px) auto 0;aspect-ratio:16/9;border-radius:28px;overflow:hidden;isolation:isolate;background:#111}
+.hero .bg{inset:-8% 0;z-index:-1}
+.hero .cap{right:18px;bottom:14px;color:rgba(255,255,255,.8);text-shadow:0 1px 8px rgba(0,0,0,.5)}
+@media (max-width:700px){.hero .frame{aspect-ratio:4/3;border-radius:20px}}
+
+/* números */
+.stats{padding:0 0 clamp(80px,10vw,140px);border:0;background:#000}
+.stats .wrap{background:var(--bg2);border-radius:28px;padding:clamp(26px,4vw,48px) clamp(12px,3vw,36px)}
+.stat,.stat:first-child{border:0!important;padding:12px 16px!important;text-align:center}
+.stat b{font-size:clamp(44px,5vw,72px);font-weight:700;letter-spacing:-.035em;color:var(--ink)}
+.stat b .pre{font-size:17px;font-weight:600;color:var(--mute);letter-spacing:-.01em;margin-bottom:8px}
+.stat span{color:var(--mute);font-size:15px;max-width:20ch;margin-left:auto;margin-right:auto}
+
+/* quem somos: só tipografia */
+.about{text-align:center;padding-top:clamp(40px,6vw,80px)}
+.about .grid{display:block}
+.about h2{margin:0 auto}
+.quote{border:0;margin-top:clamp(40px,5vw,64px);padding:0}
+.quote p{margin:0 auto;font-size:clamp(28px,3.6vw,48px);font-weight:600;line-height:1.18;letter-spacing:-.024em;max-width:26ch;color:var(--ink)}
+.quote cite{color:var(--dim);font-size:17px}
+
+/* o que fazemos, com o Quest 3 real */
+.what{background:#000;padding-top:clamp(70px,8vw,120px)}
+.what .wrap{position:relative}
+.q3sec{background:#000;overflow-x:clip;padding:clamp(40px,5vw,72px) 0 clamp(20px,3vw,40px)}.q3sec .q3{position:relative;width:min(680px,84%);margin:0 auto;pointer-events:none}
+.q3sec .q3 .vrf-in{animation:vrfloat 6.5s ease-in-out infinite alternate}
+.what{overflow-x:clip}
+.q3sec .q3 img{display:block;width:100%;height:auto;transform-origin:50% 50%;will-change:transform;filter:drop-shadow(0 40px 60px rgba(43,184,230,.18))}
+.q3sec .q3 figcaption{text-align:center;font-size:12px;color:var(--dim);margin-top:-6px}
+.q3sec .q3 figcaption a{color:inherit;text-underline-offset:3px}
+.what .kick,.what h2{text-align:center;margin-left:auto;margin-right:auto}
+.cols{gap:20px;background:none;border:0;margin-top:56px}
+.col{background:var(--bg2);backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:28px;padding:40px 34px 44px;min-height:360px}
+.col .ico{width:64px;height:64px;margin-bottom:30px;fill:none;stroke:#f5f5f7;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.col .ico .ac{stroke:var(--link)}
+.col .ico .fd{fill:var(--link);stroke:none}
+.col .ico .fw{fill:#f5f5f7;stroke:none}
+.col:hover .ico{transform:none}
+.col h3{font-size:clamp(26px,2.4vw,32px);font-weight:700;letter-spacing:-.022em;line-height:1.1}
+.col p{color:var(--mute);padding-top:28px}
+
+/* como fazemos */
+.how .wrap>h2{max-width:16ch}
+.contact .clogo{display:block;width:clamp(150px,16vw,220px);height:auto;margin:0 auto clamp(28px,3.5vw,44px)}
+section.what{padding-bottom:clamp(24px,3vw,44px)}section.how{padding-top:clamp(36px,4.5vw,64px)}
+.pillar{border-top:0}
+.pillar h3{font-size:clamp(64px,11vw,160px);letter-spacing:-.045em}
+.pillar .num{font-size:15px;font-weight:600;color:var(--mute);top:84px}
+.pillar p{color:var(--body);font-size:clamp(19px,1.7vw,23px);font-weight:500;line-height:1.38}
+.motto{text-align:center}
+.motto p{font-weight:700;font-size:clamp(44px,7vw,104px);letter-spacing:-.04em;line-height:1.02;background:linear-gradient(180deg,#f5f5f7 20%,#6e6e73 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* panorama: texto fora da imagem */
+.r360{height:auto;display:block;overflow:visible;background:#000}
+.r360::after{display:none}
+.r360 .wrap{pointer-events:auto;padding:0;text-align:center}
+.r360 .tag{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:var(--bg2);border:0;backdrop-filter:none;margin-bottom:18px}
+.r360 .tag i{width:7px;height:7px;border-radius:50%;background:var(--link);box-shadow:0 0 0 4px rgba(43,184,230,.25)}
+.r360 h2{font-size:clamp(44px,7vw,104px);text-shadow:none;margin:0 auto;max-width:none}
+.r360 p{margin:18px auto 0;max-width:46ch;color:var(--mute);font-size:clamp(17px,1.6vw,21px);text-shadow:none}
+.r360 p small{display:block;margin-top:8px;font-size:14px;color:var(--dim)}
+.r3frame{position:relative;width:min(var(--w),calc(100% - 48px));margin:clamp(40px,5vw,64px) auto 0;height:clamp(360px,62svh,640px);border-radius:28px;overflow:hidden;isolation:isolate;background:#111}
+.r3frame .r360-view{position:absolute;inset:0;z-index:0}
+.r3frame::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.r360 .deg{position:absolute;z-index:2;right:18px;top:18px;width:64px;height:64px;display:grid;place-items:center;border-radius:50%;border:0;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px;font-weight:600;color:#fff;pointer-events:none}
+.r360 .deg::before{border-top-color:var(--link)}
+.r360 .drag-hint{position:absolute;z-index:2;left:50%;top:auto;bottom:18px;transform:translateX(-50%);letter-spacing:0;font-size:13px;color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:8px 14px;border-radius:999px;pointer-events:none}
+
+/* gêneros */
+.marq{border:0;background:#000;padding:clamp(44px,6vw,80px) 0}
+.marq span{font-weight:700;font-size:clamp(32px,4.6vw,64px);letter-spacing:-.035em;color:var(--ink);padding:0 .35em}
+.marq span:nth-child(even){font-weight:700;color:#48484a}
+
+/* filmes: imagem em cima, texto embaixo */
+.films{background:#000}
+.films h2.disp{max-width:none}
+.feature{margin-top:40px;background:var(--bg2);border-radius:28px;overflow:hidden}
+.feature .ft{display:flex;justify-content:space-between;align-items:flex-start;gap:20px 40px;flex-wrap:wrap;padding:clamp(28px,4vw,52px) clamp(24px,4vw,56px) 0}
+.feature .eb{font-size:17px;font-weight:600;color:#ff9f0a}
+.feature h3{font-size:clamp(34px,4.6vw,60px);font-weight:700;letter-spacing:-.03em;line-height:1.05;margin-top:4px}
+.feature .sub{font-size:clamp(19px,1.9vw,24px);font-weight:500;line-height:1.35;color:var(--mute);margin-top:8px;max-width:34ch}
+.feature .cta{margin-top:6px}
+.feature .fimg{position:relative;margin:clamp(28px,4vw,48px) clamp(24px,4vw,56px) clamp(24px,4vw,56px);border-radius:20px;overflow:hidden;aspect-ratio:2/1;background:#111}
+.feature .fimg img{position:absolute;inset:-14% 0;width:100%;height:128%;max-width:none;object-fit:cover;object-position:22% center;transform:translate3d(0,var(--py,0px),0);will-change:transform}
+@media (max-width:700px){.feature .fimg{aspect-ratio:4/3}}
+.chips{gap:8px}
+.chip,.chips button{border:0;background:var(--bg2);color:var(--ink);min-height:40px;padding:0 18px;font-size:14px}
+.chip:hover,.chips button:hover{background:#2c2c2e;color:var(--ink);border:0}
+.chip[aria-pressed="true"],.chips button[aria-pressed="true"]{background:#f5f5f7;color:#000}
+#list{gap:36px 20px}
+.card{aspect-ratio:auto;background:none;overflow:visible;border-radius:0;isolation:auto}
+.card::after{display:none}
+.card .cimg{position:relative;display:block;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:var(--bg2);isolation:isolate}
+.card .cimg img{z-index:0;filter:none}
+.card:hover img,.card:focus-visible img{transform:scale(1.04);filter:none}
+.card .txt{position:static;display:block;padding:14px 2px 0}
+.card .yr{font-size:13px;color:var(--dim)}
+.card h3{font-weight:700;font-size:clamp(19px,1.6vw,22px);letter-spacing:-.02em;line-height:1.12;margin-top:4px}
+.card .g{font-size:14px;color:var(--mute);margin-top:4px}
+.card .badge{top:12px;left:12px;z-index:1;font-weight:600;background:rgba(0,0,0,.6);border:0}
+.card.type .cimg{background:radial-gradient(120% 90% at 20% 0%,#2c2c2e 0%,#161617 60%,#0b0b0c 100%)}
+.card.type{background:none}
+.card.type .big{top:44px;color:rgba(245,245,247,.1)}
+.note{color:var(--dim)}
+
+/* janela do filme */
+dialog{background:#161617;color:#f5f5f7;border-radius:28px;--ink:#f5f5f7;--mute:#a1a1a6;--line:rgba(255,255,255,.14);--bg3:#1d1d1f;--link:#2bb8e6}
+dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.dimg::after{background:linear-gradient(180deg,rgba(22,22,23,0) 50%,#161617 100%)}
+.dbody h3{font-size:clamp(32px,5vw,56px);font-weight:700;letter-spacing:-.03em;line-height:1.04}
+.dbody .syn{font-size:19px;line-height:1.42}
+.ctx{border-left-color:var(--link)}
+.ctx p,.dbody li{color:var(--body)}
+.x{background:rgba(29,29,31,.9);border:0;color:#f5f5f7;box-shadow:0 2px 12px rgba(0,0,0,.4)}
+.credit{color:var(--dim)}
+
+/* prêmios: só os laurels */
+.awards{background:#000;text-align:center}
+.awards h2{margin:0 auto;max-width:none}
+.aw{display:block;margin-top:56px}
+.laurels{grid-template-columns:repeat(4,1fr);gap:16px;background:none;border:0}
+.lau{background:var(--bg2);border-radius:24px;padding:36px 20px 32px}
+.lau svg{width:132px;stroke:#f5f5f7;opacity:.9}
+.lau b{font-weight:700;font-size:21px;letter-spacing:-.015em;line-height:1.15}
+.lau .lgl{display:block;height:118px;width:auto;max-width:100%;object-fit:contain;margin:0 auto 14px}
+.lau.lo>span:first-of-type,.lau.lo>b{display:none}
+.sel{color:var(--mute);margin:40px auto 0;max-width:52ch;font-size:clamp(17px,1.5vw,19px)}
+.sel b{color:var(--ink)}
+@media (max-width:1000px){.laurels{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.laurels{grid-template-columns:1fr}}
+
+/* exibição: imagem e texto separados */
+.circ{background:#000}
+.circ .grid{gap:20px}
+.station{border:0;border-radius:28px;background:var(--bg2)}
+.station .ph small{display:none}
+.station .badge{background:var(--blue);color:#fff;letter-spacing:0;font-size:13px;font-weight:600}
+.station h3{font-weight:700;letter-spacing:-.03em;line-height:1.02}
+.station h3 .serif{color:var(--mute);font-weight:600;font-size:.5em;letter-spacing:-.015em;line-height:1.2;margin-top:10px}
+.station p,.station li{color:var(--body)}
+.station li::before{color:var(--link)}
+.station .where div{background:#000;border:0;border-radius:16px}
+.tile{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;min-height:0;border-radius:28px;background:var(--bg2);overflow:hidden}
+.tile::after{display:none}
+.tile small{display:none}
+.tile .tph{position:relative;display:block;overflow:hidden;aspect-ratio:16/11;isolation:isolate}
+.tile .tph img{z-index:0}
+.t4 .tph{aspect-ratio:16/11}
+.t5{flex-direction:row}
+.t5 .tph{flex:1.1;aspect-ratio:auto;min-height:340px}
+.t5 .in{flex:1;display:block;align-self:center}
+.tile .in{padding:28px 30px 34px}
+.tile h3{font-weight:700;letter-spacing:-.022em;font-size:clamp(26px,2.6vw,34px);line-height:1.1}
+.tile p,.tile li{color:var(--mute)}
+.tile li{border-top:1px solid var(--line)}
+.t1,.t4{min-height:0}
+@media (max-width:900px){.t1,.t4,.t5{min-height:0}.t5{flex-direction:column}.t5 .tph{aspect-ratio:16/10;min-height:0;flex:none}}
+
+/* imprensa */
+.press{background:#000}
+.outlets{border-color:var(--line)}
+.outlets .lb{letter-spacing:0;font-size:14px;font-weight:600}
+.outlets img{filter:none;opacity:.7}
+.fc{border:0;border-radius:28px;background:var(--bg2);min-height:260px}
+.fc:hover{border:0;background:#1d1d1f;transform:none}
+.fc .ph{display:none}
+.fc.big{min-height:540px;background:radial-gradient(120% 80% at 0% 0%,#0d2a3a 0%,#161617 55%)}
+.fc h3{font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.fc .badge{letter-spacing:0;font-weight:600;color:var(--link)}
+.press .chips button{background:var(--bg2)}
+.press .chips button[aria-pressed="true"]{background:#f5f5f7;color:#000}
+.clip .tt{font-weight:600;letter-spacing:-.015em}
+.clip .go{border:0;background:var(--bg2);color:var(--link)}
+.clip a:hover .go{background:var(--blue);color:#fff}
+
+/* parceiros, com a textura da malha */
+.partners{background:#000}
+.partners::before{opacity:.22}
+.pgroup h3{font-weight:600;color:var(--mute)}
+
+/* direção */
+.dir{background:#000}
+.dir figure img{border-radius:28px}
+.dir figcaption{color:var(--dim)}
+.person h3{font-weight:700;letter-spacing:-.025em}
+.person p{color:var(--body)}
+.person .hl li{color:var(--link);border:0;background:var(--bg2);letter-spacing:0;font-weight:500}
+
+/* contato: imagem num quadro, texto abaixo */
+.contact{min-height:0;display:block;overflow:visible;text-align:center;background:#000;isolation:auto}
+.contact::after{display:none}
+.contact .cframe{position:relative;width:min(var(--w),calc(100% - 48px));margin:0 auto clamp(48px,6vw,80px);aspect-ratio:2/1;border-radius:28px;overflow:hidden;isolation:isolate;background:#111}
+.contact .cframe .bg{position:absolute;inset:-12% 0;z-index:0}
+.contact .cframe .bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%;opacity:1}
+.contact .wrap{display:flex;flex-direction:column;align-items:center}
+.contact h2{margin:0 auto;max-width:15ch;font-size:clamp(42px,6.4vw,88px)}
+.contact .cta{justify-content:center}
+.contact .mail{color:var(--mute)}
+@media (max-width:700px){.contact .cframe{aspect-ratio:4/3;border-radius:20px}}
+
+.circ .grid .t1,.circ .grid .t4,.circ .grid .t5{grid-column:span 4;min-height:0;flex-direction:column;justify-content:flex-start}
+.t5 .in{display:block;align-self:auto}
+.tile .in{padding:34px 32px 38px}
+.tile h3{font-size:clamp(24px,2.2vw,30px)}
+.tile p{margin-top:12px}
+@media (max-width:900px){.circ .grid .t1,.circ .grid .t4,.circ .grid .t5{grid-column:1/-1}}
+footer{background:#000;border-top:1px solid var(--line);color:var(--dim);font-size:12px}
+/* ===== v17: arte abstrata ===== */
+.about,.awards,.press{isolation:isolate;overflow:clip}
+.bga{position:absolute;inset:0;z-index:-1;pointer-events:none;-webkit-mask-image:radial-gradient(120% 90% at 50% 50%,#000 40%,transparent 100%);mask-image:radial-gradient(120% 90% at 50% 50%,#000 40%,transparent 100%)}
+.bga .art{width:100%;height:100%;display:block}
+.about .bga{opacity:.9}
+.awards .bga{opacity:.75}
+.press .bga{opacity:.85}
+.art .rot{transform-box:view-box;animation:spin 160s linear infinite}
+.art .pls{transform-box:fill-box;transform-origin:center;animation:pulse 4.5s ease-out infinite}
+.cart-w{position:relative;overflow:hidden;aspect-ratio:2/1;background:radial-gradient(80% 90% at 50% 45%,#0a1820 0%,#0a0a0c 100%)}
+.cart-w .art{display:block;width:100%;height:100%}
+.tile .cart-w{aspect-ratio:2/1}
+.cols{grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.col{padding:0 0 26px;min-height:0;border-radius:22px;overflow:hidden}
+.col .cart-w{margin-bottom:22px}
+.col h3{padding:0 24px;font-size:clamp(20px,1.8vw,24px)}
+.col p{padding:12px 24px 0;margin-top:0;font-size:15px;line-height:1.5}
+@media (max-width:700px){.cols{grid-template-columns:1fr}.col .cart-w{aspect-ratio:3/1}}
+@media (prefers-reduced-motion:reduce){.art .rot,.art .pls{animation:none}}
+/* ===== v19: cards de exibição compactos + motion minimalista ===== */
+.circ .grid{gap:16px}
+.circ .tile{border-radius:22px}
+.circ .tile .cart-w{aspect-ratio:2.4/1}
+.circ .tile .in{padding:22px 24px 26px}
+.circ .tile h3{font-size:clamp(20px,1.8vw,24px)}
+.circ .tile p,.circ .tile li{font-size:15px;line-height:1.5}
+.circ .tile p,.circ .tile ul{margin-top:10px}
+.circ .tile li{padding:6px 0}
+@media (min-width:701px) and (max-width:900px){.circ .grid .t1,.circ .grid .t4,.circ .grid .t5{grid-column:span 4}.circ .tile .in{padding:18px 18px 22px}}
+.art .rot{animation-duration:90s}
+.art .glow,.ill .glow{transform-box:fill-box;transform-origin:center;animation:glow 7s ease-in-out infinite alternate}
+@keyframes glow{from{transform:scale(.86)}to{transform:scale(1.08)}}
+.art .dash{animation:flow 18s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-168}}
+.art .dot{animation:twinkle 3.6s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.35}}
+.art .sway{transform-box:view-box;transform-origin:200px 100px;animation:sway 14s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.art .mer{transform-box:fill-box;transform-origin:center;animation:turn 9s ease-in-out infinite alternate}
+@keyframes turn{from{transform:scaleX(.7)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.art .glow,.ill .glow,.art .dash,.art .dot,.art .sway,.art .mer,.art .rot,.ill .spin,.ill .pulse,.ill .pulse2{animation:none}}
+/* ===== v23: parceiros compactos ===== */
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(28px,3vw,48px);margin-top:44px}
+.pgrid .pgroup{margin-top:0;padding-top:0;border-top:0}
+.pgrid .pgroup h3{font-size:13px;margin-bottom:14px}
+.pgrid .logos{gap:16px 28px;padding:0}
+.pgrid .logos>*{min-height:46px}
+.pgrid .logos img{max-width:120px;max-height:32px}.pgrid .logos img.tall.ug{max-height:52px}
+.pgrid .logos img.tall{max-height:42px}
+.pgrid .wm.w1{font-size:15px}.pgrid .wm.w4{font-size:22px}.pgrid .wm small{font-size:9px;margin-top:4px}.pgrid .wm.w3{font-size:14px;letter-spacing:.24em}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr;gap:0}.pgrid .pgroup{padding:30px 0 34px!important;border-top:1px solid var(--line)!important}.pgrid .pgroup:first-child{border-top:0!important;padding-top:0!important}.pgrid .pgroup:last-child{padding-bottom:0!important}.pgrid .pgroup h3{margin-bottom:18px}}
+.station .ph svg.ilha{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* ===== v27: bios lado a lado ===== */
+.dir .grid{grid-template-columns:1fr;gap:clamp(36px,4vw,56px)}
+.dir figure img{width:100%;aspect-ratio:21/9;object-fit:cover;object-position:center 35%}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.duo .person+.person{margin-top:0;padding-top:0;border-top:0}
+@media (max-width:800px){.duo{grid-template-columns:1fr}.duo .person+.person{margin-top:36px}.dir figure img{aspect-ratio:4/3}}
+/* ===== v29: mais movimento nos vetores ===== */
+.art .shim,.ill .shim{animation:shim 4.2s ease-in-out infinite}
+@keyframes shim{0%,100%{opacity:1}50%{opacity:.3}}
+.ill .wave{transform-box:view-box;animation:wave 9s ease-in-out infinite alternate}
+@keyframes wave{from{transform:translateY(-16px)}to{transform:translateY(16px)}}
+.lau svg ellipse{animation:shim 3.6s ease-in-out infinite}
+.lau svg ellipse:nth-of-type(2n){animation-delay:-1.2s}.lau svg ellipse:nth-of-type(3n){animation-delay:-2.4s}
+@media (prefers-reduced-motion:reduce){.art .shim,.ill .shim,.ill .wave,.lau svg ellipse{animation:none}}
+
+/* v33: letreiro maior, em caixa alta */
+.marq{padding:clamp(48px,7vw,96px) 0}
+.marq .track{animation-duration:60s}
+.marq span{font-size:clamp(64px,10vw,168px)!important;font-weight:800!important;text-transform:uppercase!important;letter-spacing:-.04em!important;line-height:1!important;padding:0 .3em!important;color:var(--ink)!important}
+.marq span:nth-child(even){color:transparent!important;-webkit-text-stroke:2px #18b4e2}
+.marq span::after{content:"";display:inline-block;width:.18em;height:.18em;border-radius:50%;background:#18b4e2;margin-left:.6em;vertical-align:middle}
+
+/* v34: contato com portal animado no fundo */
+.contact{position:relative;overflow:hidden;isolation:isolate;padding:clamp(120px,16vw,220px) 0}
+.contact .cbg{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.contact .cbg svg{width:100%;height:100%;display:block}
+.contact .cbg::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 50%,rgba(0,0,0,.55),rgba(0,0,0,0) 70%),linear-gradient(#000,rgba(0,0,0,0) 14%,rgba(0,0,0,0) 86%,#000)}
+.contact .wrap{position:relative}
+.portal .tun{transform-origin:800px 450px;transform:scale(.02);opacity:0;animation:tun 8s linear infinite}
+@keyframes tun{0%{transform:scale(.02);opacity:0}15%{opacity:.5}100%{transform:scale(1.15);opacity:0}}
+.portal .ray{animation:flow 6s linear infinite reverse}
+.portal .pin{animation:pin 3.6s ease-in infinite}
+@keyframes pin{0%{transform:translate(0,0);opacity:0}20%{opacity:1}100%{transform:translate(var(--dx),var(--dy));opacity:0}}
+.portal .pls{transform-origin:800px 450px;animation:pulse 3s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.portal .tun,.portal .ray,.portal .pin,.portal .pls{animation:none}.portal .tun{transform:scale(.5);opacity:.3}}
+.station ul.where{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:28px;counter-reset:none}
+.station ul.where li{display:flex;align-items:center;gap:10px;padding:0;border:0;font-size:17px;font-weight:600;color:var(--ink,#fff);counter-increment:none}
+.station ul.where li::before{content:none}
+.station ul.where svg{width:22px;height:22px;flex:none;fill:none;stroke:#18b4e2;stroke-width:1.8;stroke-linejoin:round}
+.hero .wrap+.frame{margin-top:0}.hero .wrap.after{margin-top:clamp(44px,5.5vw,76px)}.hero .hlogo{display:block;width:clamp(200px,26vw,380px);height:auto;margin:0 auto clamp(36px,5vw,64px)}
+@media (max-width:520px){.hero .hlogo{width:min(62vw,240px)}}
+.hero .bg .h3d{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;opacity:0;transition:opacity .6s ease;pointer-events:none}
+.hero .bg .h3i{position:absolute;inset:0;transform:scale(1.08);animation:kb 22s ease-out forwards}
+.hero .bg .h3d canvas{position:absolute;left:0;top:0;width:1920px;height:1080px}
+.hero .bg .h3d img.hp{position:absolute;left:325px;top:45px;width:1581px;height:1035px;max-width:none;object-fit:fill;transform:none;animation:none}
+.hero .bg.live .h3d{opacity:1}
+.hero .bg.live>img{opacity:0;transition:opacity .6s ease}
+.hero .frame{background:#000}.hero .frame{overflow:visible;border-radius:0;background:transparent;aspect-ratio:16/9!important;isolation:auto}.hero .bg{inset:0!important}.hero .bg .h3i{transform:none!important;animation:none!important}.hero .bg>img{transform:none;animation:none}
+@media (prefers-reduced-motion:reduce){.hero .bg .h3i{transform:none;animation:none}}
+.hero .bg .h3d canvas.cf{opacity:.92}
+.hero .bg .h3d canvas.cb{filter:brightness(.5) saturate(.75) blur(1.6px)}
+.stat b .num{display:inline;margin:0;line-height:inherit;letter-spacing:inherit;font-size:inherit;color:inherit;max-width:none;font-variant-numeric:tabular-nums}
+footer a{color:inherit;text-underline-offset:3px}
+footer span{max-width:70ch}
+footer img{filter:none;opacity:.6}
+@media (max-width:900px){.stat{border-top:0!important}.q3sec .q3{width:100%}}
+@media (prefers-reduced-motion:reduce){.q3sec .q3 .vrf-in{animation:none}}
+
+.stat .sico{display:block;width:clamp(120px,11vw,160px);height:auto;margin:0 auto 10px;overflow:visible;stroke-linecap:round;stroke-linejoin:round}
+.stat{min-width:0}.stat .sico{max-width:100%}
+@media (max-width:700px){.stats .wrap{grid-template-columns:1fr!important;padding:28px 20px}.stat,.stat:first-child{padding:18px 8px!important}.stat+.stat{border-top:1px solid var(--line)!important}.stat .sico{width:150px}.stat span{max-width:24ch}}
+.what .cols{grid-template-columns:repeat(2,1fr)}@media (max-width:700px){.what .cols{grid-template-columns:1fr}}
+.scue{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + clamp(18px,4vh,36px));z-index:90;height:44px;padding:0 14px 0 18px;transform:translate(-50%,8px)!important;border-radius:999px;display:flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--ink);letter-spacing:-.01em;background:rgba(22,22,23,.72);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:0;transform:translateY(8px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+.scue.on{opacity:1;transform:translate(-50%,0)!important}.scue svg{width:22px;height:22px;fill:none;stroke:#18b4e2;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;animation:scue 1.8s ease-in-out infinite}
+@keyframes scue{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+@media (prefers-reduced-motion:reduce){.scue svg{animation:none}}
+.hstick{position:relative}
+
+/* artigos */
+.posts{background:#000}
+.posts .plist{list-style:none;margin:56px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.posts li{display:flex}
+.posts a{flex:1;display:flex;flex-direction:column;gap:12px;background:var(--bg2);border-radius:22px;padding:28px 26px 24px;text-decoration:none;color:var(--ink);transition:background .25s}
+.posts a:hover{background:var(--bg3)}
+.posts .src{font-size:13px;color:var(--gold)}
+.posts .tt{font-size:clamp(20px,1.7vw,24px);line-height:1.2;font-weight:600;letter-spacing:-.015em}
+.posts .rs{font-size:15px;line-height:1.5;color:var(--mute)}
+.posts .go{margin-top:auto;padding-top:10px;font-size:16px;color:var(--link)}
+.posts .go::after{content:" \203A";font-size:1.2em}
+.posts a:hover .go{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1000px){.posts .plist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.posts .plist{grid-template-columns:minmax(0,1fr)}}
+
+/* atalhos no cabeçalho */
+html{scroll-padding-top:60px}
+nav .wrap{gap:20px}
+nav .logo{flex:none}
+nav ul.navl{position:relative;margin:0;padding:0;flex:0 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+nav ul.navl::-webkit-scrollbar{display:none}
+nav ul.navl li{flex:none;display:list-item}
+nav ul.navl a{white-space:nowrap}
+nav ul.navl a[aria-current="true"]{color:#fff;box-shadow:inset 0 -2px 0 var(--gold)}
+@media (max-width:1060px){nav ul.navl{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 26px),transparent)}nav ul.navl a{padding:0 10px}}
+@media (max-width:860px){nav ul.navl li:not(.keep){display:list-item}}
+.lau .mdft{margin:0;font-size:14px;color:var(--mute);max-width:24ch}
+@media (min-width:1001px){.laurels{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.laurels .lau{background:none;border-radius:0;padding:8px 6px;justify-content:center}
+.laurels .lau>span,.laurels .lau>b,.laurels .lau>em,.laurels .lau .mdft{display:none}
+.laurels .lau .lgl{margin:0 auto}
+@media (max-width:1000px){.laurels{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.laurels{grid-template-columns:repeat(2,minmax(0,1fr))}.laurels .lau .lgl{height:92px}}
+.laurels{display:flex;flex-wrap:wrap;justify-content:center;gap:28px 16px}
+.laurels .lau{flex:0 0 calc((100% - 32px)/3)}
+@media (max-width:560px){.laurels .lau{flex-basis:calc((100% - 16px)/2)}}
+.laurels .lau{container-type:inline-size}
+.laurels .lau .lgl,.laurels .lau .lgl:is(*){height:min(130px,45cqw);width:auto;max-width:none;margin:0 auto}
+
+/* ajustes 21/12 tarde: números em Exibição, pilares compactos, seletor de panoramas */
+.stats.inl{padding:0;margin-top:clamp(36px,5vw,56px);background:none}
+.stats.inl .sw{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg2);border-radius:28px;padding:clamp(22px,3.4vw,40px) clamp(12px,3vw,36px)}
+@media (max-width:700px){.stats.inl .sw{grid-template-columns:1fr;padding:24px 18px}}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;width:min(var(--w),calc(100% - 48px));margin:clamp(36px,5vw,56px) auto 0}
+.pillar,.pillar.rv{position:relative;top:auto;height:auto;min-height:0;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;overflow:hidden;border:0;border-radius:28px;background:var(--bg2);isolation:isolate}
+.pillar::after{display:none}
+.pillar .ill{position:relative;inset:auto;z-index:0;width:100%;height:auto;aspect-ratio:16/10;transform:none!important;will-change:auto}
+.pillar .num{position:absolute;top:16px;right:18px;z-index:1;font-size:13px}
+.pillar .wrap{width:auto;margin:0;padding:20px 24px 26px;opacity:1;transform:none}
+.pillar h3{font-size:clamp(30px,2.8vw,42px);letter-spacing:-.03em}
+.pillar p{max-width:none;margin-top:10px;font-size:clamp(16px,1.25vw,18px);line-height:1.45}
+@media (max-width:900px){.pillars{grid-template-columns:1fr;gap:14px}.pillar{display:grid;grid-template-columns:40% 1fr;align-items:center}.pillar .ill{height:100%;aspect-ratio:auto;min-height:150px}.pillar .wrap{padding:18px 18px 20px}.pillar h3{font-size:28px}.pillar .num{display:none}}
+@media (max-width:520px){.pillar{grid-template-columns:1fr}.pillar .ill{aspect-ratio:16/9;min-height:0}}
+.r3pick{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+.r3pick button{font:inherit;font-size:14px;font-weight:600;color:var(--ink);background:var(--bg2);border:1px solid transparent;border-radius:999px;padding:9px 16px;cursor:pointer;transition:background .2s,border-color .2s}
+.r3pick button:hover{background:var(--bg3)}
+.r3pick button[aria-pressed="true"]{border-color:var(--link);background:rgba(43,184,230,.14)}
+.r3pick button span{font-weight:400;color:var(--mute);margin-left:6px}
+@media (max-width:700px){.r3pick{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-left:-16px;margin-right:-16px;padding:0 16px}.r3pick::-webkit-scrollbar{display:none}.r3pick button{flex:0 0 auto;white-space:nowrap}}
+.ill .flowN{animation:flowN 2.6s linear infinite}
+@keyframes flowN{to{stroke-dashoffset:-168}}
+.ill .spinE{transform-box:view-box;transform-origin:1150px 450px;animation:spin 70s linear infinite}
+.ill .spinE.rev{animation-duration:48s;animation-direction:reverse}
+.ill .nearL{animation:nearL 5s ease-in-out infinite alternate}
+.ill .nearR{animation:nearR 5s ease-in-out infinite alternate}
+@keyframes nearL{from{transform:translateX(-22px)}to{transform:translateX(14px)}}
+@keyframes nearR{from{transform:translateX(22px)}to{transform:translateX(-14px)}}
+@media (prefers-reduced-motion:reduce){.ill .flowN,.ill .spinE,.ill .nearL,.ill .nearR{animation:none}.ill .trav{display:none}}
+.r3nav{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;cursor:pointer;transition:background .2s}
+.r3nav:hover{background:rgba(43,184,230,.45)}
+.r3nav:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.r3nav.prev{left:16px}.r3nav.next{right:16px}
+.r3nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.r3frame .r360-view{transition:opacity .22s}
+.r3frame .r360-view.swap{opacity:0}
+@media (max-width:700px){.r3nav{width:42px;height:42px}.r3nav.prev{left:10px}.r3nav.next{right:10px}}
+.r3swap{position:absolute;z-index:3;left:18px;top:18px;display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:600;color:#fff;background:rgba(0,0,0,.6);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:10px 16px;cursor:pointer;transition:background .2s,border-color .2s}
+.r3swap:hover{background:rgba(43,184,230,.4);border-color:var(--link)}
+.r3swap:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.r3swap svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+a.card{text-decoration:none;color:inherit}
+a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--link)}
+
+/* depoimentos */
+.about .bga{opacity:1;-webkit-mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%);mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%)}
+.about .bga .art{position:absolute;left:0;right:0;top:-100%;width:100%;height:175%;overflow:visible}
+.dlab{margin:clamp(48px,6vw,80px) 0 14px!important;text-align:center}
+.dcar{position:relative;max-width:900px;margin:0 auto;padding:clamp(32px,4.5vw,56px) clamp(16px,3vw,40px) clamp(22px,3vw,32px);background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);border:1px solid rgba(255,255,255,.08);border-radius:28px}
+.dvp{overflow:hidden}
+.dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.dslide{flex:0 0 100%;min-width:0;background:transparent;padding:0 clamp(8px,4vw,56px);text-align:center;display:flex;flex-direction:column;align-items:center}
+.dslide blockquote{margin:0}
+.dslide blockquote p{font-size:clamp(20px,2.2vw,28px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink);max-width:30ch;margin:0 auto}
+.dslide blockquote p::before{content:"\201C"}.dslide blockquote p::after{content:"\201D"}
+.dslide .dsob{margin-top:14px;font-size:15px;color:var(--gold)}
+.dslide figcaption{margin-top:clamp(24px,3vw,34px);display:flex;align-items:center;gap:16px;text-align:left}
+.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px rgba(0,0,0,.6),0 0 0 3px rgba(43,184,230,.55)}
+.dslide figcaption b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
+.dslide figcaption span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.dctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.dctl button.dar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;transition:background .25s,border-color .25s}
+.dctl button.dar:hover{background:var(--bg3);border-color:rgba(255,255,255,.3)}
+.ddots{display:flex;gap:10px}
+.ddots button{width:8px;height:8px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.28);cursor:pointer;transition:background .3s,width .3s}
+.ddots button[aria-current="true"]{background:var(--gold);width:24px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){.dtrack{transition:none}}
+
+/* blog compacto */
+section.posts{padding:clamp(60px,7vw,100px) 0}
+.posts .lead{margin-top:16px!important}
+.posts .plist{margin-top:32px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.posts a{flex-direction:row;align-items:center;gap:16px;border-radius:16px;padding:16px 20px}
+.posts .src{flex:none;width:7.2em;font-size:12px;line-height:1.3}
+.posts .tt{flex:1;min-width:0;font-size:16px;line-height:1.3;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.posts .rs{display:none}
+.posts .go{margin:0;padding:0;flex:none;font-size:0}
+.posts .go::after{font-size:24px;color:var(--link)}
+@media(max-width:1000px){.posts .plist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.posts a{flex-wrap:wrap;gap:4px 12px}.posts .src{width:100%}}
+</style>
+<style>
+.cnav .wrap{display:flex;align-items:center;justify-content:space-between}
+.cnav .back{color:var(--link);text-decoration:none;font-size:15px}
+.cnav .back:hover{text-decoration:underline}
+section.press{padding-top:clamp(110px,12vw,150px)}
+</style>
+</head>
+<body>
+<nav id="nav" class="cnav solid" aria-label="Caixote">
+ <div class="wrap">
+  <a class="logo" href="index.html" aria-label="Caixote Histórias Imersivas, início"><img src="img/logo.png" alt="Caixote" width="700" height="306"></a>
+  <a class="back" href="index.html">Voltar ao site</a>
+ </div>
+</nav>
+<main>
+<section class="press" id="clipping">
+ <div class="wrap">
+  <div class="kick rv">Clipping</div>
+  <h2 class="disp rv">Na imprensa</h2>
+  <p class="lead rv" style="margin-top:26px">Cada estreia vira notícia. Uma amostra do que saiu sobre os nossos projetos, da capa do Correio Braziliense ao g1 e às TVs de Brasília.</p>
+  <div class="outlets rv"><span class="lb">Saiu em</span>
+   <div class="omq"><div class="otrack"><img src="img/logo/p-correio.png" alt="Correio Braziliense"><img src="img/logo/p-g1.png" alt="g1"><img src="img/logo/p-metropoles.png" alt="Metrópoles"><img src="img/logo/p-r7.png" alt="R7"><img src="img/logo/p-band.png" alt="Band"><img src="img/logo/p-sbt.png" alt="SBT"><img src="img/logo/p-vrfocus.png" alt="VRFocus"><img src="img/logo/p-telaviva.png" alt="Tela Viva"><span class="odup"><img aria-hidden="true" alt="" src="img/logo/p-correio.png"><img aria-hidden="true" alt="" src="img/logo/p-g1.png"><img aria-hidden="true" alt="" src="img/logo/p-metropoles.png"><img aria-hidden="true" alt="" src="img/logo/p-r7.png"><img aria-hidden="true" alt="" src="img/logo/p-band.png"><img aria-hidden="true" alt="" src="img/logo/p-sbt.png"><img aria-hidden="true" alt="" src="img/logo/p-vrfocus.png"><img aria-hidden="true" alt="" src="img/logo/p-telaviva.png"></span></div></div>
+  </div>
+  <div class="chips rv" id="chips" role="group" aria-label="Filtrar matérias por projeto"></div>
+  <ul class="clip" id="clip"></ul>
+  <button class="btn ghost more" id="more" type="button">Ver mais matérias</button>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const arrow='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h9v9H9.4V3.7L1.6 11.5.5 10.4 8.3 2.6H2z"/></svg>';
+const PJ={agua:'Água de Beber',heroina:'Quando Nasce uma Heroína',senado:'Senado Federal',zen:'VR.Zen',mostra:'Mostras RV',patrimonio:'Brasília Patrimônio Mundial',herois:'Heróis do Rio Madeira',b360:'Brasília 360°'},NOCHIP=[];
+const FEAT=[
+ {o:'Correio Braziliense',lg:'p-correio',t:'Experiência imersiva no Panteão da Pátria recria atuação de Anna Nery',b:'Capa e página inteira na edição impressa',m:'Julho de 2026 · Anna Nery no Panteão',u:'https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html'},
+ {o:'g1',lg:'p-g1',t:'Panteão da Pátria, em Brasília, leva visitantes à Guerra do Paraguai usando realidade virtual',b:'Matéria e vídeo',m:'Julho de 2026 · Anna Nery no Panteão',u:'https://g1.globo.com/df/distrito-federal/noticia/2026/07/25/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video.ghtml'},
+ {o:'g1 Bem Estar',lg:'p-g1',t:'Realidade virtual leva idosos a cenários exuberantes com narração de autores conhecidos',b:'Cobertura nacional',m:'Fevereiro de 2024 · VR.Zen',u:'https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml'},
+ {o:'Correio Braziliense',lg:'p-correio',t:'Catetinho completa 70 anos como testemunha da construção de Brasília',b:'Aniversário do Catetinho',m:'Novembro de 2026 · Água de Beber',u:'https://www.correiobraziliense.com.br/cidades-df/2026/11/7535687-catetinho-completa-70-anos-como-testemunha-da-construcao-de-brasilia.html'}
+];
+const CL=[
+ ['Correio Braziliense','Catetinho completa 70 anos como testemunha da construção de Brasília','https://www.correiobraziliense.com.br/cidades-df/2026/11/7535687-catetinho-completa-70-anos-como-testemunha-da-construcao-de-brasilia.html','agua'],
+ ['g1 DF1 · vídeo','Primeira residência oficial em Brasília, o Catetinho completa 70 anos','https://g1.globo.com/df/distrito-federal/df1/video/aniversario-do-catetinho-primeira-residencia-oficial-em-brasilia-completa-70-anos-15175413.ghtml','agua'],
+ ['Band · Boa Tarde DF','Cobertura ao vivo dos 70 anos do Catetinho','https://www.youtube.com/live/YBxgXtCdKvU','agua'],
+ ['Jornal de Brasília','Filme em realidade virtual recria origem de clássico da Bossa Nova no Catetinho','https://jornaldebrasilia.com.br/viva/cinema/filme-em-realidade-virtual-recria-origem-de-classico-da-bossa-nova-no-catetinho/','agua'],
+ ['Jornal de Brasília','Museu do Catetinho estreia VR inspirada em Jobim e Vinicius','https://jornaldebrasilia.com.br/viva/cinema/museu-do-catetinho-estreia-vr-inspirada-em-jobim-e-vinicius/','agua'],
+ ['Secec-DF','Museu do Catetinho estreia experiência em realidade virtual com curta inspirado em Tom Jobim e Vinicius de Moraes','https://www.cultura.df.gov.br/w/museu-do-catetinho-estreia-experiencia-em-realidade-virtual-com-curta-inspirado-em-tom-jobim-e-vinicius-de-moraes','agua'],
+ ['Agência Brasília','Catetinho celebra 70 anos com programação cultural, apresentações musicais e atividades para o público','https://www.agenciabrasilia.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico-1','agua'],
+ ['Metrópoles','O que fazer em Brasília no fim de semana','https://www.metropoles.com/entretenimento/cultura/menos-e-mais-samuel-rosa-e-mais-o-que-fazer-em-brasilia-no-fim-de-semana','agua'],
+ ['R7','Confira os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/doze-por-oito-rick-e-rangel-e-benzadeus-confira-os-eventos-do-fim-de-semana-no-df-06112026/','agua'],
+ ['Visite Brasília','Museu do Catetinho lança experiência imersiva em realidade virtual sobre a Bossa Nova','https://visitebrasilia.com.br/noticias/museu-do-catetinho-lanca-experiencia-imersiva-em-realidade-virtual-sobre-a-bossa-nova','agua'],
+ ['g1','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius de Moraes no Catetinho','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia.ghtml','agua'],
+ ['TV Globo · DF1','Filme Água de Beber é lançado para comemorar os 66 anos do Catetinho','https://globoplay.globo.com/v/11109761/','agua'],
+ ['SBT Brasília','Reportagem sobre a estreia de Água de Beber no Catetinho','https://youtu.be/X0U6-7h8tNc','agua'],
+ ['TV Câmara','Reportagem sobre o filme Água de Beber','https://youtu.be/hSdPD7ipfFs','agua'],
+ ['Correio Braziliense','Catetinho celebra 66 anos e convida para viagem no tempo','https://www.correiobraziliense.com.br/cidades-df/2022/11/5050702-catetinho-celebra-66-anos-e-convida-para-viagem-no-tempo.html','agua'],
+ ['Correio Braziliense · Capital S/A','Água de Beber: viagem no tempo, em realidade virtual, traz Tom e Vinicius a Brasília','https://blogs.correiobraziliense.com.br/capital-sa/2022/11/04/agua-de-beber-viagem-no-tempo-em-realidade-virtual-traz-tom-e-vinicius-a-brasilia/','agua'],
+ ['Jornal de Brasília','Filme de realidade virtual marca os 66 anos do Catetinho','https://jornaldebrasilia.com.br/brasilia/filme-de-realidade-virtual-marca-os-66-anos-do-catetinho/','agua'],
+ ['Secec-DF','Catetinho faz 66 anos com viagem no tempo','https://www.cultura.df.gov.br/catetinho-faz-66-anos-com-viagem-no-tempo/','agua'],
+ ['Agência Brasília','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://www.agenciabrasilia.df.gov.br/2023/12/05/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua'],
+ ['Secec-DF','Catetinho celebra 70 anos com programação cultural','https://www.cultura.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico','agua'],
+ ['Visite Brasília','Água de Beber, filme imersivo que revive o encontro de Tom Jobim e Vinicius, integra os 70 anos do Catetinho','https://visitebrasilia.com.br/noticias/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua'],
+ ['Visite Brasília','Catetinho faz 66 anos com filme de realidade virtual','https://visitebrasilia.com.br/blog/9545-catetinho-faz-66-anos-com-filme-de-realidade-virtual','agua'],
+ ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/menos-e-mais-flavio-venturini-e-samuel-rosa-veja-os-eventos-do-fim-de-semana-no-df-13112026/','agua'],
+ ['Jornal de Mato Grosso','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius','https://jornaldematogrosso.com.br/noticia/89572/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-mo.html','agua'],
+ ['Jornal Floripa','Água de Beber: filme em realidade virtual sobre Tom Jobim e Vinicius de Moraes','https://jornalfloripa.com.br/emcimadahora/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia/','agua'],
+ ['Curta Mais','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://curtamais.com.br/brasilia/2026/11/06/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua'],
+ ['Curta Mais','Eventos gratuitos para curtir em Brasília','https://curtamais.com.br/brasilia/2026/11/13/eventos-gratuitos-pra-curtir-em-brasilia/','agua'],
+ ['Agita Brasília','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://agitabrasilia.com/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua'],
+ ['Agita Brasília','Catetinho celebra 70 anos com programação cultural','https://agitabrasilia.com/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua'],
+ ['Agita Brasília','Eventos gratuitos para curtir em Brasília','https://agitabrasilia.com/eventos-gratuitos-pra-curtir-em-brasilia/','agua'],
+ ['Agita Brasília','Filme de realidade virtual marca os 66 anos do Catetinho','https://agitabrasilia.com/filme-de-realidade-virtual-marca-os-66-anos-do-catetinho/','agua'],
+ ['Portal DF Notícias','Água de Beber, filme em realidade virtual, no Museu do Catetinho','https://portaldfnoticias.com/distrito-federal-agua-de-beber-filme-em-realidade-virtual-museu-do-catetinho/','agua'],
+ ['Brasília Mais Notícias','Água de Beber integra a programação dos 70 anos do Catetinho','https://brasiliamaisnoticias.com.br/noticia/9909/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua'],
+ ['Expresso Candango','Catetinho celebra 70 anos com programação cultural','https://expressocandango.com.br/cidade/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-music/','agua'],
+ ['BSB Capital','Catetinho comemora 70 anos nesta terça','https://bsbcapital.com.br/catetinho-comemora-70-anos-nesta-terca-10/','agua'],
+ ['BSB Capital','Agenda cultural do fim de semana em Brasília','https://bsbcapital.com.br/menos-e-mais-volta-a-brasilia-para-gravar-dvd-neste-sabado-14/','agua'],
+ ['Cadê Brasília','O que fazer em Brasília neste fim de semana','https://cadebrasilia.com.br/2026/11/13/o-que-fazer-em-brasilia-neste-fim-de-semana-brasilia-tem-shows-festivais-e-eventos-gratuitos/','agua'],
+ ['Imprensa Pública','Catetinho comemora 70 anos com muita cultura e música','https://imprensapublica.com.br/catetinho-comemora-70-anos-com-muita-cultura-e-musica/','agua'],
+ ['Dicas da Capital','Catetinho comemora 70 anos com programação especial e gratuita','https://dicasdacapital.com.br/catetinho-comemora-70-anos-com-programacao-especial-e-gratuita/','agua'],
+ ['Jornal DF Notícias','Catetinho celebra 70 anos com programação cultural','https://jornaldfnoticias.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades/','agua'],
+ ['Portal do Callado','Catetinho celebra 70 anos com programação cultural no dia 10','https://portaldocallado.com.br/catetinho-celebra-70-anos-com-programacao-cultural-no-dia-10/','agua'],
+ ['São Sebastião Notícias','Catetinho celebra 70 anos com música, exposições e encontro com pioneiros','https://saosebastiaonoticias.com.br/noticia/14227/catetinho-celebra-70-anos-com-musica-exposicoes-e-encontro-com-pioneiros-de-brasilia.html','agua'],
+ ['AG Norte','Programação cultural especial nos 70 anos do Catetinho','https://agnorte.com.br/noticias/distrito-federal/2026/11/04/19588-programacao-cultural-especial-com-apresentacoes-musicais-e-exposicoes','agua'],
+ ['TV Movimento','Catetinho celebra 70 anos com programação cultural','https://tvmovimento.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua'],
+ ['Brasília Tudo de Bom','Programação dos 70 anos do Catetinho','https://brasiliatudodebom.com.br/index.php/2026/11/09/catetinho-70-anos-programacao/','agua'],
+ ['BSBR News','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius','https://bsbrnews.com.br/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia/','agua'],
+ ['Todas as Notícias','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius','https://todasasnoticias.com.br/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia/','agua'],
+ ['Brasília in Foco','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://brasiliainfoco.com/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua'],
+ ['Correio Braziliense','Experiência imersiva no Panteão da Pátria recria atuação de Anna Nery','https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html','heroina'],
+ ['g1','Panteão da Pátria, em Brasília, leva visitantes à Guerra do Paraguai usando realidade virtual','https://g1.globo.com/df/distrito-federal/noticia/2026/07/25/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video.ghtml','heroina'],
+ ['g1 · vídeo','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://g1.globo.com/df/distrito-federal/video/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual-14809683.ghtml','heroina'],
+ ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/capital-moto-week-ze-vaqueiro-e-humberto-gessinger-veja-os-eventos-do-fim-de-semana-no-df-24072026/','heroina'],
+ ['Jornal de Brasília','Panteão da Pátria inaugura experiência em realidade virtual','https://jornaldebrasilia.com.br/entretenimento/panteao-da-patria-inaugura-experiencia-em-realidade-virtual/','heroina'],
+ ['CBN Brasília · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/4GKyOQUNZuaMmA5sNTBd6I','heroina'],
+ ['Visite Brasília','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://visitebrasilia.com.br/noticias/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai','heroina'],
+ ['Cultura FM · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/2GaAWv4IXciOBp1lO1w08B','heroina'],
+ ['Curta Mais','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://curtamais.com.br/brasilia/2026/07/17/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
+ ['Dicas da Capital','Panteão da Pátria ganha instalação em realidade virtual','https://dicasdacapital.com.br/panteao-da-patria-ganha-instalacao-em-realidade-virtual/','heroina'],
+ ['Roteiro Baby','Grátis: Panteão da Pátria ganha experiência em realidade virtual','https://roteirobaby.com.br/2026/07/gratis-panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai.html','heroina'],
+ ['Deu Bom Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.deubombrasilia.com.br/post/pante%C3%A3o-da-p%C3%A1tria-ganha-experi%C3%AAncia-em-realidade-virtual-que-leva-visitantes-%C3%A0-guerra-do-paraguai','heroina'],
+ ['Alô Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.alobrasilia.com.br/2026/07/panteao-da-patria-ganha-experiencia-em.html','heroina'],
+ ['Portal DF Notícias','Panteão da Pátria ganha experiência em realidade virtual','https://portaldfnoticias.com/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
+ ['Giro Cultural BSB','Panteão da Pátria ganha experiência em realidade virtual','http://giroculturalbsb.com.br/2026/07/15/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
+ ['Traços Brasil','Agenda cultural do DF: o que fazer entre 17 e 24 de julho','https://tracosbrasil.com.br/blogs/materias/df-agenda-cultural-o-que-fazer-entre-17-e-24-de-julho','heroina'],
+ ['Olhar da Notícia','Realidade virtual no Panteão da Pátria leva à Guerra do Paraguai','https://olhardanoticia.com.br/realidade-virtual-panteao-da-patria-guerra-do-paraguai/','heroina'],
+ ['Rádio Zoom','Panteão da Pátria leva visitantes à Guerra do Paraguai usando realidade virtual','https://radiozoom.com.br/site2/noticias/panteo-da-ptria-em-braslia-leva-visitantes-guerra-do-paraguai-usando-realidade-virtual-veja-vdeo','heroina'],
+ ['Diário do Estado (GO)','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://diariodoestadogo.com.br/brasilia-df-panteao-da-patria-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual/','heroina'],
+ ['Observatório da Publicidade','Panteão da Pátria leva visitantes à Guerra do Paraguai usando realidade virtual','https://www.observatoriopub.com/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video/','heroina'],
+ ['Portal de Guaçuí','Panteão da Pátria leva visitantes à Guerra do Paraguai usando realidade virtual','https://portaldeguacui.com.br/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video/','heroina'],
+ ['Agência Senado','Visitantes já podem assistir filme 3D sobre Abdias Nascimento','https://www12.senado.leg.br/noticias/materias/2024/11/22/visitantes-ja-podem-assistir-filme-3d-sobre-abdias-nascimento','senado'],
+ ['Senado Federal','Programa de visitação do Senado incorpora filme de realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual','senado'],
+ ['Senado Federal','Senado apresenta “Encontro com Darcy”, filme em realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360','senado'],
+ ['TV Senado','Senado leva o filme “Encontro com Darcy” à Universidade de Brasília','https://www12.senado.leg.br/noticias/videos/2026/04/senado-leva-o-filme-encontro-com-darcy-a-universidade-de-brasilia','senado'],
+ ['Agência Senado','Senado exibe filme em realidade virtual sobre Darcy em evento sobre inovação','https://www12.senado.leg.br/noticias/materias/2026/05/25/senado-exibe-filme-em-realidade-virtual-sobre-darcy-em-evento-sobre-inovacao','senado'],
+ ['Senado Federal','Senado resgata pioneirismo feminino com filme em realidade virtual sobre Eunice Michiles','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles','senado'],
+ ['Senado Federal','Visita ao Congresso Nacional inclui filme sobre atuação da primeira senadora','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-ao-congresso-nacional-incluiu-filme-sobre-atuacao-da-primeira-senadora','senado'],
+ ['Senado Federal','Visita 360: Senado leva cinema de realidade virtual ao 59º Festival de Brasília','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-360-senado-leva-cinema-de-realidade-virtual-ao-59o-festival-de-brasilia','senado'],
+ ['g1 Bem Estar','Realidade virtual leva idosos a cenários exuberantes com narração de autores conhecidos','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml','zen'],
+ ['TV Cultura','Reportagem sobre as sessões do VR.Zen com pessoas idosas','https://youtu.be/GLar7KY2nBI','zen'],
+ ['Agência Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen'],
+ ['Jornal de Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://jornaldebrasilia.com.br/brasilia/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen'],
+ ['Neoenergia','Projeto aposta em realidade virtual para levar ao público do DF experiências lúdicas sobre vida e felicidade','https://www.neoenergia.com/web/brasilia/w/projeto-aposta-realidade-virtual-levar-publico-df-experiencias-ludicas-vida-felicidade','zen'],
+ ['Agência Brasília','Espaços culturais do DF oferecem opções para todas as idades','https://agenciabrasilia.df.gov.br/2023/11/16/espacos-culturais-do-df-oferecem-opcoes-aos-brasilienses-de-todas-as-idades/','zen'],
+ ['Metrô-DF','VR.Zen nas estações do Metrô-DF','https://metro.df.gov.br/?p=65642','zen'],
+ ['EG News','Projeto aposta em realidade virtual para levar ao público do DF experiências sobre a vida e a felicidade','https://egnews.com.br/secretarias-administracoes-empresas/projeto-aposta-em-realidade-virtual-para-levar-ao-publico-do-distrito-federal-experiencias-ludicas-sobre-a-vida-e-sobre-felicidade/','zen'],
+ ['Correio Braziliense','Mostra na Praça dos Três Poderes redimensiona Brasília pelo cinema','https://www.correiobraziliense.com.br/diversao-e-arte/2023/03/5081937-mostra-na-praca-dos-tres-poderes-redimensiona-brasilia-pelo-cinema.html','mostra'],
+ ['g1 DF1 · vídeo','Diversão e Arte, com Márcia Witczak','https://g1.globo.com/df/distrito-federal/df1/video/diversao-e-arte-com-marcia-witczak-11476449.ghtml','mostra'],
+ ['Agência Brasília','Panteão exibe filmes em realidade virtual','https://www.agenciabrasilia.df.gov.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
+ ['Correio Braziliense · Capital S/A','Panteão reaberto com filmes imersivos','https://blogs.correiobraziliense.com.br/capital-sa/2023/03/20/panteao-reaberto-com-filmes-imersivos/','mostra'],
+ ['Secec-DF','Panteão exibe filmes em realidade virtual','https://www.cultura.df.gov.br/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
+ ['Visite Brasília','Panteão da Pátria é reaberto ao público com Mostra de Realidade Virtual Brasiliense','https://visitebrasilia.com.br/noticias/panteao-da-patria-e-reaberto-ao-publico-com-mostra-de-realidade-virtual-brasiliense','mostra'],
+ ['Agita Brasília','Panteão exibe filmes em realidade virtual','https://agitabrasilia.com/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
+ ['Mais Brasília','Panteão exibe filmes em realidade virtual com entrada gratuita','https://www.maisbrasilia.com/divirta-se/em-brasilia-panteao-exibe-filmes-em-realidade-virtual-com-entrada-gratuita/','mostra'],
+ ['Meu Quadradinho','12 filmes de realidade virtual no Panteão','https://meuquadradinho.com.br/noticia/10199/12-filmes-de-realidade-virtual-no-panteao.html','mostra'],
+ ['Eldo Gomes','O que fazer em Brasília: visita ao Panteão da Pátria com tecnologia','https://www.eldogomes.com.br/o-que-fazer-em-brasilia-visita-ao-panteao-da-patria-com-tecnologia/','mostra'],
+ ['TV Globo · Bom Dia DF','Tecnologia ajuda o turismo na pandemia','https://globoplay.globo.com/v/9071089/','patrimonio'],
+ ['CBN','Brasília é escolhida para projeto pioneiro de realidade virtual','https://cbn.globoradio.globo.com/media/audio/324498/brasilia-e-escolhida-para-projeto-pioneiro-de-real.htm','patrimonio'],
+ ['Correio Braziliense','Brasília será pioneira de projeto de realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2020/11/4891770-brasilia-sera-pioneira-de-projeto-de-realidade-virtual.html','patrimonio'],
+ ['Correio Braziliense','Projeto permitirá passeio pela arquitetura de Brasília em realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2021/01/4902764-projeto-permitira-passeio-pela-arquitetura-de-brasilia-em-realidade-virtual.html','patrimonio'],
+ ['Metrópoles · Janela Indiscreta','Brasília será a 1ª capital a ganhar roteiro turístico em realidade virtual','https://www.metropoles.com/colunas-blogs/janela-indiscreta/brasilia-sera-a-1a-capital-a-ganhar-roteiro-turistico-em-realidade-virtual','patrimonio'],
+ ['Agência Brasília','Brasília estreará projeto nacional de realidade virtual','https://www.agenciabrasilia.df.gov.br/2021/01/26/brasilia-estreara-projeto-nacional-de-realidade-virtual/','patrimonio'],
+ ['Jornal de Brasília','Brasília atinge meta e larga na frente em projeto de realidade virtual','https://jornaldebrasilia.com.br/cidades/brasilia-atinge-meta-e-larga-na-frente-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['Jornal de Brasília','Turismo sem sair de casa','https://jornaldebrasilia.com.br/brasilia/turismo-sem-sair-de-casa/','patrimonio'],
+ ['Setur-DF','Brasília Patrimônio Mundial em realidade virtual','http://www.setur.df.gov.br/brasilia-patrimonio-mundial-em-realidade-virtual/','patrimonio'],
+ ['Visite Brasília','Brasília larga na frente em projeto de realidade virtual nos patrimônios mundiais brasileiros','https://visitebrasilia.com.br/noticia/brasilia-atinge-meta-de-arrecadacao-e-larga-na-frente-em-projeto-de-realidade-virtual-nos-patrimonios-mundiais-brasileiros/','patrimonio'],
+ ['Mercado & Eventos','Brasília fará parte de projeto de realidade virtual da OCBPM','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/brasilia-fara-parte-de-projeto-de-realidade-virtual-da-ocbpm/','patrimonio'],
+ ['Mercado & Eventos','Setur-DF lança tecnologia 3D no encontro das cidades Patrimônio Mundial','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/setur-df-vai-lancar-tecnologia-3d-durante-encontro-das-cidades-patrimonio-mundial/','patrimonio'],
+ ['GPS Lifetime','Projeto terá experiência imersiva em realidade virtual em Brasília','https://gpslifetime.com.br/conteudo/lifestyle/explora/94/realidade-virtual-projeto-tera-experiencia-imersiva-em-brasilia','patrimonio'],
+ ['Repórter Brasília','Brasília atinge meta e larga na frente em projeto de realidade virtual','https://reporterbrasilia.com.br/brasilia-atinge-meta-de-arrecadacao-e-larga-na-frente-em-projeto-de-realidade-virtual-nos-patrimonios-mundiais-brasileiros/','patrimonio'],
+ ['Imprensa Pública','Brasília será pioneira em projeto de realidade virtual','https://imprensapublica.com.br/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['61 Brasília','Brasília será pioneira em projeto de realidade virtual','https://61brasilia.com/2020/12/05/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['SOS Brasília','Brasília será pioneira em projeto de realidade virtual','https://sosbrasilia.com.br/tecnologia/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['Times Brasília','Brasília será pioneira em projeto de realidade virtual','https://timesbrasilia.com.br/2020/12/04/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['Estilozzo','33 anos: Brasília é Patrimônio Mundial e será pioneira em projeto de realidade virtual','https://www.estilozzo.com/33-anos-brasilia-e-patrimonio-mundial-pela-unesco-e-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
+ ['Blog do Paulo Melo','Brasília Patrimônio Mundial: conheça o projeto','https://www.paulomelo.blog.br/2020/12/brasilia-patrimonio-mundial-conheca.html','patrimonio'],
+ ['Nicaporai','Brasília atinge meta de arrecadação em projeto de realidade virtual','https://www.nicaporai.com/2021/01/brasilia-atinge-meta-de-arrecadacao-em.html','patrimonio'],
+ ['Metrópoles','Curta brasiliense ganha prêmio em festival de cinema na África do Sul','https://www.metropoles.com/entretenimento/cinema/curta-brasiliense-ganha-premio-em-festival-de-cinema-na-africa-do-sul','heroina'],
+ ['g1','Festival Curta Brasília chega à 7ª edição com cem filmes do Brasil e do mundo','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2018/12/13/festival-curta-brasilia-chega-a-7a-edicao-com-cem-filmes-do-brasil-e-do-mundo.ghtml','heroina'],
+ ['g1 · vídeo','G1 Cultural: diretores de Brasília gravam curta em realidade virtual com câmera 360°','http://g1.globo.com/distrito-federal/videos/v/g1-cultural-diretores-de-brasilia-gravam-curta-em-realidade-virtual-com-camera-360o/7180048/','heroina'],
+ ['Mundo VR','Anna Nery 1868, filme em realidade virtual, será lançado na sexta-feira','https://mundovr.com.br/2018/12/10/anna-nery-1868-filme-em-realidade-virtual-sera-lancado-sexta-feira-14-12/','heroina'],
+ ['Festival de Gramado','Mostra Cinematic VR 360','http://www.festivaldegramado.net/mostra-cinematic-vr-360/','heroina'],
+ ['Tela Viva','Ficção brasileira em realidade virtual interativa será lançada em novembro','https://telaviva.com.br/01/11/2019/ficcao-brasileira-em-realidade-virtual-interativa-sera-lancada-em-novembro/','herois'],
+ ['Mundo VR','Conheça Heróis do Rio Madeira, uma experiência imersiva interativa','http://mundovr.com.br/2019/11/02/conheca-herois-do-rio-madeira-uma-experiencia-imersiva-interativa/','herois'],
+ ['Correio Braziliense','Vídeos com tecnologia de realidade virtual têm Brasília como cenário','https://www.correiobraziliense.com.br/app/noticia/tecnologia/2015/09/17/interna_tecnologia,499070/videos-com-tecnologia-de-realidade-virtual-tem-brasilia-como-cenario.shtml','b360'],
+ ['g1','Campanha rejeitada por cliente no DF vira projeto de realidade virtual','http://g1.globo.com/distrito-federal/noticia/2016/01/campanha-rejeitada-por-cliente-no-df-vira-projeto-de-realidade-virtual-videos.html','b360'],
+ ['R7','Jovens empreendedores de Brasília criam janela para o mundo com realidade virtual','https://noticias.r7.com/distrito-federal/jovens-empreendedores-de-brasilia-criam-janela-para-o-mundo-com-realidade-virtual-09112015','b360'],
+ ['VRFocus','New VR film series Brasília 360 launches first episode','https://www.vrfocus.com/2015/09/new-vr-film-series-brasilia-360-launches-first-episode/','b360'],
+ ['Virtual Reality Reporter','360 video collection, part 7','https://virtualrealityreporter.com/360-video-collection-part-7/','b360'],
+ ['Manual do Usuário','Realidade virtual e conteúdo','https://manualdousuario.net/realidade-virtual-conteudo/','b360']
+];
+/* clipping */
+{
+ const chips=document.getElementById('chips'),clip=document.getElementById('clip'),more=document.getElementById('more');
+ let cur='all',open=false;const LIM=8;
+ const TOP=[48, 10, 77, 69, 85, 99, 121, 116, 126, 49, 0, 71, 74, 78, 1, 11, 95, 118];
+ const MIX=(()=>{const o=TOP.map(i=>CL[i]),g=Object.keys(PJ).map(k=>CL.filter((c,i)=>c[3]===k&&!TOP.includes(CL.indexOf(c))));for(let i=0;o.length<CL.length;i++)g.forEach(a=>{if(a[i])o.push(a[i])});return o})();
+ const keys=['all',...Object.keys(PJ).filter(k=>!NOCHIP.includes(k))];
+ chips.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${k==='all'?'Todos':esc(PJ[k])}<em>${k==='all'?CL.length:CL.filter(c=>c[3]===k).length}</em></button>`).join('');
+ const draw=()=>{
+  const rows=cur==='all'?MIX:CL.filter(c=>c[3]===cur);
+  const show=(cur==='all'&&!open)?rows.slice(0,LIM):rows;
+  clip.innerHTML=show.map(c=>`<li><a href="${c[2]}" target="_blank" rel="noopener"><span class="src">${esc(c[0])}${cur==='all'?`<span class="pj">${esc(PJ[c[3]])}</span>`:''}</span><span class="tt">${esc(c[1])}</span><span class="go">${arrow}</span></a></li>`).join('');
+  more.hidden=!(cur==='all'&&!open&&rows.length>LIM);
+  more.textContent=`Ver todas as ${rows.length} matérias`;
+ };
+ chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;open=false;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+ more.addEventListener('click',()=>{open=true;draw()});
+ draw();
+}
+
+
+document.querySelectorAll('.rv').forEach(el=>el.classList.add('in'));
+</script>
+</body>
+</html>

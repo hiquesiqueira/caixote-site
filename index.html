@@ -856,8 +856,9 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
 
 /* depoimentos */
 .about .bga{opacity:1;-webkit-mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%);mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%)}
-.about .bga .art{position:absolute;left:0;right:0;top:-80%;width:100%;height:170%;overflow:visible}
-.dlab{margin:clamp(48px,6vw,80px) 0 14px!important;text-align:center}
+.about .bga .art{position:absolute;left:0;right:0;top:-100%;width:100%;height:175%;overflow:visible}
+.dsec{background:#000;padding:clamp(40px,5vw,72px) 0 clamp(24px,3vw,44px);position:relative}
+.dlab{margin:0 0 14px!important;text-align:center}
 .dcar{position:relative;max-width:900px;margin:0 auto;padding:clamp(32px,4.5vw,56px) clamp(16px,3vw,40px) clamp(22px,3vw,32px);background:rgba(0,0,0,.62);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);border:1px solid rgba(255,255,255,.08);border-radius:28px}
 .dvp{overflow:hidden}
 .dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
@@ -890,6 +891,12 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
 .posts .go::after{font-size:24px;color:var(--link)}
 @media(max-width:1000px){.posts .plist{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.posts a{flex-wrap:wrap;gap:4px 12px}.posts .src{width:100%}}
+
+/* clipping compacto */
+section.press{padding:clamp(60px,7vw,100px) 0}
+.press .outlets{margin-top:28px;padding:18px 0}
+.press .clip{margin-top:8px}
+.press .more{margin-top:20px}
 </style>
 </head>
 <body>
@@ -928,8 +935,19 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
 
 
 
-<div class="q3sec">
-  <figure class="q3 rv"><div class="vrf-in"><img src="img/quest3.webp" alt="Óculos de realidade virtual Meta Quest 3" width="926" height="594"></div></figure>
+<div class="dsec" id="depoimentos">
+ <div class="wrap">
+  <div class="kick dlab rv">Depoimentos</div>
+  <div class="dcar rv" aria-roledescription="carrossel" aria-label="Depoimentos do público">
+   <div class="dvp"><div class="dtrack" aria-live="off">
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="2 de 4" aria-hidden="true"><blockquote><p>Uma experiência tão profunda, tão linda. Ver Tom Jobim e Vinicius de Moraes criando arte. E ver artistas criarem isso em VR com essa qualidade... me deixou arrepiada.</p></blockquote><figcaption><img src="img/dep-mariapaula.jpg" alt="Maria Paula" width="240" height="240" loading="lazy" decoding="async"><div><b>Maria Paula</b><span>Atriz, apresentadora e Embaixadora da Paz</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="3 de 4" aria-hidden="true"><blockquote><p>É como entrar no túnel do tempo, uma super experiência, tocante, comovente. Estou deslumbrado. É pouco tempo e passa tão rápido.</p></blockquote><figcaption><img src="img/dep-bartolomeu.jpg" alt="Bartolomeu Rodrigues" width="240" height="240" loading="lazy" decoding="async"><div><b>Bartolomeu Rodrigues</b><span>Secretário de Cultura do DF</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="4 de 4" aria-hidden="true"><blockquote><p>Amei demais. Se eu já achava bonita, agora estou achando ainda mais bonita a natureza.</p></blockquote><figcaption><img src="img/dep-elvira.jpg" alt="Elvira Araújo" width="240" height="240" loading="lazy" decoding="async"><div><b>Elvira Araújo</b><span>Aposentada, 89 anos</span></div></figcaption></figure>
+   </div></div>
+   <div class="dctl"><button type="button" class="dar" data-d="-1" aria-label="Depoimento anterior">&#8249;</button><div class="ddots" role="group" aria-label="Escolher depoimento"></div><button type="button" class="dar" data-d="1" aria-label="Próximo depoimento">&#8250;</button></div>
+  </div>
+ </div>
 </div>
 
 <section class="about dk" id="quem">
@@ -944,16 +962,6 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
   <blockquote class="quote rv">
    <p>“Um projeto deu certo quando a pessoa tira os óculos e passa a enxergar o mundo aqui fora de outro jeito.”</p>
   </blockquote>
-  <div class="kick dlab rv">Depoimentos</div>
-  <div class="dcar rv" aria-roledescription="carrossel" aria-label="Depoimentos do público">
-   <div class="dvp"><div class="dtrack" aria-live="off">
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="2 de 4" aria-hidden="true"><blockquote><p>Uma experiência tão profunda, tão linda. Ver Tom Jobim e Vinicius de Moraes criando arte. E ver artistas criarem isso em VR com essa qualidade... me deixou arrepiada.</p></blockquote><figcaption><img src="img/dep-mariapaula.jpg" alt="Maria Paula" width="240" height="240" loading="lazy" decoding="async"><div><b>Maria Paula</b><span>Atriz, apresentadora e Embaixadora da Paz</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="3 de 4" aria-hidden="true"><blockquote><p>É como entrar no túnel do tempo, uma super experiência, tocante, comovente. Estou deslumbrado. É pouco tempo e passa tão rápido.</p></blockquote><figcaption><img src="img/dep-bartolomeu.jpg" alt="Bartolomeu Rodrigues" width="240" height="240" loading="lazy" decoding="async"><div><b>Bartolomeu Rodrigues</b><span>Secretário de Cultura do DF</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="4 de 4" aria-hidden="true"><blockquote><p>Amei demais. Se eu já achava bonita, agora estou achando ainda mais bonita a natureza.</p></blockquote><figcaption><img src="img/dep-elvira.jpg" alt="Elvira Araújo" width="240" height="240" loading="lazy" decoding="async"><div><b>Elvira Araújo</b><span>Aposentada, 89 anos</span></div></figcaption></figure>
-   </div></div>
-   <div class="dctl"><button type="button" class="dar" data-d="-1" aria-label="Depoimento anterior">&#8249;</button><div class="ddots" role="group" aria-label="Escolher depoimento"></div><button type="button" class="dar" data-d="1" aria-label="Próximo depoimento">&#8250;</button></div>
-  </div>
  </div>
 </section>
 <section class="what" id="fazemos">
@@ -1095,13 +1103,12 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
  <div class="wrap">
   <div class="kick rv">Clipping</div>
   <h2 class="disp rv">Na imprensa</h2>
-  <p class="lead rv" style="margin-top:26px">Cada estreia vira notícia. Uma amostra do que saiu sobre os nossos projetos, da capa do Correio Braziliense ao g1 e às TVs de Brasília.</p>
+  <p class="lead rv" style="margin-top:20px">Cada estreia vira notícia. Alguns destaques do que saiu sobre os nossos projetos.</p>
   <div class="outlets rv"><span class="lb">Saiu em</span>
    <div class="omq"><div class="otrack"><img src="img/logo/p-correio.png" alt="Correio Braziliense"><img src="img/logo/p-g1.png" alt="g1"><img src="img/logo/p-metropoles.png" alt="Metrópoles"><img src="img/logo/p-r7.png" alt="R7"><img src="img/logo/p-band.png" alt="Band"><img src="img/logo/p-sbt.png" alt="SBT"><img src="img/logo/p-vrfocus.png" alt="VRFocus"><img src="img/logo/p-telaviva.png" alt="Tela Viva"><span class="odup"><img aria-hidden="true" alt="" src="img/logo/p-correio.png"><img aria-hidden="true" alt="" src="img/logo/p-g1.png"><img aria-hidden="true" alt="" src="img/logo/p-metropoles.png"><img aria-hidden="true" alt="" src="img/logo/p-r7.png"><img aria-hidden="true" alt="" src="img/logo/p-band.png"><img aria-hidden="true" alt="" src="img/logo/p-sbt.png"><img aria-hidden="true" alt="" src="img/logo/p-vrfocus.png"><img aria-hidden="true" alt="" src="img/logo/p-telaviva.png"></span></div></div>
   </div>
-  <div class="chips rv" id="chips" role="group" aria-label="Filtrar matérias por projeto"></div>
   <ul class="clip" id="clip"></ul>
-  <button class="btn ghost more" id="more" type="button">Ver mais matérias</button>
+  <a class="btn ghost more" id="more" href="clipping.html" target="_blank" rel="noopener">Ver todo o clipping</a>
  </div>
 </section>
 
@@ -1416,24 +1423,11 @@ const LW={'sa-indie':640,secec23:449,'vrfest-mx':494,xrar:341},LH={'sa-indie':29
 document.getElementById('laurels').innerHTML=AW.map(a=>`<div class="lau rv${a[5]?' lo':''}">${a[5]?`<img class="lgl" src="img/laurel/${a[5]}.png" alt="Laurel ${esc(a[0])} ${esc(a[2])}" width="${LW[a[5]]||400}" height="${LH[a[5]]||300}" decoding="async">`:laurel}<span>${esc(a[0])}</span><b>${esc(a[2])}</b><span>${esc(a[1])}, ${esc(a[3])}</span><em>${esc(a[4])}</em></div>`).join('');
 document.getElementById('laurels').insertAdjacentHTML('beforeend','<div class="lau rv lo"><img class="lgl" src="img/logo/marche.png" alt="Marché du Film, Festival de Cannes" width="469" height="301" decoding="async"><p class="mdft">O catálogo da Caixote foi exibido no Marché du Film, em Cannes.</p></div>');
 
-/* clipping */
+/* clipping (destaques) */
 {
- const chips=document.getElementById('chips'),clip=document.getElementById('clip'),more=document.getElementById('more');
- let cur='all',open=false;const LIM=8;
- const TOP=[48, 10, 77, 69, 85, 99, 121, 116, 126, 49, 0, 71, 74, 78, 1, 11, 95, 118];
- const MIX=(()=>{const o=TOP.map(i=>CL[i]),g=Object.keys(PJ).map(k=>CL.filter((c,i)=>c[3]===k&&!TOP.includes(CL.indexOf(c))));for(let i=0;o.length<CL.length;i++)g.forEach(a=>{if(a[i])o.push(a[i])});return o})();
- const keys=['all',...Object.keys(PJ).filter(k=>!NOCHIP.includes(k))];
- chips.innerHTML=keys.map(k=>`<button type="button" data-k="${k}" aria-pressed="${k==='all'}">${k==='all'?'Todos':esc(PJ[k])}<em>${k==='all'?CL.length:CL.filter(c=>c[3]===k).length}</em></button>`).join('');
- const draw=()=>{
-  const rows=cur==='all'?MIX:CL.filter(c=>c[3]===cur);
-  const show=(cur==='all'&&!open)?rows.slice(0,LIM):rows;
-  clip.innerHTML=show.map(c=>`<li><a href="${c[2]}" target="_blank" rel="noopener"><span class="src">${esc(c[0])}${cur==='all'?`<span class="pj">${esc(PJ[c[3]])}</span>`:''}</span><span class="tt">${esc(c[1])}</span><span class="go">${arrow}</span></a></li>`).join('');
-  more.hidden=!(cur==='all'&&!open&&rows.length>LIM);
-  more.textContent=`Ver todas as ${rows.length} matérias`;
- };
- chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cur=b.dataset.k;open=false;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
- more.addEventListener('click',()=>{open=true;draw()});
- draw();
+ const clip=document.getElementById('clip'),more=document.getElementById('more');
+ clip.innerHTML=FEAT.map(f=>`<li><a href="${f.u}" target="_blank" rel="noopener"><span class="src">${esc(f.o)}<span class="pj">${esc(f.m)}</span></span><span class="tt">${esc(f.t)}</span><span class="go">${arrow}</span></a></li>`).join('');
+ more.textContent=`Ver todas as ${CL.length} matérias`;
 }
 
 /* nav e revelação */
