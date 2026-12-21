@@ -860,7 +860,7 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
 /* depoimentos */
 .dsec{background:#000;padding:clamp(40px,5vw,72px) 0;position:relative}
 .dlab{margin:clamp(64px,8vw,110px) 0 14px!important;text-align:center}
-.dcar{position:relative;max-width:900px;margin:clamp(64px,8vw,110px) auto 0;padding:clamp(32px,4.5vw,56px) clamp(16px,3vw,40px) clamp(22px,3vw,32px);background:linear-gradient(180deg,rgba(43,184,230,.13),rgba(43,184,230,.07));-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);border:1px solid rgba(43,184,230,.22);border-radius:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.dcar{position:relative;max-width:900px;margin:clamp(40px,5vw,72px) auto 0;padding:clamp(32px,4.5vw,56px) clamp(16px,3vw,40px) clamp(22px,3vw,32px);background:linear-gradient(180deg,rgba(43,184,230,.13),rgba(43,184,230,.07));-webkit-backdrop-filter:blur(16px) saturate(130%);backdrop-filter:blur(16px) saturate(130%);border:1px solid rgba(43,184,230,.22);border-radius:28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
 .dvp{overflow:hidden}
 .dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .dslide{flex:0 0 100%;min-width:0;background:transparent;padding:0 clamp(8px,4vw,56px);text-align:center;display:flex;flex-direction:column;align-items:center}
@@ -881,7 +881,7 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
 @media (prefers-reduced-motion:reduce){.dtrack{transition:none}}
 
 /* blog compacto */
-section.posts{padding:clamp(60px,7vw,100px) 0}
+section.posts{padding:clamp(48px,6vw,84px) 0}
 .posts .lead{margin-top:16px!important}
 .posts .plist{margin-top:32px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
 .posts a{flex-direction:row;align-items:center;gap:16px;border-radius:16px;padding:16px 20px}
@@ -894,10 +894,15 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
 @media(max-width:520px){.posts a{flex-wrap:wrap;gap:4px 12px}.posts .src{width:100%}}
 
 /* clipping compacto */
-section.press{padding:clamp(60px,7vw,100px) 0}
+section.press{padding:clamp(48px,6vw,84px) 0}
 .press .outlets{margin-top:28px;padding:18px 0}
-.press .clip{margin-top:8px}
-.press .more{margin-top:20px}
+.press .more{margin-top:22px}
+
+/* menos espaço vazio entre seções */
+section{padding:clamp(64px,7.5vw,112px) 0}
+.stats{padding-bottom:clamp(56px,7vw,96px)}
+.what{padding-top:clamp(48px,6vw,88px)}
+.contact{padding:clamp(88px,11vw,150px) 0}
 </style>
 </head>
 <body>
@@ -1102,11 +1107,9 @@ section.press{padding:clamp(60px,7vw,100px) 0}
  <div class="wrap">
   <div class="kick rv">Clipping</div>
   <h2 class="disp rv">Na imprensa</h2>
-  <p class="lead rv" style="margin-top:20px">Cada estreia vira notícia. Alguns destaques do que saiu sobre os nossos projetos.</p>
   <div class="outlets rv"><span class="lb">Saiu em</span>
    <div class="omq"><div class="otrack"><img src="img/logo/p-correio.png" alt="Correio Braziliense"><img src="img/logo/p-g1.png" alt="g1"><img src="img/logo/p-metropoles.png" alt="Metrópoles"><img src="img/logo/p-r7.png" alt="R7"><img src="img/logo/p-band.png" alt="Band"><img src="img/logo/p-sbt.png" alt="SBT"><img src="img/logo/p-vrfocus.png" alt="VRFocus"><img src="img/logo/p-telaviva.png" alt="Tela Viva"><span class="odup"><img aria-hidden="true" alt="" src="img/logo/p-correio.png"><img aria-hidden="true" alt="" src="img/logo/p-g1.png"><img aria-hidden="true" alt="" src="img/logo/p-metropoles.png"><img aria-hidden="true" alt="" src="img/logo/p-r7.png"><img aria-hidden="true" alt="" src="img/logo/p-band.png"><img aria-hidden="true" alt="" src="img/logo/p-sbt.png"><img aria-hidden="true" alt="" src="img/logo/p-vrfocus.png"><img aria-hidden="true" alt="" src="img/logo/p-telaviva.png"></span></div></div>
   </div>
-  <ul class="clip" id="clip"></ul>
   <a class="btn ghost more" id="more" href="clipping.html" target="_blank" rel="noopener">Ver todo o clipping</a>
  </div>
 </section>
@@ -1422,12 +1425,8 @@ const LW={'sa-indie':640,secec23:449,'vrfest-mx':494,xrar:341},LH={'sa-indie':29
 document.getElementById('laurels').innerHTML=AW.map(a=>`<div class="lau rv${a[5]?' lo':''}">${a[5]?`<img class="lgl" src="img/laurel/${a[5]}.png" alt="Laurel ${esc(a[0])} ${esc(a[2])}" width="${LW[a[5]]||400}" height="${LH[a[5]]||300}" decoding="async">`:laurel}<span>${esc(a[0])}</span><b>${esc(a[2])}</b><span>${esc(a[1])}, ${esc(a[3])}</span><em>${esc(a[4])}</em></div>`).join('');
 document.getElementById('laurels').insertAdjacentHTML('beforeend','<div class="lau rv lo"><img class="lgl" src="img/logo/marche.png" alt="Marché du Film, Festival de Cannes" width="469" height="301" decoding="async"><p class="mdft">O catálogo da Caixote foi exibido no Marché du Film, em Cannes.</p></div>');
 
-/* clipping (destaques) */
-{
- const clip=document.getElementById('clip'),more=document.getElementById('more');
- clip.innerHTML=FEAT.map(f=>`<li><a href="${f.u}" target="_blank" rel="noopener"><span class="src">${esc(f.o)}<span class="pj">${esc(f.m)}</span></span><span class="tt">${esc(f.t)}</span><span class="go">${arrow}</span></a></li>`).join('');
- more.textContent=`Ver todas as ${CL.length} matérias`;
-}
+/* clipping (botão) */
+{const more=document.getElementById('more');if(more)more.textContent=`Ver todas as ${CL.length} matérias no clipping`;}
 
 /* nav e revelação */
 const nav=document.getElementById('nav');
