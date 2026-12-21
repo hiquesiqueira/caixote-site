@@ -855,11 +855,11 @@ a.card{text-decoration:none;color:inherit}
 a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--link)}
 
 /* depoimentos */
-.about .bga{opacity:1;-webkit-mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%);mask-image:radial-gradient(150% 130% at 50% 45%,#000 64%,transparent 100%)}
-.about .bga .art{position:absolute;left:0;right:0;top:-100%;width:100%;height:175%;overflow:visible}
+.about .bga{opacity:1;-webkit-mask-image:radial-gradient(160% 150% at 50% 50%,#000 70%,transparent 100%);mask-image:radial-gradient(160% 150% at 50% 50%,#000 70%,transparent 100%)}
+.about .bga .art{position:absolute;left:0;right:0;top:-90%;width:100%;height:190%;overflow:visible}
 .dsec{background:#000;padding:clamp(40px,5vw,72px) 0;position:relative}
-.dlab{margin:0 0 14px!important;text-align:center}
-.dcar{position:relative;max-width:1000px;margin:0 auto;padding:clamp(36px,5vw,64px) clamp(20px,4vw,56px) clamp(24px,3vw,36px);background:var(--bg2);border-radius:28px}
+.dlab{margin:clamp(64px,8vw,110px) 0 14px!important;text-align:center}
+.dcar{position:relative;max-width:900px;margin:0 auto;padding:clamp(8px,1.5vw,16px) clamp(16px,3vw,40px) 0}
 .dvp{overflow:hidden}
 .dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
 .dslide{flex:0 0 100%;min-width:0;background:transparent;padding:0 clamp(8px,4vw,56px);text-align:center;display:flex;flex-direction:column;align-items:center}
@@ -868,7 +868,7 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
 .dslide blockquote p::before{content:"\201C"}.dslide blockquote p::after{content:"\201D"}
 .dslide .dsob{margin-top:14px;font-size:15px;color:var(--gold)}
 .dslide figcaption{margin-top:clamp(24px,3vw,34px);display:flex;align-items:center;gap:16px;text-align:left}
-.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--bg2),0 0 0 3px rgba(43,184,230,.6)}
+.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px #000,0 0 0 3px rgba(43,184,230,.6)}
 .dslide figcaption b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
 .dslide figcaption span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
 .dctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
@@ -947,12 +947,7 @@ section.press{padding:clamp(60px,7vw,100px) 0}
   <blockquote class="quote rv">
    <p>“Um projeto deu certo quando a pessoa tira os óculos e passa a enxergar o mundo aqui fora de outro jeito.”</p>
   </blockquote>
- </div>
-</section>
-
-<div class="dsec" id="depoimentos">
- <div class="wrap">
-  <div class="kick dlab rv">Depoimentos</div>
+  <div class="kick dlab rv" id="depoimentos">Depoimentos</div>
   <div class="dcar rv" aria-roledescription="carrossel" aria-label="Depoimentos do público">
    <div class="dvp"><div class="dtrack" aria-live="off">
    <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
@@ -963,7 +958,8 @@ section.press{padding:clamp(60px,7vw,100px) 0}
    <div class="dctl"><button type="button" class="dar" data-d="-1" aria-label="Depoimento anterior">&#8249;</button><div class="ddots" role="group" aria-label="Escolher depoimento"></div><button type="button" class="dar" data-d="1" aria-label="Próximo depoimento">&#8250;</button></div>
   </div>
  </div>
-</div>
+</section>
+
 <section class="what" id="fazemos">
  <div class="wrap">
   <div class="kick rv">O que fazemos</div>
