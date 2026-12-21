@@ -896,7 +896,7 @@ section.posts{padding:clamp(48px,6vw,84px) 0}
 /* clipping compacto */
 section.press{padding:clamp(48px,6vw,84px) 0}
 .press .outlets{margin-top:28px;padding:18px 0}
-.press .more{margin-top:22px}
+.press .more{margin-top:22px;display:inline-flex}
 
 /* menos espaço vazio entre seções */
 section{padding:clamp(64px,7.5vw,112px) 0}
@@ -1110,7 +1110,7 @@ section{padding:clamp(64px,7.5vw,112px) 0}
   <div class="outlets rv"><span class="lb">Saiu em</span>
    <div class="omq"><div class="otrack"><img src="img/logo/p-correio.png" alt="Correio Braziliense"><img src="img/logo/p-g1.png" alt="g1"><img src="img/logo/p-metropoles.png" alt="Metrópoles"><img src="img/logo/p-r7.png" alt="R7"><img src="img/logo/p-band.png" alt="Band"><img src="img/logo/p-sbt.png" alt="SBT"><img src="img/logo/p-vrfocus.png" alt="VRFocus"><img src="img/logo/p-telaviva.png" alt="Tela Viva"><span class="odup"><img aria-hidden="true" alt="" src="img/logo/p-correio.png"><img aria-hidden="true" alt="" src="img/logo/p-g1.png"><img aria-hidden="true" alt="" src="img/logo/p-metropoles.png"><img aria-hidden="true" alt="" src="img/logo/p-r7.png"><img aria-hidden="true" alt="" src="img/logo/p-band.png"><img aria-hidden="true" alt="" src="img/logo/p-sbt.png"><img aria-hidden="true" alt="" src="img/logo/p-vrfocus.png"><img aria-hidden="true" alt="" src="img/logo/p-telaviva.png"></span></div></div>
   </div>
-  <a class="btn ghost more" id="more" href="clipping.html" target="_blank" rel="noopener">Ver todo o clipping</a>
+  <a class="btn solid more" id="more" href="clipping.html" target="_blank" rel="noopener">Acessar clipping</a>
  </div>
 </section>
 
@@ -1425,8 +1425,6 @@ const LW={'sa-indie':640,secec23:449,'vrfest-mx':494,xrar:341},LH={'sa-indie':29
 document.getElementById('laurels').innerHTML=AW.map(a=>`<div class="lau rv${a[5]?' lo':''}">${a[5]?`<img class="lgl" src="img/laurel/${a[5]}.png" alt="Laurel ${esc(a[0])} ${esc(a[2])}" width="${LW[a[5]]||400}" height="${LH[a[5]]||300}" decoding="async">`:laurel}<span>${esc(a[0])}</span><b>${esc(a[2])}</b><span>${esc(a[1])}, ${esc(a[3])}</span><em>${esc(a[4])}</em></div>`).join('');
 document.getElementById('laurels').insertAdjacentHTML('beforeend','<div class="lau rv lo"><img class="lgl" src="img/logo/marche.png" alt="Marché du Film, Festival de Cannes" width="469" height="301" decoding="async"><p class="mdft">O catálogo da Caixote foi exibido no Marché du Film, em Cannes.</p></div>');
 
-/* clipping (botão) */
-{const more=document.getElementById('more');if(more)more.textContent=`Ver todas as ${CL.length} matérias no clipping`;}
 
 /* nav e revelação */
 const nav=document.getElementById('nav');
