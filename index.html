@@ -853,6 +853,43 @@ nav ul.navl a[aria-current="true"]{color:#fff;box-shadow:inset 0 -2px 0 var(--go
 .r3swap svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 a.card{text-decoration:none;color:inherit}
 a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;color:var(--link)}
+
+/* depoimentos */
+.deps{background:#000;padding:clamp(70px,9vw,130px) 0}
+.deps .dhead{text-align:center}
+.deps h2.disp{margin:0 auto}
+.dcar{position:relative;max-width:900px;margin:clamp(40px,5vw,64px) auto 0}
+.dvp{overflow:hidden;border-radius:28px}
+.dtrack{display:flex;transition:transform .8s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.dslide{flex:0 0 100%;min-width:0;background:var(--bg2);padding:clamp(34px,5vw,64px) clamp(24px,5vw,72px) clamp(30px,4vw,48px);text-align:center;display:flex;flex-direction:column;align-items:center}
+.dslide blockquote{margin:0}
+.dslide blockquote p{font-size:clamp(22px,2.6vw,34px);font-weight:600;line-height:1.25;letter-spacing:-.02em;color:var(--ink);max-width:30ch;margin:0 auto}
+.dslide blockquote p::before{content:"\201C"}.dslide blockquote p::after{content:"\201D"}
+.dslide .dsob{margin-top:14px;font-size:15px;color:var(--gold)}
+.dslide figcaption{margin-top:clamp(24px,3vw,34px);display:flex;align-items:center;gap:16px;text-align:left}
+.dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px var(--bg2),0 0 0 3px rgba(43,184,230,.55)}
+.dslide figcaption b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
+.dslide figcaption span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.dctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.dctl button.dar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;transition:background .25s,border-color .25s}
+.dctl button.dar:hover{background:var(--bg3);border-color:rgba(255,255,255,.3)}
+.ddots{display:flex;gap:10px}
+.ddots button{width:8px;height:8px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.28);cursor:pointer;transition:background .3s,width .3s}
+.ddots button[aria-current="true"]{background:var(--gold);width:24px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){.dtrack{transition:none}}
+
+/* blog compacto */
+section.posts{padding:clamp(60px,7vw,100px) 0}
+.posts .lead{margin-top:16px!important}
+.posts .plist{margin-top:32px;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 12px}
+.posts a{flex-direction:row;align-items:center;gap:16px;border-radius:16px;padding:16px 20px}
+.posts .src{flex:none;width:7.2em;font-size:12px;line-height:1.3}
+.posts .tt{flex:1;min-width:0;font-size:16px;line-height:1.3;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.posts .rs{display:none}
+.posts .go{margin:0;padding:0;flex:none;font-size:0}
+.posts .go::after{font-size:24px;color:var(--link)}
+@media(max-width:1000px){.posts .plist{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.posts a{flex-wrap:wrap;gap:4px 12px}.posts .src{width:100%}}
 </style>
 </head>
 <body>
@@ -907,6 +944,24 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
   <blockquote class="quote rv">
    <p>“Um projeto deu certo quando a pessoa tira os óculos e passa a enxergar o mundo aqui fora de outro jeito.”</p>
   </blockquote>
+ </div>
+</section>
+
+<section class="deps" id="depoimentos" aria-label="Depoimentos">
+ <div class="wrap">
+  <div class="dhead">
+   <div class="kick rv">Depoimentos</div>
+   <h2 class="disp rv">Quem viu, sentiu.</h2>
+  </div>
+  <div class="dcar rv" aria-roledescription="carrossel" aria-label="Depoimentos do público">
+   <div class="dvp"><div class="dtrack" aria-live="off">
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="2 de 4" aria-hidden="true"><blockquote><p>Uma experiência tão profunda, tão linda. Ver Tom Jobim e Vinicius de Moraes criando arte. E ver artistas criarem isso em VR com essa qualidade... me deixou arrepiada.</p></blockquote><figcaption><img src="img/dep-mariapaula.jpg" alt="Maria Paula" width="240" height="240" loading="lazy" decoding="async"><div><b>Maria Paula</b><span>Atriz, apresentadora e Embaixadora da Paz</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="3 de 4" aria-hidden="true"><blockquote><p>É como entrar no túnel do tempo, uma super experiência, tocante, comovente. Estou deslumbrado. É pouco tempo e passa tão rápido.</p></blockquote><figcaption><img src="img/dep-bartolomeu.jpg" alt="Bartolomeu Rodrigues" width="240" height="240" loading="lazy" decoding="async"><div><b>Bartolomeu Rodrigues</b><span>Secretário de Cultura do DF</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="4 de 4" aria-hidden="true"><blockquote><p>Amei demais. Se eu já achava bonita, agora estou achando ainda mais bonita a natureza.</p></blockquote><figcaption><img src="img/dep-elvira.jpg" alt="Elvira Araújo" width="240" height="240" loading="lazy" decoding="async"><div><b>Elvira Araújo</b><span>Aposentada, 89 anos</span></div></figcaption></figure>
+   </div></div>
+   <div class="dctl"><button type="button" class="dar" data-d="-1" aria-label="Depoimento anterior">&#8249;</button><div class="ddots" role="group" aria-label="Escolher depoimento"></div><button type="button" class="dar" data-d="1" aria-label="Próximo depoimento">&#8250;</button></div>
+  </div>
  </div>
 </section>
 
@@ -1593,6 +1648,25 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(paint)},{passiv
 const go=d=>{if(busy)return;const n=(cur+d+P.length)%P.length,q=P[n];busy=1;v.classList.add('swap');const im=new Image();im.onload=im.onerror=()=>{setTimeout(()=>{v.style.backgroundImage='url('+q.pano+')';v.dataset.ar=q.ar;v.setAttribute('aria-label',q.alt);cur=n;dispatchEvent(new Event('scroll'));v.classList.remove('swap');busy=0;const nx=new Image();nx.src=P[(n+d+P.length)%P.length].pano},220)};im.src=q.pano};
 document.querySelector('.r3swap').addEventListener('click',()=>go(1));
 addEventListener('load',()=>{setTimeout(()=>{const im=new Image();im.src=P[1].pano},1500)});})();
+</script>
+
+<script>
+(()=>{const c=document.querySelector('.dcar');if(!c)return;
+const tr=c.querySelector('.dtrack'),S=[...tr.children],dots=c.querySelector('.ddots'),n=S.length;let i=0,tm=0,hold=0;
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+dots.innerHTML=S.map((s,k)=>`<button type="button" aria-label="Depoimento ${k+1}"></button>`).join('');
+const D=[...dots.children];
+const go=k=>{i=(k+n)%n;tr.style.transform=`translateX(${-100*i}%)`;S.forEach((s,j)=>s.setAttribute('aria-hidden',j!==i));D.forEach((d,j)=>d.setAttribute('aria-current',j===i))};
+const stop=()=>{clearInterval(tm);tm=0};
+const start=()=>{stop();if(RM.matches||hold||document.hidden)return;tm=setInterval(()=>go(i+1),6500)};
+c.querySelectorAll('.dar').forEach(b=>b.addEventListener('click',()=>{go(i+ +b.dataset.d);start()}));
+D.forEach((d,k)=>d.addEventListener('click',()=>{go(k);start()}));
+c.addEventListener('mouseenter',()=>{hold=1;stop()});c.addEventListener('mouseleave',()=>{hold=0;start()});
+c.addEventListener('focusin',()=>{hold=1;stop()});c.addEventListener('focusout',()=>{hold=0;start()});
+let x0=null;c.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+c.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));start()}},{passive:true});
+document.addEventListener('visibilitychange',start);
+go(0);start();})();
 </script>
 </body>
 </html>
