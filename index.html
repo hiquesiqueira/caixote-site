@@ -962,6 +962,26 @@ section{padding:clamp(64px,7.5vw,112px) 0}
 .contact::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/topo.svg) right bottom/cover no-repeat;opacity:.22}
 /* 360 em destaque, com o cinza do catálogo e da exibição */
 .r360{background:#161617}
+/* ===== v18: fundo escuro com profundidade e atmosfera ===== */
+html{background:#04060a}
+body{background:transparent;position:relative}
+body::before{content:"";position:fixed;inset:-10vh -10vw;z-index:-2;pointer-events:none;
+background:
+radial-gradient(60% 45% at 18% 8%,rgba(43,184,230,.16),rgba(43,184,230,0) 70%),
+radial-gradient(55% 50% at 88% 38%,rgba(0,121,176,.14),rgba(0,121,176,0) 70%),
+radial-gradient(70% 55% at 30% 92%,rgba(120,70,40,.12),rgba(120,70,40,0) 70%),
+radial-gradient(120% 90% at 50% 50%,#0a1016 0%,#06090d 55%,#030406 100%);
+animation:atm 40s ease-in-out infinite alternate}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:screen;
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes atm{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-3vw,2vh,0) scale(1.06)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+section,.hero,.stats,.what,.marq,.films,.awards,.circ,.press,.partners,.dir,.contact,.posts,.dsec{background:transparent}
+.contact{background:transparent}
+footer{background:rgba(0,0,0,.35)}
+.r360{background:rgba(22,22,23,.82)}
+.circ .station,.circ .tile,.station .where div{background:rgba(0,0,0,.45)}
+.awards::before{content:"";display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/topo.svg) right bottom/cover no-repeat;opacity:.22;transform:none}
 </style>
 </head>
 <body>
