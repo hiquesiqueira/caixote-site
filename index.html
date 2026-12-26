@@ -1025,7 +1025,7 @@ footer{background:rgba(0,0,0,.35)}
   <span class="tag rv"><i></i>360°</span>
   <h2 class="disp rv">Olhe para onde quiser.</h2>
   <p class="rv">No cinema em realidade virtual, o enquadramento é de quem assiste. Role a página ou arraste para dar uma volta completa, e use o botão para trocar de cena.</p>
-  <div class="r3data" hidden><i data-pano="img/pano-annanery.jpg" data-ar="2.857" data-alt="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery"></i><i data-pano="img/pano-roda.jpg" data-ar="2.702" data-alt="Panorama em 360 graus de dentro da cabine de uma roda-gigante em Brasília, ao pôr do sol"></i><i data-pano="img/pano-dentro.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma quadra de futebol cercada de casas coloridas, com crianças jogando bola"></i><i data-pano="img/pano-eunice.jpg" data-ar="2.856" data-alt="Panorama em 360 graus do banco de trás de um carro antigo, com duas mulheres a bordo"></i><i data-pano="img/pano-darcy.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma mata com riacho, onde duas pessoas conversam sentadas nas pedras"></i><i data-pano="img/pano-abdias.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de um plenário cenográfico com bancadas cheias de público, piso azul e teto de luzes"></i><i data-pano="img/pano-agua.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma cozinha antiga com mesa posta de café da manhã e um homem ao lado"></i><i data-pano="img/pano-amizade.jpg" data-ar="2.513" data-alt="Panorama em 360 graus de três amigas num conversível azul atravessando a Ponte JK, em Brasília, com fumaça colorida"></i></div>
+  <div class="r3data" hidden><i data-pano="img/pano-annanery.jpg" data-ar="2.857" data-alt="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery"></i><i data-pano="img/pano-roda.jpg" data-ar="2.702" data-alt="Panorama em 360 graus de dentro da cabine de uma roda-gigante em Brasília, ao pôr do sol"></i><i data-pano="img/pano-eunice.jpg" data-ar="2.856" data-alt="Panorama em 360 graus do banco de trás de um carro antigo, com duas mulheres a bordo"></i><i data-pano="img/pano-darcy.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma mata com riacho, onde duas pessoas conversam sentadas nas pedras"></i><i data-pano="img/pano-abdias.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de um plenário cenográfico com bancadas cheias de público, piso azul e teto de luzes"></i><i data-pano="img/pano-agua.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma cozinha antiga com mesa posta de café da manhã e um homem ao lado"></i><i data-pano="img/pano-amizade.jpg" data-ar="2.513" data-alt="Panorama em 360 graus de três amigas num conversível azul atravessando a Ponte JK, em Brasília, com fumaça colorida"></i></div>
  </div>
  <div class="r3frame rv">
   <div class="r360-view" data-r360 role="img" data-ar="2.857" aria-label="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery" style="background-image:url(img/pano-annanery.jpg)"></div>
@@ -1255,10 +1255,6 @@ footer{background:rgba(0,0,0,.35)}
 {
 const YT='Assistir no YouTube';
 const F=[
- {id:'dentro-de-casa',t:'Dentro de Casa',y:2026,c:['senado','doc'],g:'Documentário',d:'12 min',f:'360° 3D (6K)',img:'dentro2.jpg',pos:'center 55%',credit:'Foto: Ana Alexandrino',
-  s:'Um documentário em realidade virtual sobre violência doméstica, conduzido pela delegada Juliana Domingues, que atuou na DEAM-RJ. O filme também ouve Nilma Costa, moradora da comunidade Tavares Bastos, e coloca o espectador frente a frente com quem viveu e acolheu essa realidade.',
-  fi:['Entrevistadas: Juliana Domingues e Nilma Costa','Direção: Filipe Gontijo','Direção de fotografia: Gustavo Serrate'],
-  ex:['Realização: Senado Federal e Caixote Histórias Imersivas'],L:[[YT,'https://www.youtube.com/watch?v=rUe1rHFU6Gk',1]]},
  {id:'eunice',t:'Eunice, a primeira senadora',y:2026,c:['senado','historica'],g:'Ficção Histórica',d:'9 min',f:'360° 3D (6K)',img:'eunice.jpg',pos:'center 30%',
   s:'Congresso Nacional, 1982. De óculos, você acompanha Eunice Michiles, a primeira mulher a ocupar uma cadeira no Senado, num ambiente dominado por homens, e testemunha a força com que ela abriu caminho para outras mulheres na política.',
   fi:['Elenco: Carolina Monte Rosa (Eunice Michiles)','Direção, roteiro e edição: Filipe Gontijo'],
@@ -1576,7 +1572,7 @@ addEventListener('claude:export',e=>e.detail.setRows('#list',F.map(f=>({Filme:f.
 <script>
 (()=>{const bg=document.querySelector('.hero .bg[data-hero]');if(!bg)return;const box=bg.querySelector('.h3d'),cb=box&&box.querySelector('canvas.cb'),cf=box&&box.querySelector('canvas.cf');if(!cb||!cf||!cb.getContext)return;
 const cB=cb.getContext('2d'),cF=cf.getContext('2d');[cB,cF].forEach(c=>{c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high'});
-const NM=['eunice','c-darcy3','heroina','c-bsb2','abdias','c-agua4','agua','c-madeira2','vrzen','c-heroina2','c-bsb3','c-bsb4','madeira','c-agua2','amizade','c-roda2','roda','c-darcy4','local','c-amizade2','bsb','dentro'];
+const NM=['eunice','c-darcy3','heroina','c-bsb2','abdias','c-agua4','agua','c-madeira2','vrzen','c-heroina2','c-bsb3','c-bsb4','madeira','c-agua2','amizade','c-roda2','roda','c-darcy4','local','c-amizade2','bsb','abdias3'];
 const N=NM.length,CX=968,RS=740,D=3.2,YH=658,A=198,HB=190,TW=232,TH=190,GAP=8,L=TW*N,TP=2*Math.PI,PT=Math.acos(1/D),SW=2;
 const FY={'c-agua2':0,'c-agua3':.08,'c-darcy4':.1},imgs={};
 const load=n=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>{imgs[n]=im;ok()};im.onerror=no;im.src='img/'+n+'.jpg'});
