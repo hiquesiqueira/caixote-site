@@ -3,17 +3,18 @@
 <head>
 <script>
 (function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+if(location.hash.length>1)return;
 var top=function(){var d=document.documentElement,b=d.style.scrollBehavior;d.style.scrollBehavior='auto';window.scrollTo(0,0);d.scrollTop=0;if(document.body)document.body.scrollTop=0;d.style.scrollBehavior=b};
 top();document.addEventListener('DOMContentLoaded',top);
 addEventListener('load',function(){top();setTimeout(top,60);setTimeout(top,300)});
-addEventListener('pageshow',function(){top()});
-if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}})();
+addEventListener('pageshow',function(){top()});})();
 </script>
 <meta charset="utf-8">
 <title>Clipping · Caixote Histórias Imersivas</title>
 <meta name="description" content="O que a imprensa publicou sobre os filmes em realidade virtual da Caixote Histórias Imersivas.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Caixote Histórias Imersivas">
 <meta property="og:title" content="Clipping · Caixote Histórias Imersivas">
 <meta property="og:description" content="O que a imprensa publicou sobre os filmes em realidade virtual da Caixote Histórias Imersivas.">
@@ -28,8 +29,16 @@ if(location.hash){try{history.replaceState(null,'',location.pathname+location.se
 <meta name="twitter:title" content="Clipping · Caixote Histórias Imersivas">
 <meta name="twitter:description" content="O que a imprensa publicou sobre os filmes em realidade virtual da Caixote Histórias Imersivas.">
 <meta name="twitter:image" content="https://caixotexr.com/img/og.jpg">
-<meta name="claude:search" content="Apresentação publicitária de um estúdio brasiliense de cinema em realidade virtual, em fundo preto e visual limpo inspirado nas páginas Pro da Apple: abertura com foto real, quem somos, o que fazemos com um Quest 3 real e ícones abstratos, presença, narrativa e empatia, panorama 360° que gira com a rolagem num quadro próprio, portfólio filtrável com imagem e texto separados, laurels dos prêmios, exibição e circulação com a Ilha VR Autônoma, clipping, parceiros, direção e contato.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://caixotexr.com/clipping.html">
+<link rel="alternate" hreflang="pt-BR" href="https://caixotexr.com/clipping.html">
+<link rel="alternate" hreflang="en" href="https://caixotexr.com/en/clipping.html">
+<link rel="alternate" hreflang="x-default" href="https://caixotexr.com/clipping.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -385,7 +394,7 @@ footer img{height:20px;width:auto;opacity:.7}
 
 /* panorama 360 */
 .r360{position:relative;height:clamp(460px,84svh,800px);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#111}
-.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.jpg) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
+.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.webp) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
 .r360-view.drag{cursor:grabbing}
 .r360::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(8,8,10,0) 18%,rgba(8,8,10,0) 50%,rgba(8,8,10,.55) 78%,var(--bg) 100%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(8,8,10,.55) 100%)}
 .r360 .wrap{pointer-events:none;padding-bottom:clamp(30px,5vw,64px)}
@@ -908,26 +917,36 @@ section.posts{padding:clamp(60px,7vw,100px) 0}
 .posts .go::after{font-size:24px;color:var(--link)}
 @media(max-width:1000px){.posts .plist{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.posts a{flex-wrap:wrap;gap:4px 12px}.posts .src{width:100%}}
+
+/* ajustes dez/2026 */
+footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .flinks a{color:var(--mute);text-decoration:none}
+footer .flinks a:hover{color:#fff;text-decoration:underline}
 </style>
 <style>
 .cnav .wrap{display:flex;align-items:center;justify-content:space-between}
 .cnav .back{color:var(--link);text-decoration:none;font-size:15px}
 .cnav .back:hover{text-decoration:underline}
 section.press{padding-top:clamp(110px,12vw,150px)}
+/* idioma */
+nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:40px;padding:0 11px;border:1px solid rgba(234,245,250,.28);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:border-color .2s}
+nav .lang:hover{border-color:var(--ink)}
+nav.cnav .back{margin-left:auto}nav.cnav .lang{margin-left:16px}
 </style>
 </head>
 <body>
 <nav id="nav" class="cnav solid" aria-label="Caixote">
  <div class="wrap">
   <a class="logo" href="index.html" aria-label="Caixote Histórias Imersivas, início"><img src="img/logo.png" alt="Caixote" width="700" height="306"></a>
-  <a class="back" href="index.html">Voltar ao site</a>
+  <a class="back" href="index.html#premios">Voltar ao site</a>
+  <a class="lang" href="en/clipping.html" lang="en" hreflang="en" aria-label="English version">EN</a>
  </div>
 </nav>
 <main>
 <section class="press" id="clipping">
  <div class="wrap">
   <div class="kick rv">Clipping</div>
-  <h2 class="disp rv">Na imprensa</h2>
+  <h1 class="disp rv">Na imprensa</h1>
   <p class="lead rv" style="margin-top:26px">Cada estreia vira notícia. Uma amostra do que saiu sobre os nossos projetos, da capa do Correio Braziliense ao g1 e às TVs de Brasília.</p>
   <div class="outlets rv"><span class="lb">Saímos em</span>
    <div class="omq"><div class="otrack"><img src="img/logo/p-correio.png" alt="Correio Braziliense"><img src="img/logo/p-g1.png" alt="g1"><img src="img/logo/p-metropoles.png" alt="Metrópoles"><img src="img/logo/p-r7.png" alt="R7"><img src="img/logo/p-band.png" alt="Band"><img src="img/logo/p-sbt.png" alt="SBT"><img src="img/logo/p-vrfocus.png" alt="VRFocus"><img src="img/logo/p-telaviva.png" alt="Tela Viva"><span class="odup"><img aria-hidden="true" alt="" src="img/logo/p-correio.png"><img aria-hidden="true" alt="" src="img/logo/p-g1.png"><img aria-hidden="true" alt="" src="img/logo/p-metropoles.png"><img aria-hidden="true" alt="" src="img/logo/p-r7.png"><img aria-hidden="true" alt="" src="img/logo/p-band.png"><img aria-hidden="true" alt="" src="img/logo/p-sbt.png"><img aria-hidden="true" alt="" src="img/logo/p-vrfocus.png"><img aria-hidden="true" alt="" src="img/logo/p-telaviva.png"></span></div></div>
@@ -938,7 +957,7 @@ section.press{padding-top:clamp(110px,12vw,150px)}
  </div>
 </section>
 </main>
-<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
+<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><div class="flinks"><a href="index.html">Início</a><a href="portfolio.html">Portfólio</a><a href="vrzen/">VR.Zen para empresas</a><a href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">Instagram</a><a href="en/clipping.html" lang="en" hreflang="en">English</a></div><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const arrow='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1h9v9H9.4V3.7L1.6 11.5.5 10.4 8.3 2.6H2z"/></svg>';
@@ -950,195 +969,195 @@ const FEAT=[
  {o:'Correio Braziliense',lg:'p-correio',t:'Catetinho completa 70 anos como testemunha da construção de Brasília',b:'Aniversário do Catetinho',m:'Novembro de 2026 · Água de Beber',u:'https://www.correiobraziliense.com.br/cidades-df/2026/11/7535687-catetinho-completa-70-anos-como-testemunha-da-construcao-de-brasilia.html'}
 ];
 const CL=[
- ['Correio Braziliense','Catetinho completa 70 anos como testemunha da construção de Brasília','https://www.correiobraziliense.com.br/cidades-df/2026/11/7535687-catetinho-completa-70-anos-como-testemunha-da-construcao-de-brasilia.html','agua'],
- ['g1 DF1 · vídeo','Primeira residência oficial em Brasília, o Catetinho completa 70 anos','https://g1.globo.com/df/distrito-federal/df1/video/aniversario-do-catetinho-primeira-residencia-oficial-em-brasilia-completa-70-anos-15175413.ghtml','agua'],
- ['Band · Boa Tarde DF','Cobertura ao vivo dos 70 anos do Catetinho','https://www.youtube.com/live/YBxgXtCdKvU','agua'],
- ['Jornal de Brasília','Filme em realidade virtual recria origem de clássico da Bossa Nova no Catetinho','https://jornaldebrasilia.com.br/viva/cinema/filme-em-realidade-virtual-recria-origem-de-classico-da-bossa-nova-no-catetinho/','agua'],
- ['Jornal de Brasília','Museu do Catetinho estreia VR inspirada em Jobim e Vinicius','https://jornaldebrasilia.com.br/viva/cinema/museu-do-catetinho-estreia-vr-inspirada-em-jobim-e-vinicius/','agua'],
- ['Brasil em Folhas','Museu do Catetinho recria origem de música da bossa nova','https://brasilemfolhas.com.br/2026/11/museu-do-catetinho-recria-origem-de-musica-da-bossa-nova/','agua'],
- ['Secec-DF','Museu do Catetinho estreia experiência em realidade virtual com curta inspirado em Tom Jobim e Vinicius de Moraes','https://www.cultura.df.gov.br/w/museu-do-catetinho-estreia-experiencia-em-realidade-virtual-com-curta-inspirado-em-tom-jobim-e-vinicius-de-moraes','agua'],
- ['Agência Brasília','Catetinho celebra 70 anos com programação cultural, apresentações musicais e atividades para o público','https://www.agenciabrasilia.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico-1','agua'],
- ['Metrópoles','O que fazer em Brasília no fim de semana','https://www.metropoles.com/entretenimento/cultura/menos-e-mais-samuel-rosa-e-mais-o-que-fazer-em-brasilia-no-fim-de-semana','agua'],
- ['R7','Confira os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/doze-por-oito-rick-e-rangel-e-benzadeus-confira-os-eventos-do-fim-de-semana-no-df-06112026/','agua'],
- ['Visite Brasília','Museu do Catetinho lança experiência imersiva em realidade virtual sobre a Bossa Nova','https://visitebrasilia.com.br/noticias/museu-do-catetinho-lanca-experiencia-imersiva-em-realidade-virtual-sobre-a-bossa-nova','agua'],
- ['Tela Viva','Museu do Catetinho, no DF, inaugura Ilha de VR com experiência imersiva sobre bossa nova','https://telaviva.com.br/21/05/2026/museu-do-catetinho-no-df-inaugura-ilha-de-vr-com-experiencia-imersiva-sobre-bossa-nova/','agua'],
+ ['Correio Braziliense','Catetinho completa 70 anos como testemunha da construção de Brasília','https://www.correiobraziliense.com.br/cidades-df/2026/11/7535687-catetinho-completa-70-anos-como-testemunha-da-construcao-de-brasilia.html','agua',2026],
+ ['g1 DF1 · vídeo','Primeira residência oficial em Brasília, o Catetinho completa 70 anos','https://g1.globo.com/df/distrito-federal/df1/video/aniversario-do-catetinho-primeira-residencia-oficial-em-brasilia-completa-70-anos-15175413.ghtml','agua',2026],
+ ['Band · Boa Tarde DF','Cobertura ao vivo dos 70 anos do Catetinho','https://www.youtube.com/live/YBxgXtCdKvU','agua',2026],
+ ['Jornal de Brasília','Filme em realidade virtual recria origem de clássico da Bossa Nova no Catetinho','https://jornaldebrasilia.com.br/viva/cinema/filme-em-realidade-virtual-recria-origem-de-classico-da-bossa-nova-no-catetinho/','agua',2026],
+ ['Jornal de Brasília','Museu do Catetinho estreia VR inspirada em Jobim e Vinicius','https://jornaldebrasilia.com.br/viva/cinema/museu-do-catetinho-estreia-vr-inspirada-em-jobim-e-vinicius/','agua',2026],
+ ['Brasil em Folhas','Museu do Catetinho recria origem de música da bossa nova','https://brasilemfolhas.com.br/2026/11/museu-do-catetinho-recria-origem-de-musica-da-bossa-nova/','agua',2026],
+ ['Secec-DF','Museu do Catetinho estreia experiência em realidade virtual com curta inspirado em Tom Jobim e Vinicius de Moraes','https://www.cultura.df.gov.br/w/museu-do-catetinho-estreia-experiencia-em-realidade-virtual-com-curta-inspirado-em-tom-jobim-e-vinicius-de-moraes','agua',2026],
+ ['Agência Brasília','Catetinho celebra 70 anos com programação cultural, apresentações musicais e atividades para o público','https://www.agenciabrasilia.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico-1','agua',2026],
+ ['Metrópoles','O que fazer em Brasília no fim de semana','https://www.metropoles.com/entretenimento/cultura/menos-e-mais-samuel-rosa-e-mais-o-que-fazer-em-brasilia-no-fim-de-semana','agua',2026],
+ ['R7','Confira os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/doze-por-oito-rick-e-rangel-e-benzadeus-confira-os-eventos-do-fim-de-semana-no-df-06112026/','agua',2026],
+ ['Visite Brasília','Museu do Catetinho lança experiência imersiva em realidade virtual sobre a Bossa Nova','https://visitebrasilia.com.br/noticias/museu-do-catetinho-lanca-experiencia-imersiva-em-realidade-virtual-sobre-a-bossa-nova','agua',2026],
+ ['Tela Viva','Museu do Catetinho, no DF, inaugura Ilha de VR com experiência imersiva sobre bossa nova','https://telaviva.com.br/21/05/2026/museu-do-catetinho-no-df-inaugura-ilha-de-vr-com-experiencia-imersiva-sobre-bossa-nova/','agua',2026],
  ['Correio Braziliense · Capital S/A (impresso)','Catetinho inaugura realidade virtual com Tom e Vinicius','','agua'],
- ['g1','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius de Moraes no Catetinho','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia.ghtml','agua'],
- ['TV Globo · DF1','Filme Água de Beber é lançado para comemorar os 66 anos do Catetinho','https://globoplay.globo.com/v/11109761/','agua'],
- ['TV Câmara Distrital','Reportagem sobre o filme Água de Beber','https://youtu.be/hSdPD7ipfFs','agua'],
- ['Correio Braziliense','Catetinho celebra 66 anos e convida para viagem no tempo','https://www.correiobraziliense.com.br/cidades-df/2022/11/5050702-catetinho-celebra-66-anos-e-convida-para-viagem-no-tempo.html','agua'],
- ['Correio Braziliense · Capital S/A','Água de Beber: viagem no tempo, em realidade virtual, traz Tom e Vinicius a Brasília','https://blogs.correiobraziliense.com.br/capital-sa/2022/11/04/agua-de-beber-viagem-no-tempo-em-realidade-virtual-traz-tom-e-vinicius-a-brasilia/','agua'],
- ['Jornal de Brasília','Filme de realidade virtual marca os 66 anos do Catetinho','https://jornaldebrasilia.com.br/brasilia/filme-de-realidade-virtual-marca-os-66-anos-do-catetinho/','agua'],
- ['Secec-DF','Catetinho faz 66 anos com viagem no tempo','https://www.cultura.df.gov.br/catetinho-faz-66-anos-com-viagem-no-tempo/','agua'],
- ['Agência Brasília','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://www.agenciabrasilia.df.gov.br/2023/12/05/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua'],
- ['Secec-DF','Catetinho celebra 70 anos com programação cultural','https://www.cultura.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico','agua'],
- ['Visite Brasília','Água de Beber, filme imersivo que revive o encontro de Tom Jobim e Vinicius, integra os 70 anos do Catetinho','https://visitebrasilia.com.br/noticias/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua'],
- ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/menos-e-mais-flavio-venturini-e-samuel-rosa-veja-os-eventos-do-fim-de-semana-no-df-13112026/','agua'],
- ['Jornal de Mato Grosso','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius','https://jornaldematogrosso.com.br/noticia/89572/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-mo.html','agua'],
- ['Jornal Floripa','Água de Beber: filme em realidade virtual sobre Tom Jobim e Vinicius de Moraes','https://jornalfloripa.com.br/emcimadahora/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia/','agua'],
- ['Curta Mais','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://curtamais.com.br/brasilia/2026/11/06/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua'],
- ['Curta Mais','Eventos gratuitos para curtir em Brasília','https://curtamais.com.br/brasilia/2026/11/13/eventos-gratuitos-pra-curtir-em-brasilia/','agua'],
- ['Agita Brasília','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://agitabrasilia.com/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua'],
- ['Agita Brasília','Catetinho celebra 70 anos com programação cultural','https://agitabrasilia.com/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua'],
- ['Agita Brasília','Eventos gratuitos para curtir em Brasília','https://agitabrasilia.com/eventos-gratuitos-pra-curtir-em-brasilia/','agua'],
- ['Portal DF Notícias','Água de Beber, filme em realidade virtual, no Museu do Catetinho','https://portaldfnoticias.com/distrito-federal-agua-de-beber-filme-em-realidade-virtual-museu-do-catetinho/','agua'],
- ['Brasília Mais Notícias','Água de Beber integra a programação dos 70 anos do Catetinho','https://brasiliamaisnoticias.com.br/noticia/9909/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua'],
- ['Expresso Candango','Catetinho celebra 70 anos com programação cultural','https://expressocandango.com.br/cidade/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-music/','agua'],
- ['BSB Capital','Catetinho comemora 70 anos nesta terça','https://bsbcapital.com.br/catetinho-comemora-70-anos-nesta-terca-10/','agua'],
- ['BSB Capital','Agenda cultural do fim de semana em Brasília','https://bsbcapital.com.br/menos-e-mais-volta-a-brasilia-para-gravar-dvd-neste-sabado-14/','agua'],
- ['Cadê Brasília','O que fazer em Brasília neste fim de semana','https://cadebrasilia.com.br/2026/11/13/o-que-fazer-em-brasilia-neste-fim-de-semana-brasilia-tem-shows-festivais-e-eventos-gratuitos/','agua'],
- ['Imprensa Pública','Catetinho comemora 70 anos com muita cultura e música','https://imprensapublica.com.br/catetinho-comemora-70-anos-com-muita-cultura-e-musica/','agua'],
- ['Dicas da Capital','Catetinho comemora 70 anos com programação especial e gratuita','https://dicasdacapital.com.br/catetinho-comemora-70-anos-com-programacao-especial-e-gratuita/','agua'],
- ['Jornal DF Notícias','Catetinho celebra 70 anos com programação cultural','https://jornaldfnoticias.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades/','agua'],
- ['Portal do Callado','Catetinho celebra 70 anos com programação cultural no dia 10','https://portaldocallado.com.br/catetinho-celebra-70-anos-com-programacao-cultural-no-dia-10/','agua'],
- ['São Sebastião Notícias','Catetinho celebra 70 anos com música, exposições e encontro com pioneiros','https://saosebastiaonoticias.com.br/noticia/14227/catetinho-celebra-70-anos-com-musica-exposicoes-e-encontro-com-pioneiros-de-brasilia.html','agua'],
- ['AG Norte','Programação cultural especial nos 70 anos do Catetinho','https://agnorte.com.br/noticias/distrito-federal/2026/11/04/19588-programacao-cultural-especial-com-apresentacoes-musicais-e-exposicoes','agua'],
- ['TV Movimento','Catetinho celebra 70 anos com programação cultural','https://tvmovimento.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua'],
- ['Brasília Tudo de Bom','Programação dos 70 anos do Catetinho','https://brasiliatudodebom.com.br/index.php/2026/11/09/catetinho-70-anos-programacao/','agua'],
- ['Encontra Brasília','Programação cultural no DF reúne shows e festivais','https://www.encontrabrasilia.com.br/programacao-cultural-no-df-reune-shows-e-festivais/','agua'],
- ['Jornal TaguaCei','Menos é Mais, Flávio Venturini, Samuel Rosa, Telo Borges e banda Ventos Solares animam fim de semana no DF','https://jornaltaguacei.com.br/noticias/13/11/2026/menos-e-mais-flavio-venturini-samuel-rosa-telo-borges-e-banda-ventos-solares-animam-fim-de-semana-no-df/','agua'],
- ['Roteiro Baby','Agenda infantil de Brasília para 22 a 24 de maio','https://roteirobaby.com.br/2026/05/roteiro-baby-agenda-infantil-de-brasilia-para-22-a-24-de-maio.html','agua'],
- ['Brasília in Foco','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://brasiliainfoco.com/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua'],
- ['Sou Brasília','Museu do Catetinho estreia curta em realidade virtual sobre Tom e Vinicius','https://soubrasilia.com/museu-catetinho-estreia-curta-realidade-virtual-sobre/','agua'],
- ['Blog do Amarildo','Museu do Catetinho estreia experiência em realidade virtual com inspiração em Tom Jobim e Vinicius de Moraes','https://blogdoamarildo.com.br/museu-do-catetinho-estreia-experiencia-em-realidade-virtual-com-inspiracao-em-tom-jobim-e-vinicius-de-moraes/','agua'],
- ['Dicas da Capital','Museu do Catetinho estreia experiência em realidade virtual','https://dicasdacapital.com.br/museu-do-catetinho-estreia-experiencia-em-realidade-virtual/','agua'],
- ['Imprensa Brasília','Museu do Catetinho ganha experiência imersiva inspirada na música brasileira','https://imprensabrasilia.com/24-04-26/agenda-de-eventos/museu-do-catetinho-ganha-experiencia-imersiva-inspirada-na-musica-brasileira/','agua'],
- ['Secec-DF','Prêmio José Aparecido de Oliveira 2023: Resultado final é divulgado','https://www.cultura.df.gov.br/w/premio-jose-aparecido-de-oliveira-2023-resultado-final-e-divulgado','agua'],
- ['Correio Braziliense','Experiência imersiva no Panteão da Pátria recria atuação de Anna Nery','https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html','heroina'],
- ['Correio Braziliense · impresso','Ao lado de uma heroína','https://edicao.correiobraziliense.com.br/correiobraziliense/2026/07/25/14031f/pdf/A18-CID-2507-DIG.pdf','heroina'],
- ['g1','Panteão da Pátria, em Brasília, leva visitantes à Guerra do Paraguai usando realidade virtual','https://g1.globo.com/df/distrito-federal/noticia/2026/07/25/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video.ghtml','heroina'],
- ['g1 · vídeo','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://g1.globo.com/df/distrito-federal/video/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual-14809683.ghtml','heroina'],
- ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/capital-moto-week-ze-vaqueiro-e-humberto-gessinger-veja-os-eventos-do-fim-de-semana-no-df-24072026/','heroina'],
- ['Jornal de Brasília','Panteão da Pátria inaugura experiência em realidade virtual','https://jornaldebrasilia.com.br/entretenimento/panteao-da-patria-inaugura-experiencia-em-realidade-virtual/','heroina'],
- ['CBN Brasília · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/4GKyOQUNZuaMmA5sNTBd6I','heroina'],
- ['Visite Brasília','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://visitebrasilia.com.br/noticias/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai','heroina'],
- ['Cultura FM · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/2GaAWv4IXciOBp1lO1w08B','heroina'],
- ['Curta Mais','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://curtamais.com.br/brasilia/2026/07/17/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
- ['Dicas da Capital','Panteão da Pátria ganha instalação em realidade virtual','https://dicasdacapital.com.br/panteao-da-patria-ganha-instalacao-em-realidade-virtual/','heroina'],
- ['Roteiro Baby','Grátis: Panteão da Pátria ganha experiência em realidade virtual','https://roteirobaby.com.br/2026/07/gratis-panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai.html','heroina'],
- ['Deu Bom Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.deubombrasilia.com.br/post/pante%C3%A3o-da-p%C3%A1tria-ganha-experi%C3%AAncia-em-realidade-virtual-que-leva-visitantes-%C3%A0-guerra-do-paraguai','heroina'],
- ['Alô Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.alobrasilia.com.br/2026/07/panteao-da-patria-ganha-experiencia-em.html','heroina'],
- ['Portal DF Notícias','Panteão da Pátria ganha experiência em realidade virtual','https://portaldfnoticias.com/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
- ['Giro Cultural BSB','Panteão da Pátria ganha experiência em realidade virtual','http://giroculturalbsb.com.br/2026/07/15/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina'],
- ['Agência Brasília','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://www.agenciabrasilia.df.gov.br/w/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao','heroina'],
- ['Jornal de Brasília','Feriadão de Finados tem música, teatro, cinema e exposições no DF','https://jornaldebrasilia.com.br/viva/feriadao-de-finados-tem-musica-teatro-cinema-e-exposicoes-no-df/','heroina'],
- ['Expressão Brasiliense','Agenda cultural: DF terá shows gratuitos, cinema, teatro e exposições no feriadão de finados','https://expressaobrasiliense.com/cultura/agenda-cultural-df-tera-shows-gratuitos-cinema-teatro-e-exposicoes-no-feriadao-de-finados/','heroina'],
- ['Agita Brasília','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://agitabrasilia.com/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao/','heroina'],
- ['EG News','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://egnews.com.br/noticia/48679-cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao','heroina'],
- ['Jornal TaguaCei','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://jornaltaguacei.com.br/noticias/30/10/2026/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao/','heroina'],
- ['Agência Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://agenciabrasilia.df.gov.br/w/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana','heroina'],
- ['Expressão Brasiliense','Brasília ferve neste fim de semana com balões, shows, festivais e atrações gratuitas','https://expressaobrasiliense.com/entretenimento/brasilia-ferve-neste-fim-de-semana-com-baloes-shows-festivais-e-atracoes-gratuitas/','heroina'],
- ['Agita Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://agitabrasilia.com/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina'],
- ['EG News','Confira a programação cultural e turística do DF para este fim de semana','https://egnews.com.br/noticia/47736-confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana','heroina'],
- ['Jornal DF Notícias','Confira a programação cultural e turística do DF para este fim de semana','https://jornaldfnoticias.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina'],
- ['Portal Brazil Mulher','Confira a programação cultural e turística do DF para este fim de semana','https://portalbrazilmulher.com.br/diversas/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina'],
- ['Viva Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://www.vivabrasilia.com.br/2026/08/confira-programacao-cultural-e.html','heroina'],
- ['Encontra Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://www.encontrabrasilia.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina'],
- ['P31 Notícias','Confira a programação cultural e turística do DF para este fim de semana','https://www.p31noticias.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina'],
- ['Agência Brasília','Programação reúne exposições, música, dança e encontro automotivo no DF','https://agenciabrasilia.df.gov.br/w/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df','heroina'],
- ['Agita Brasília','Programação reúne exposições, música, dança e encontro automotivo no DF','https://agitabrasilia.com/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df/','heroina'],
- ['Sol Nascente Online','Programação reúne exposições, música, dança e encontro automotivo no DF','https://www.solnascenteonline.com.br/2026/07/programacao-reune-exposicoes-musica.html','heroina'],
- ['Atualidade Política','Programação reúne exposições, música, dança e encontro automotivo no DF','https://www.atualidadepolitica.com.br/2026/07/programacao-reune-exposicoes-musica.html','heroina'],
- ['Radar DF','Programação reúne exposições, música, dança e encontro automotivo no DF','https://radardf.com.br/distrito-federal/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df/','heroina'],
- ['Bomba Bomba','Programação reúne exposições, música, dança e encontro automotivo no DF','https://bombabomba.com.br/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df-agencia-brasilia/','heroina'],
- ['Traços Brasil','Agenda cultural do DF: o que fazer entre 17 e 24 de julho','https://tracosbrasil.com.br/blogs/materias/df-agenda-cultural-o-que-fazer-entre-17-e-24-de-julho','heroina'],
- ['Olhar da Notícia','Realidade virtual no Panteão da Pátria leva à Guerra do Paraguai','https://olhardanoticia.com.br/realidade-virtual-panteao-da-patria-guerra-do-paraguai/','heroina'],
- ['Diário do Estado (GO)','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://diariodoestadogo.com.br/brasilia-df-panteao-da-patria-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual/','heroina'],
- ['Portal de Guaçuí','Panteão da Pátria leva visitantes à Guerra do Paraguai usando realidade virtual','https://portaldeguacui.com.br/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video/','heroina'],
- ['Agência Senado','Senado lança filme em realidade virtual sobre violência doméstica contra mulheres','https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-lanca-filme-em-realidade-virtual-sobre-violencia-domestica-contra-mulheres','senado'],
- ['Rádio Senado','Senado lança documentário em realidade virtual sobre violência contra a mulher','https://www12.senado.leg.br/radio/1/noticia/2026/12/07/senado-lanca-documentario-em-realidade-virtual-sobre-violencia-contra-a-mulher','senado'],
- ['Brasil em Folhas','Senado lança documentário em realidade virtual sobre violência doméstica','https://brasilemfolhas.com.br/2026/12/senado-lanca-documentario-em-realidade-virtual-sobre-violencia-domestica/','senado'],
- ['Correio Braziliense','Senado estreia documentário em realidade virtual sobre violência contra a mulher','https://www.correiobraziliense.com.br/euestudante/cultura/2026/12/7549541-senado-estreia-documentario-em-realidade-virtual-sobre-violencia-contra-a-mulher.html','senado'],
- ['Senado Federal','Senado lança filme em realidade virtual sobre violência contra a mulher','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-lanca-filme-em-realidade-virtual-sobre-violencia-contra-a-mulher','senado'],
- ['Revista Cenarium','Senado exibe filme sobre estreia histórica de Abdias Nascimento na tribuna','https://revistacenarium.com.br/senado-exibe-filme-sobre-estreia-historica-de-abdias-nascimento-na-tribuna/','senado'],
- ['Rádio Senado','Filme em realidade virtual revive primeiro discurso de senador Abdias Nascimento','https://www12.senado.leg.br/radio/1/noticia/2026/11/18/filme-em-realidade-virtual-revive-primeiro-discurso-de-senador-abdias-nascimento','senado'],
- ['Brasil em Folhas','Congresso Nacional exibe filme em realidade virtual sobre Abdias Nascimento','https://brasilemfolhas.com.br/2026/11/congresso-nacional-exibe-filme-em-realidade-virtual-sobre-abdias-nascimento/','senado'],
- ['Informe Brasiliense','Realidade virtual no Festival de Brasília apresenta histórias de Abdias, Darcy e Eunice','https://informebrasiliense.com.br/realidade-virtual-festival-de-brasilia-abdias-darcy-eunice/09/','senado'],
- ['Rádio Senado','Realidade virtual leva trajetórias de senadores ao Festival de Brasília','https://www12.senado.leg.br/radio/1/noticia/2026/09/15/realidade-virtual-leva-trajetorias-de-senadores-ao-festival-de-brasilia','senado'],
- ['Agência Senado · áudio','Realidade virtual leva vidas de senadores ao Festival de Brasília de cinema','https://www12.senado.leg.br/noticias/audios/2026/09/realidade-virtual-leva-vidas-de-senadores-ao-festival-de-brasilia-de-cinema','senado'],
- ['Agência Senado','Filmes sobre Abdias, Darcy e Eunice levam realidade virtual ao Festival de Brasília','https://www12.senado.leg.br/noticias/materias/2026/09/14/filmes-sobre-abdias-darcy-e-eunice-levam-realidade-virtual-ao-festival-de-brasilia','senado'],
- ['Sindilegis','Senado apresenta filmes em realidade virtual no Festival de Brasília','https://sindilegis.org.br/senado-apresenta-filmes-em-realidade-virtual-no-festival-de-brasilia/','senado'],
- ['Radar Digital Brasília','Visita 360: Senado leva cinema de realidade virtual ao 59º Festival de Brasília','https://radardigitalbrasilia.com.br/distrito-federal/visita-360-senado-leva-cinema-de-realidade-virtual-ao-59o-festival-de-brasilia/','senado'],
- ['Senado Federal','Visita 360: Senado leva cinema de realidade virtual ao 59º Festival de Brasília','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-360-senado-leva-cinema-de-realidade-virtual-ao-59o-festival-de-brasilia','senado'],
- ['Senado Federal','Férias de julho: Congresso Nacional une história, cultura e experiências imersivas para toda a família','https://www12.senado.leg.br/assessoria-de-imprensa/releases/ferias-de-julho-congresso-nacional-une-historia-cultura-e-experiencias-imersivas-para-toda-a-familia','senado'],
- ['Agência Senado','Senado exibe filme em realidade virtual sobre Darcy em evento sobre inovação','https://www12.senado.leg.br/noticias/materias/2026/05/25/senado-exibe-filme-em-realidade-virtual-sobre-darcy-em-evento-sobre-inovacao','senado'],
- ['Fundação Darcy Ribeiro','Filme Encontro com Darcy é exibido na UnB','https://fundar.org.br/filme-encontro-com-darcy-e-exibido-na-unb/','senado'],
- ['TV Senado','Senado leva o filme “Encontro com Darcy” à Universidade de Brasília','https://www12.senado.leg.br/noticias/videos/2026/04/senado-leva-o-filme-encontro-com-darcy-a-universidade-de-brasilia','senado'],
- ['Correio Braziliense','Senado tem programação especial no Mês dos Povos Indígenas','https://www.correiobraziliense.com.br/euestudante/cultura/2026/04/7400534-senado-tem-programacao-especial-no-mes-dos-povos-indigenas.html','senado'],
- ['Senado Federal','Visitação ao Congresso tem programação especial no aniversário de Brasília','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visitacao-ao-congresso-tem-programacao-especial-para-celebrar-aniversario-de-brasilia','senado'],
- ['TV Senado','Primeira senadora do Brasil assiste filme sobre sua história em realidade virtual','https://www12.senado.leg.br/noticias/videos/2026/04/primeira-senadora-do-brasil-assiste-filme-sobre-sua-historia-em-realidade-virtual','senado'],
- ['Congresso em Foco','Congresso Nacional estreia filme sobre a primeira senadora brasileira','https://www.congressoemfoco.com.br/noticia/117834/congresso-nacional-estreia-filme-sobre-a-primeira-senadora-brasileira','senado'],
- ['Agência Senado','Senado lança filme em realidade virtual sobre a primeira senadora do país','https://www12.senado.leg.br/noticias/materias/2026/04/01/senado-lanca-filme-em-realidade-virtual-sobre-a-primeira-senadora-do-pais','senado'],
- ['TV Senado','Filme imersivo conta a trajetória da primeira senadora brasileira','https://www12.senado.leg.br/noticias/videos/2026/04/filme-imersivo-no-senado-conta-a-trajetoria-da-primeira-senadora-brasileira','senado'],
- ['Senado Federal','Visita ao Congresso Nacional inclui filme sobre atuação da primeira senadora','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-ao-congresso-nacional-incluiu-filme-sobre-atuacao-da-primeira-senadora','senado'],
- ['Correio Braziliense','Senado lança filme sobre Eunice Michiles, primeira senadora brasileira','https://www.correiobraziliense.com.br/politica/2026/03/7388085-senado-lanca-filme-sobre-eunice-michiles-1-senadora-brasileira.html','senado'],
- ['Senado · Procuradoria da Mulher','Senado exibe filme sobre primeira senadora brasileira','https://www12.senado.leg.br/institucional/institucional/procuradoria/noticias/senado-exibe-filme-sobre-primeira-senadora-brasileira','senado'],
- ['Correio Braziliense','Senado exibe filme em realidade virtual sobre primeira senadora brasileira','https://www.correiobraziliense.com.br/politica/2026/03/7387352-senado-exibe-filme-em-realidade-virtual-sobre-primeira-senadora-brasileira.html','senado'],
- ['Senado Federal','Senado resgata pioneirismo feminino com filme em realidade virtual sobre Eunice Michiles','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles','senado'],
- ['Metrópoles','Realidade virtual transforma visita ao Senado em mergulho no passado','https://www.metropoles.com/entretenimento/realidade-virtual-transforma-visita-ao-senado-em-mergulho-no-passado','senado'],
- ['Tela Viva','Senado Federal apresenta “Encontro com Darcy”, experiência em VR dirigida por Filipe Gontijo','https://telaviva.com.br/06/01/2026/senado-federal-apresenta-encontro-com-darcy-experiencia-em-vr-dirigida-por-filipe-gontijo/','senado'],
- ['Senado Federal','Senado lança filme “Encontro com Darcy” em realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-lanca-filme-encontro-com-darcy-ribeiro-em-realidade-virtual-1','senado'],
- ['Senado Federal','Senado apresenta “Encontro com Darcy”, filme em realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360','senado'],
- ['Agência Senado','Filme sobre Abdias Nascimento é destaque no Festival de Gramado','https://www12.senado.leg.br/noticias/materias/2025/08/27/filme-sobre-abdias-nascimento-e-destaque-no-festival-de-gramado','senado'],
- ['Agência Senado · áudio','Filme sobre Abdias do Nascimento será exibido no Festival de Gramado','https://www12.senado.leg.br/noticias/audios/2025/08/filme-sobre-abdias-do-nascimento-sera-exibido-no-festival-de-gramado','senado'],
- ['Brasília com Crianças','Experiência imersiva no Senado com realidade virtual','https://brasiliacomcriancas.com.br/experiencia-imersiva-no-senado-com-realidade-virtual/','senado'],
- ['Senado Federal','Visita guiada ao Congresso já inclui filme sobre Abdias Nascimento','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-guiada-ao-congresso-inclui-filme-sobre-abdias-nascimento','senado'],
- ['Agência Senado','Visitantes já podem assistir filme 3D sobre Abdias Nascimento','https://www12.senado.leg.br/noticias/materias/2024/11/22/visitantes-ja-podem-assistir-filme-3d-sobre-abdias-nascimento','senado'],
- ['Correio Braziliense','Programa de visitação do Senado inclui filme com realidade virtual','https://www.correiobraziliense.com.br/euestudante/cultura/2024/11/6991451-programa-de-visitacao-do-senado-inclui-filme-com-realidade-virtual.html','senado'],
- ['Senado Federal','Programa de visitação do Senado incorpora filme de realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual','senado'],
- ['g1 Bem Estar','Realidade virtual leva idosos a cenários exuberantes com narração de autores conhecidos','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml','zen'],
- ['Agência Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen'],
- ['Jornal de Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://jornaldebrasilia.com.br/brasilia/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen'],
- ['Neoenergia','Projeto aposta em realidade virtual para levar ao público do DF experiências lúdicas sobre vida e felicidade','https://www.neoenergia.com/web/brasilia/w/projeto-aposta-realidade-virtual-levar-publico-df-experiencias-ludicas-vida-felicidade','zen'],
- ['Agência Brasília','Espaços culturais do DF oferecem opções para todas as idades','https://agenciabrasilia.df.gov.br/2023/11/16/espacos-culturais-do-df-oferecem-opcoes-aos-brasilienses-de-todas-as-idades/','zen'],
- ['Metrô-DF','VR.Zen nas estações do Metrô-DF','https://metro.df.gov.br/?p=65642','zen'],
- ['Setor Produtivo','Projeto leva realidade virtual a estações do Metrô-DF','https://www.setorprodutivo.com.br/2023/11/projeto-leva-realidade-virtual-estacoes.html','zen'],
- ['Correio Braziliense','Mostra na Praça dos Três Poderes redimensiona Brasília pelo cinema','https://www.correiobraziliense.com.br/diversao-e-arte/2023/03/5081937-mostra-na-praca-dos-tres-poderes-redimensiona-brasilia-pelo-cinema.html','mostra'],
- ['g1 DF1 · vídeo','Diversão e Arte, com Márcia Witczak','https://g1.globo.com/df/distrito-federal/df1/video/diversao-e-arte-com-marcia-witczak-11476449.ghtml','mostra'],
- ['Agência Brasília','Panteão exibe filmes em realidade virtual','https://www.agenciabrasilia.df.gov.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
- ['Correio Braziliense · Capital S/A','Panteão reaberto com filmes imersivos','https://blogs.correiobraziliense.com.br/capital-sa/2023/03/20/panteao-reaberto-com-filmes-imersivos/','mostra'],
- ['Secec-DF','Panteão exibe filmes em realidade virtual','https://www.cultura.df.gov.br/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
- ['Visite Brasília','Panteão da Pátria é reaberto ao público com Mostra de Realidade Virtual Brasiliense','https://visitebrasilia.com.br/noticias/panteao-da-patria-e-reaberto-ao-publico-com-mostra-de-realidade-virtual-brasiliense','mostra'],
- ['Mais Brasília','Panteão exibe filmes em realidade virtual com entrada gratuita','https://www.maisbrasilia.com/divirta-se/em-brasilia-panteao-exibe-filmes-em-realidade-virtual-com-entrada-gratuita/','mostra'],
- ['Meu Quadradinho','12 filmes de realidade virtual no Panteão','https://meuquadradinho.com.br/noticia/10199/12-filmes-de-realidade-virtual-no-panteao.html','mostra'],
- ['Resenha de Brasília','Panteão exibe filmes em realidade virtual','https://resenhadebrasilia.com.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/','mostra'],
- ['Gazeta de Taguatinga','Panteão da Pátria, nas Praça dos Três Poderes, exibe filmes em realidade virtual','https://www.gazetadetaguatinga.com.br/2023/03/25/panteao-da-patria-nas-praca-dos-tres-poderes-exibe-filmes-em-realidade-virtual/','mostra'],
- ['TV Câmara Distrital · vídeo','Reportagem sobre a Mostra de Realidade Virtual Brasiliense','https://www.youtube.com/watch?v=pvD6THJPJ1k','mostra'],
- ['Vertentes do Cinema','Tudo Sobre a Mostra CVR do Festival Curta Brasília 2022','https://vertentesdocinema.com/tudo-sobre-a-mostra-cvr-do-festival-curta-brasilia-2022/','mostra'],
- ['61 News','Festival Curta Brasília começa nesta quinta-feira (1), na Infinu (506 Sul), com filmes inéditos em realidade virtual','https://61news.com.br/festival-curta-brasilia-comeca-nesta-quinta-feira-1-na-infinu-506-sul-com-filmes-ineditos-em-realidade-virtual/','mostra'],
- ['Visite Brasília','12 filmes de realidade virtual brasilienses movimentam programação cultural da cidade','https://visitebrasilia.com.br/noticias/12-filmes-de-realidade-virtual-brasilienses-movimentam-programacao-cultural-da-cidade','mostra'],
- ['TV Globo · Bom Dia DF','Tecnologia ajuda o turismo na pandemia','https://globoplay.globo.com/v/9071089/','patrimonio'],
- ['CBN','Brasília é escolhida para projeto pioneiro de realidade virtual','https://cbn.globoradio.globo.com/media/audio/324498/brasilia-e-escolhida-para-projeto-pioneiro-de-real.htm','patrimonio'],
- ['Correio Braziliense','Brasília será pioneira de projeto de realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2020/11/4891770-brasilia-sera-pioneira-de-projeto-de-realidade-virtual.html','patrimonio'],
- ['Correio Braziliense','Projeto permitirá passeio pela arquitetura de Brasília em realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2021/01/4902764-projeto-permitira-passeio-pela-arquitetura-de-brasilia-em-realidade-virtual.html','patrimonio'],
- ['Metrópoles · Janela Indiscreta','Brasília será a 1ª capital a ganhar roteiro turístico em realidade virtual','https://www.metropoles.com/colunas-blogs/janela-indiscreta/brasilia-sera-a-1a-capital-a-ganhar-roteiro-turistico-em-realidade-virtual','patrimonio'],
- ['Agência Brasília','Brasília estreará projeto nacional de realidade virtual','https://www.agenciabrasilia.df.gov.br/2021/01/26/brasilia-estreara-projeto-nacional-de-realidade-virtual/','patrimonio'],
- ['Jornal de Brasília','Brasília atinge meta e larga na frente em projeto de realidade virtual','https://jornaldebrasilia.com.br/cidades/brasilia-atinge-meta-e-larga-na-frente-em-projeto-de-realidade-virtual/','patrimonio'],
- ['Jornal de Brasília','Turismo sem sair de casa','https://jornaldebrasilia.com.br/brasilia/turismo-sem-sair-de-casa/','patrimonio'],
- ['Visite Brasília','Brasília larga na frente em projeto de realidade virtual nos patrimônios mundiais brasileiros','https://visitebrasilia.com.br/noticia/brasilia-atinge-meta-de-arrecadacao-e-larga-na-frente-em-projeto-de-realidade-virtual-nos-patrimonios-mundiais-brasileiros/','patrimonio'],
- ['Mercado & Eventos','Brasília fará parte de projeto de realidade virtual da OCBPM','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/brasilia-fara-parte-de-projeto-de-realidade-virtual-da-ocbpm/','patrimonio'],
- ['Mercado & Eventos','Setur-DF lança tecnologia 3D no encontro das cidades Patrimônio Mundial','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/setur-df-vai-lancar-tecnologia-3d-durante-encontro-das-cidades-patrimonio-mundial/','patrimonio'],
- ['Imprensa Pública','Brasília será pioneira em projeto de realidade virtual','https://imprensapublica.com.br/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
- ['SOS Brasília','Brasília será pioneira em projeto de realidade virtual','https://sosbrasilia.com.br/tecnologia/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
- ['Times Brasília','Brasília será pioneira em projeto de realidade virtual','https://timesbrasilia.com.br/2020/12/04/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
- ['Estilozzo','33 anos: Brasília é Patrimônio Mundial e será pioneira em projeto de realidade virtual','https://www.estilozzo.com/33-anos-brasilia-e-patrimonio-mundial-pela-unesco-e-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio'],
- ['Blog do Paulo Melo','Brasília Patrimônio Mundial: conheça o projeto','https://www.paulomelo.blog.br/2020/12/brasilia-patrimonio-mundial-conheca.html','patrimonio'],
- ['Nicaporai','Brasília atinge meta de arrecadação em projeto de realidade virtual','https://www.nicaporai.com/2021/01/brasilia-atinge-meta-de-arrecadacao-em.html','patrimonio'],
- ['Aqui em Brasília','Brasília estreará projeto nacional de realidade virtual','https://aquiembrasilia.com.br/brasilia-estreara-projeto-nacional-de-realidade-virtual/','patrimonio'],
- ['Metrópoles','Curta brasiliense ganha prêmio em festival de cinema na África do Sul','https://www.metropoles.com/entretenimento/cinema/curta-brasiliense-ganha-premio-em-festival-de-cinema-na-africa-do-sul','heroina'],
- ['g1','Festival Curta Brasília chega à 7ª edição com cem filmes do Brasil e do mundo','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2018/12/13/festival-curta-brasilia-chega-a-7a-edicao-com-cem-filmes-do-brasil-e-do-mundo.ghtml','heroina'],
- ['g1 · vídeo','G1 Cultural: diretores de Brasília gravam curta em realidade virtual com câmera 360°','http://g1.globo.com/distrito-federal/videos/v/g1-cultural-diretores-de-brasilia-gravam-curta-em-realidade-virtual-com-camera-360o/7180048/','heroina'],
- ['Cofen','“Quando nasce uma heroína” ganha prêmio de melhor experiência em realidade virtual','https://www.cofen.gov.br/quando-nasce-uma-heroina-ganha-premio-de-melhor-experiencia-em-realidade-virtual/','heroina'],
- ['Cofen','Cofen participa de Congresso de Enfermagem no Paraguai','https://www.cofen.gov.br/cofen-participa-de-congresso-de-enfermagem-no-paraguai/','heroina'],
- ['Cofen','Coren-PR leva a campanha Nursing Now a Curitiba','https://cofen.gov.br/coren-pr-leva-a-campanha-nursing-now-a-curitiba_74279.html','heroina'],
- ['Tela Viva','Ficção brasileira em realidade virtual interativa será lançada em novembro','https://telaviva.com.br/01/11/2019/ficcao-brasileira-em-realidade-virtual-interativa-sera-lancada-em-novembro/','herois'],
- ['Jornal de Brasília','Festival Curta Brasília apresenta experiências inéditas em realidade virtual trazendo a natureza e mudanças climáticas como tema central','https://jornaldebrasilia.com.br/clica-brasilia/cinema-clica-brasilia/festival-curta-brasilia-apresenta-experiencias-ineditas-em-realidade-virtual-trazendo-a-natureza-e-mudancas-climaticas-como-tema-central/','herois'],
- ['Manual do Usuário','Lugar de realidade virtual é fora de casa','https://manualdousuario.net/realidade-virtual-domestica/','herois'],
- ['Correio Braziliense','Vídeos com tecnologia de realidade virtual têm Brasília como cenário','https://www.correiobraziliense.com.br/app/noticia/tecnologia/2015/09/17/interna_tecnologia,499070/videos-com-tecnologia-de-realidade-virtual-tem-brasilia-como-cenario.shtml','b360'],
- ['g1','Campanha rejeitada por cliente no DF vira projeto de realidade virtual','http://g1.globo.com/distrito-federal/noticia/2016/01/campanha-rejeitada-por-cliente-no-df-vira-projeto-de-realidade-virtual-videos.html','b360'],
- ['R7','Jovens empreendedores de Brasília criam janela para o mundo com realidade virtual','https://noticias.r7.com/distrito-federal/jovens-empreendedores-de-brasilia-criam-janela-para-o-mundo-com-realidade-virtual-09112015','b360'],
- ['Manual do Usuário','Realidade virtual e conteúdo','https://manualdousuario.net/realidade-virtual-conteudo/','b360'],
- ['Artefato · jornal-laboratório','Brasília – um outro olhar','https://artefatojornal.wordpress.com/2017/06/08/brasilia-um-outro-olhar/','b360']
+ ['g1','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius de Moraes no Catetinho','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia.ghtml','agua',2022],
+ ['TV Globo · DF1','Filme Água de Beber é lançado para comemorar os 66 anos do Catetinho','https://globoplay.globo.com/v/11109761/','agua',2022],
+ ['TV Câmara Distrital','Reportagem sobre o filme Água de Beber','https://youtu.be/hSdPD7ipfFs','agua',2022],
+ ['Correio Braziliense','Catetinho celebra 66 anos e convida para viagem no tempo','https://www.correiobraziliense.com.br/cidades-df/2022/11/5050702-catetinho-celebra-66-anos-e-convida-para-viagem-no-tempo.html','agua',2022],
+ ['Correio Braziliense · Capital S/A','Água de Beber: viagem no tempo, em realidade virtual, traz Tom e Vinicius a Brasília','https://blogs.correiobraziliense.com.br/capital-sa/2022/11/04/agua-de-beber-viagem-no-tempo-em-realidade-virtual-traz-tom-e-vinicius-a-brasilia/','agua',2022],
+ ['Jornal de Brasília','Filme de realidade virtual marca os 66 anos do Catetinho','https://jornaldebrasilia.com.br/brasilia/filme-de-realidade-virtual-marca-os-66-anos-do-catetinho/','agua',2022],
+ ['Secec-DF','Catetinho faz 66 anos com viagem no tempo','https://www.cultura.df.gov.br/catetinho-faz-66-anos-com-viagem-no-tempo/','agua',2022],
+ ['Agência Brasília','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://www.agenciabrasilia.df.gov.br/2023/12/05/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua',2023],
+ ['Secec-DF','Catetinho celebra 70 anos com programação cultural','https://www.cultura.df.gov.br/w/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico','agua',2026],
+ ['Visite Brasília','Água de Beber, filme imersivo que revive o encontro de Tom Jobim e Vinicius, integra os 70 anos do Catetinho','https://visitebrasilia.com.br/noticias/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua',2026],
+ ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/menos-e-mais-flavio-venturini-e-samuel-rosa-veja-os-eventos-do-fim-de-semana-no-df-13112026/','agua',2026],
+ ['Jornal de Mato Grosso','Água de Beber: filme em realidade virtual retrata composição de Tom Jobim e Vinicius','https://jornaldematogrosso.com.br/noticia/89572/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-mo.html','agua',2022],
+ ['Jornal Floripa','Água de Beber: filme em realidade virtual sobre Tom Jobim e Vinicius de Moraes','https://jornalfloripa.com.br/emcimadahora/2022/11/09/agua-de-beber-filme-em-realidade-virtual-retrata-composicao-de-sucesso-de-tom-jobim-e-vinicius-de-moraes-no-catetinho-em-brasilia/','agua',2022],
+ ['Curta Mais','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://curtamais.com.br/brasilia/2026/11/06/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua',2026],
+ ['Curta Mais','Eventos gratuitos para curtir em Brasília','https://curtamais.com.br/brasilia/2026/11/13/eventos-gratuitos-pra-curtir-em-brasilia/','agua',2026],
+ ['Agita Brasília','Brasília terá sessões gratuitas do filme em realidade virtual Água de Beber','https://agitabrasilia.com/brasilia-tera-sessoes-gratuitas-do-filme-em-realidade-virtual-agua-de-beber/','agua',2026],
+ ['Agita Brasília','Catetinho celebra 70 anos com programação cultural','https://agitabrasilia.com/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua',2026],
+ ['Agita Brasília','Eventos gratuitos para curtir em Brasília','https://agitabrasilia.com/eventos-gratuitos-pra-curtir-em-brasilia/','agua',2026],
+ ['Portal DF Notícias','Água de Beber, filme em realidade virtual, no Museu do Catetinho','https://portaldfnoticias.com/distrito-federal-agua-de-beber-filme-em-realidade-virtual-museu-do-catetinho/','agua',2026],
+ ['Brasília Mais Notícias','Água de Beber integra a programação dos 70 anos do Catetinho','https://brasiliamaisnoticias.com.br/noticia/9909/agua-de-beber-filme-imersivo-que-revive-encontro-de-tom-jobim-e-vinicius-de-moraes-integra-programacao-dos-70-anos-do-catetinho','agua',2026],
+ ['Expresso Candango','Catetinho celebra 70 anos com programação cultural','https://expressocandango.com.br/cidade/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-music/','agua',2026],
+ ['BSB Capital','Catetinho comemora 70 anos nesta terça','https://bsbcapital.com.br/catetinho-comemora-70-anos-nesta-terca-10/','agua',2026],
+ ['BSB Capital','Agenda cultural do fim de semana em Brasília','https://bsbcapital.com.br/menos-e-mais-volta-a-brasilia-para-gravar-dvd-neste-sabado-14/','agua',2026],
+ ['Cadê Brasília','O que fazer em Brasília neste fim de semana','https://cadebrasilia.com.br/2026/11/13/o-que-fazer-em-brasilia-neste-fim-de-semana-brasilia-tem-shows-festivais-e-eventos-gratuitos/','agua',2026],
+ ['Imprensa Pública','Catetinho comemora 70 anos com muita cultura e música','https://imprensapublica.com.br/catetinho-comemora-70-anos-com-muita-cultura-e-musica/','agua',2026],
+ ['Dicas da Capital','Catetinho comemora 70 anos com programação especial e gratuita','https://dicasdacapital.com.br/catetinho-comemora-70-anos-com-programacao-especial-e-gratuita/','agua',2026],
+ ['Jornal DF Notícias','Catetinho celebra 70 anos com programação cultural','https://jornaldfnoticias.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades/','agua',2026],
+ ['Portal do Callado','Catetinho celebra 70 anos com programação cultural no dia 10','https://portaldocallado.com.br/catetinho-celebra-70-anos-com-programacao-cultural-no-dia-10/','agua',2026],
+ ['São Sebastião Notícias','Catetinho celebra 70 anos com música, exposições e encontro com pioneiros','https://saosebastiaonoticias.com.br/noticia/14227/catetinho-celebra-70-anos-com-musica-exposicoes-e-encontro-com-pioneiros-de-brasilia.html','agua',2026],
+ ['AG Norte','Programação cultural especial nos 70 anos do Catetinho','https://agnorte.com.br/noticias/distrito-federal/2026/11/04/19588-programacao-cultural-especial-com-apresentacoes-musicais-e-exposicoes','agua',2026],
+ ['TV Movimento','Catetinho celebra 70 anos com programação cultural','https://tvmovimento.com.br/catetinho-celebra-70-anos-com-programacao-cultural-apresentacoes-musicais-e-atividades-para-o-publico/','agua',2026],
+ ['Brasília Tudo de Bom','Programação dos 70 anos do Catetinho','https://brasiliatudodebom.com.br/index.php/2026/11/09/catetinho-70-anos-programacao/','agua',2026],
+ ['Encontra Brasília','Programação cultural no DF reúne shows e festivais','https://www.encontrabrasilia.com.br/programacao-cultural-no-df-reune-shows-e-festivais/','agua',2026],
+ ['Jornal TaguaCei','Menos é Mais, Flávio Venturini, Samuel Rosa, Telo Borges e banda Ventos Solares animam fim de semana no DF','https://jornaltaguacei.com.br/noticias/13/11/2026/menos-e-mais-flavio-venturini-samuel-rosa-telo-borges-e-banda-ventos-solares-animam-fim-de-semana-no-df/','agua',2026],
+ ['Roteiro Baby','Agenda infantil de Brasília para 22 a 24 de maio','https://roteirobaby.com.br/2026/05/roteiro-baby-agenda-infantil-de-brasilia-para-22-a-24-de-maio.html','agua',2026],
+ ['Brasília in Foco','Divulgado o resultado final do Prêmio José Aparecido de Oliveira 2023','https://brasiliainfoco.com/divulgado-resultado-final-do-premio-jose-aparecido-de-oliveira-2023/','agua',2023],
+ ['Sou Brasília','Museu do Catetinho estreia curta em realidade virtual sobre Tom e Vinicius','https://soubrasilia.com/museu-catetinho-estreia-curta-realidade-virtual-sobre/','agua',2026],
+ ['Blog do Amarildo','Museu do Catetinho estreia experiência em realidade virtual com inspiração em Tom Jobim e Vinicius de Moraes','https://blogdoamarildo.com.br/museu-do-catetinho-estreia-experiencia-em-realidade-virtual-com-inspiracao-em-tom-jobim-e-vinicius-de-moraes/','agua',2026],
+ ['Dicas da Capital','Museu do Catetinho estreia experiência em realidade virtual','https://dicasdacapital.com.br/museu-do-catetinho-estreia-experiencia-em-realidade-virtual/','agua',2026],
+ ['Imprensa Brasília','Museu do Catetinho ganha experiência imersiva inspirada na música brasileira','https://imprensabrasilia.com/24-04-26/agenda-de-eventos/museu-do-catetinho-ganha-experiencia-imersiva-inspirada-na-musica-brasileira/','agua',2026],
+ ['Secec-DF','Prêmio José Aparecido de Oliveira 2023: Resultado final é divulgado','https://www.cultura.df.gov.br/w/premio-jose-aparecido-de-oliveira-2023-resultado-final-e-divulgado','agua',2023],
+ ['Correio Braziliense','Experiência imersiva no Panteão da Pátria recria atuação de Anna Nery','https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html','heroina',2026],
+ ['Correio Braziliense · impresso','Ao lado de uma heroína','https://edicao.correiobraziliense.com.br/correiobraziliense/2026/07/25/14031f/pdf/A18-CID-2507-DIG.pdf','heroina',2026],
+ ['g1','Panteão da Pátria, em Brasília, leva visitantes à Guerra do Paraguai usando realidade virtual','https://g1.globo.com/df/distrito-federal/noticia/2026/07/25/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video.ghtml','heroina',2026],
+ ['g1 · vídeo','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://g1.globo.com/df/distrito-federal/video/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual-14809683.ghtml','heroina',2026],
+ ['R7','Veja os eventos do fim de semana no DF','https://noticias.r7.com/brasilia/capital-moto-week-ze-vaqueiro-e-humberto-gessinger-veja-os-eventos-do-fim-de-semana-no-df-24072026/','heroina',2026],
+ ['Jornal de Brasília','Panteão da Pátria inaugura experiência em realidade virtual','https://jornaldebrasilia.com.br/entretenimento/panteao-da-patria-inaugura-experiencia-em-realidade-virtual/','heroina',2026],
+ ['CBN Brasília · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/4GKyOQUNZuaMmA5sNTBd6I','heroina',2026],
+ ['Visite Brasília','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://visitebrasilia.com.br/noticias/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai','heroina',2026],
+ ['Cultura FM · podcast','Entrevista sobre a experiência em realidade virtual no Panteão','https://open.spotify.com/episode/2GaAWv4IXciOBp1lO1w08B','heroina',2026],
+ ['Curta Mais','Panteão da Pátria ganha experiência em realidade virtual que leva visitantes à Guerra do Paraguai','https://curtamais.com.br/brasilia/2026/07/17/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina',2026],
+ ['Dicas da Capital','Panteão da Pátria ganha instalação em realidade virtual','https://dicasdacapital.com.br/panteao-da-patria-ganha-instalacao-em-realidade-virtual/','heroina',2026],
+ ['Roteiro Baby','Grátis: Panteão da Pátria ganha experiência em realidade virtual','https://roteirobaby.com.br/2026/07/gratis-panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai.html','heroina',2026],
+ ['Deu Bom Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.deubombrasilia.com.br/post/pante%C3%A3o-da-p%C3%A1tria-ganha-experi%C3%AAncia-em-realidade-virtual-que-leva-visitantes-%C3%A0-guerra-do-paraguai','heroina',2026],
+ ['Alô Brasília','Panteão da Pátria ganha experiência em realidade virtual','https://www.alobrasilia.com.br/2026/07/panteao-da-patria-ganha-experiencia-em.html','heroina',2026],
+ ['Portal DF Notícias','Panteão da Pátria ganha experiência em realidade virtual','https://portaldfnoticias.com/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina',2026],
+ ['Giro Cultural BSB','Panteão da Pátria ganha experiência em realidade virtual','http://giroculturalbsb.com.br/2026/07/15/panteao-da-patria-ganha-experiencia-em-realidade-virtual-que-leva-visitantes-a-guerra-do-paraguai/','heroina',2026],
+ ['Agência Brasília','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://www.agenciabrasilia.df.gov.br/w/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao','heroina',2026],
+ ['Jornal de Brasília','Feriadão de Finados tem música, teatro, cinema e exposições no DF','https://jornaldebrasilia.com.br/viva/feriadao-de-finados-tem-musica-teatro-cinema-e-exposicoes-no-df/','heroina',2026],
+ ['Expressão Brasiliense','Agenda cultural: DF terá shows gratuitos, cinema, teatro e exposições no feriadão de finados','https://expressaobrasiliense.com/cultura/agenda-cultural-df-tera-shows-gratuitos-cinema-teatro-e-exposicoes-no-feriadao-de-finados/','heroina',2026],
+ ['Agita Brasília','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://agitabrasilia.com/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao/','heroina',2026],
+ ['EG News','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://egnews.com.br/noticia/48679-cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao','heroina',2026],
+ ['Jornal TaguaCei','Cinema, teatro e exposições movimentam a agenda cultural do DF no feriadão','https://jornaltaguacei.com.br/noticias/30/10/2026/cinema-teatro-e-exposicoes-movimentam-a-agenda-cultural-do-df-no-feriadao/','heroina',2026],
+ ['Agência Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://agenciabrasilia.df.gov.br/w/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana','heroina',2026],
+ ['Expressão Brasiliense','Brasília ferve neste fim de semana com balões, shows, festivais e atrações gratuitas','https://expressaobrasiliense.com/entretenimento/brasilia-ferve-neste-fim-de-semana-com-baloes-shows-festivais-e-atracoes-gratuitas/','heroina',2026],
+ ['Agita Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://agitabrasilia.com/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina',2026],
+ ['EG News','Confira a programação cultural e turística do DF para este fim de semana','https://egnews.com.br/noticia/47736-confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana','heroina',2026],
+ ['Jornal DF Notícias','Confira a programação cultural e turística do DF para este fim de semana','https://jornaldfnoticias.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina',2026],
+ ['Portal Brazil Mulher','Confira a programação cultural e turística do DF para este fim de semana','https://portalbrazilmulher.com.br/diversas/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina',2026],
+ ['Viva Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://www.vivabrasilia.com.br/2026/08/confira-programacao-cultural-e.html','heroina',2026],
+ ['Encontra Brasília','Confira a programação cultural e turística do DF para este fim de semana','https://www.encontrabrasilia.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina',2026],
+ ['P31 Notícias','Confira a programação cultural e turística do DF para este fim de semana','https://www.p31noticias.com.br/confira-a-programacao-cultural-e-turistica-do-df-para-este-fim-de-semana/','heroina',2026],
+ ['Agência Brasília','Programação reúne exposições, música, dança e encontro automotivo no DF','https://agenciabrasilia.df.gov.br/w/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df','heroina',2026],
+ ['Agita Brasília','Programação reúne exposições, música, dança e encontro automotivo no DF','https://agitabrasilia.com/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df/','heroina',2026],
+ ['Sol Nascente Online','Programação reúne exposições, música, dança e encontro automotivo no DF','https://www.solnascenteonline.com.br/2026/07/programacao-reune-exposicoes-musica.html','heroina',2026],
+ ['Atualidade Política','Programação reúne exposições, música, dança e encontro automotivo no DF','https://www.atualidadepolitica.com.br/2026/07/programacao-reune-exposicoes-musica.html','heroina',2026],
+ ['Radar DF','Programação reúne exposições, música, dança e encontro automotivo no DF','https://radardf.com.br/distrito-federal/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df/','heroina',2026],
+ ['Bomba Bomba','Programação reúne exposições, música, dança e encontro automotivo no DF','https://bombabomba.com.br/programacao-reune-exposicoes-musica-danca-e-encontro-automotivo-no-df-agencia-brasilia/','heroina',2026],
+ ['Traços Brasil','Agenda cultural do DF: o que fazer entre 17 e 24 de julho','https://tracosbrasil.com.br/blogs/materias/df-agenda-cultural-o-que-fazer-entre-17-e-24-de-julho','heroina',2026],
+ ['Olhar da Notícia','Realidade virtual no Panteão da Pátria leva à Guerra do Paraguai','https://olhardanoticia.com.br/realidade-virtual-panteao-da-patria-guerra-do-paraguai/','heroina',2026],
+ ['Diário do Estado (GO)','Panteão da Pátria leva visitantes à Guerra do Paraguai com realidade virtual','https://diariodoestadogo.com.br/brasilia-df-panteao-da-patria-leva-visitantes-a-guerra-do-paraguai-com-realidade-virtual/','heroina',2026],
+ ['Portal de Guaçuí','Panteão da Pátria leva visitantes à Guerra do Paraguai usando realidade virtual','https://portaldeguacui.com.br/panteao-da-patria-em-brasilia-leva-visitantes-a-guerra-do-paraguai-usando-realidade-virtual-veja-video/','heroina',2026],
+ ['Agência Senado','Senado lança filme em realidade virtual sobre violência doméstica contra mulheres','https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-lanca-filme-em-realidade-virtual-sobre-violencia-domestica-contra-mulheres','senado',2026],
+ ['Rádio Senado','Senado lança documentário em realidade virtual sobre violência contra a mulher','https://www12.senado.leg.br/radio/1/noticia/2026/12/07/senado-lanca-documentario-em-realidade-virtual-sobre-violencia-contra-a-mulher','senado',2026],
+ ['Brasil em Folhas','Senado lança documentário em realidade virtual sobre violência doméstica','https://brasilemfolhas.com.br/2026/12/senado-lanca-documentario-em-realidade-virtual-sobre-violencia-domestica/','senado',2026],
+ ['Correio Braziliense','Senado estreia documentário em realidade virtual sobre violência contra a mulher','https://www.correiobraziliense.com.br/euestudante/cultura/2026/12/7549541-senado-estreia-documentario-em-realidade-virtual-sobre-violencia-contra-a-mulher.html','senado',2026],
+ ['Senado Federal','Senado lança filme em realidade virtual sobre violência contra a mulher','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-lanca-filme-em-realidade-virtual-sobre-violencia-contra-a-mulher','senado',2026],
+ ['Revista Cenarium','Senado exibe filme sobre estreia histórica de Abdias Nascimento na tribuna','https://revistacenarium.com.br/senado-exibe-filme-sobre-estreia-historica-de-abdias-nascimento-na-tribuna/','senado',2026],
+ ['Rádio Senado','Filme em realidade virtual revive primeiro discurso de senador Abdias Nascimento','https://www12.senado.leg.br/radio/1/noticia/2026/11/18/filme-em-realidade-virtual-revive-primeiro-discurso-de-senador-abdias-nascimento','senado',2026],
+ ['Brasil em Folhas','Congresso Nacional exibe filme em realidade virtual sobre Abdias Nascimento','https://brasilemfolhas.com.br/2026/11/congresso-nacional-exibe-filme-em-realidade-virtual-sobre-abdias-nascimento/','senado',2026],
+ ['Informe Brasiliense','Realidade virtual no Festival de Brasília apresenta histórias de Abdias, Darcy e Eunice','https://informebrasiliense.com.br/realidade-virtual-festival-de-brasilia-abdias-darcy-eunice/09/','senado',2026],
+ ['Rádio Senado','Realidade virtual leva trajetórias de senadores ao Festival de Brasília','https://www12.senado.leg.br/radio/1/noticia/2026/09/15/realidade-virtual-leva-trajetorias-de-senadores-ao-festival-de-brasilia','senado',2026],
+ ['Agência Senado · áudio','Realidade virtual leva vidas de senadores ao Festival de Brasília de cinema','https://www12.senado.leg.br/noticias/audios/2026/09/realidade-virtual-leva-vidas-de-senadores-ao-festival-de-brasilia-de-cinema','senado',2026],
+ ['Agência Senado','Filmes sobre Abdias, Darcy e Eunice levam realidade virtual ao Festival de Brasília','https://www12.senado.leg.br/noticias/materias/2026/09/14/filmes-sobre-abdias-darcy-e-eunice-levam-realidade-virtual-ao-festival-de-brasilia','senado',2026],
+ ['Sindilegis','Senado apresenta filmes em realidade virtual no Festival de Brasília','https://sindilegis.org.br/senado-apresenta-filmes-em-realidade-virtual-no-festival-de-brasilia/','senado',2026],
+ ['Radar Digital Brasília','Visita 360: Senado leva cinema de realidade virtual ao 59º Festival de Brasília','https://radardigitalbrasilia.com.br/distrito-federal/visita-360-senado-leva-cinema-de-realidade-virtual-ao-59o-festival-de-brasilia/','senado',2026],
+ ['Senado Federal','Visita 360: Senado leva cinema de realidade virtual ao 59º Festival de Brasília','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-360-senado-leva-cinema-de-realidade-virtual-ao-59o-festival-de-brasilia','senado',2026],
+ ['Senado Federal','Férias de julho: Congresso Nacional une história, cultura e experiências imersivas para toda a família','https://www12.senado.leg.br/assessoria-de-imprensa/releases/ferias-de-julho-congresso-nacional-une-historia-cultura-e-experiencias-imersivas-para-toda-a-familia','senado',2026],
+ ['Agência Senado','Senado exibe filme em realidade virtual sobre Darcy em evento sobre inovação','https://www12.senado.leg.br/noticias/materias/2026/05/25/senado-exibe-filme-em-realidade-virtual-sobre-darcy-em-evento-sobre-inovacao','senado',2026],
+ ['Fundação Darcy Ribeiro','Filme Encontro com Darcy é exibido na UnB','https://fundar.org.br/filme-encontro-com-darcy-e-exibido-na-unb/','senado',2026],
+ ['TV Senado','Senado leva o filme “Encontro com Darcy” à Universidade de Brasília','https://www12.senado.leg.br/noticias/videos/2026/04/senado-leva-o-filme-encontro-com-darcy-a-universidade-de-brasilia','senado',2026],
+ ['Correio Braziliense','Senado tem programação especial no Mês dos Povos Indígenas','https://www.correiobraziliense.com.br/euestudante/cultura/2026/04/7400534-senado-tem-programacao-especial-no-mes-dos-povos-indigenas.html','senado',2026],
+ ['Senado Federal','Visitação ao Congresso tem programação especial no aniversário de Brasília','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visitacao-ao-congresso-tem-programacao-especial-para-celebrar-aniversario-de-brasilia','senado',2026],
+ ['TV Senado','Primeira senadora do Brasil assiste filme sobre sua história em realidade virtual','https://www12.senado.leg.br/noticias/videos/2026/04/primeira-senadora-do-brasil-assiste-filme-sobre-sua-historia-em-realidade-virtual','senado',2026],
+ ['Congresso em Foco','Congresso Nacional estreia filme sobre a primeira senadora brasileira','https://www.congressoemfoco.com.br/noticia/117834/congresso-nacional-estreia-filme-sobre-a-primeira-senadora-brasileira','senado',2026],
+ ['Agência Senado','Senado lança filme em realidade virtual sobre a primeira senadora do país','https://www12.senado.leg.br/noticias/materias/2026/04/01/senado-lanca-filme-em-realidade-virtual-sobre-a-primeira-senadora-do-pais','senado',2026],
+ ['TV Senado','Filme imersivo conta a trajetória da primeira senadora brasileira','https://www12.senado.leg.br/noticias/videos/2026/04/filme-imersivo-no-senado-conta-a-trajetoria-da-primeira-senadora-brasileira','senado',2026],
+ ['Senado Federal','Visita ao Congresso Nacional inclui filme sobre atuação da primeira senadora','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-ao-congresso-nacional-incluiu-filme-sobre-atuacao-da-primeira-senadora','senado',2026],
+ ['Correio Braziliense','Senado lança filme sobre Eunice Michiles, primeira senadora brasileira','https://www.correiobraziliense.com.br/politica/2026/03/7388085-senado-lanca-filme-sobre-eunice-michiles-1-senadora-brasileira.html','senado',2026],
+ ['Senado · Procuradoria da Mulher','Senado exibe filme sobre primeira senadora brasileira','https://www12.senado.leg.br/institucional/institucional/procuradoria/noticias/senado-exibe-filme-sobre-primeira-senadora-brasileira','senado',2026],
+ ['Correio Braziliense','Senado exibe filme em realidade virtual sobre primeira senadora brasileira','https://www.correiobraziliense.com.br/politica/2026/03/7387352-senado-exibe-filme-em-realidade-virtual-sobre-primeira-senadora-brasileira.html','senado',2026],
+ ['Senado Federal','Senado resgata pioneirismo feminino com filme em realidade virtual sobre Eunice Michiles','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles','senado',2026],
+ ['Metrópoles','Realidade virtual transforma visita ao Senado em mergulho no passado','https://www.metropoles.com/entretenimento/realidade-virtual-transforma-visita-ao-senado-em-mergulho-no-passado','senado',2026],
+ ['Tela Viva','Senado Federal apresenta “Encontro com Darcy”, experiência em VR dirigida por Filipe Gontijo','https://telaviva.com.br/06/01/2026/senado-federal-apresenta-encontro-com-darcy-experiencia-em-vr-dirigida-por-filipe-gontijo/','senado',2026],
+ ['Senado Federal','Senado lança filme “Encontro com Darcy” em realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-lanca-filme-encontro-com-darcy-ribeiro-em-realidade-virtual-1','senado',2025],
+ ['Senado Federal','Senado apresenta “Encontro com Darcy”, filme em realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360','senado',2025],
+ ['Agência Senado','Filme sobre Abdias Nascimento é destaque no Festival de Gramado','https://www12.senado.leg.br/noticias/materias/2025/08/27/filme-sobre-abdias-nascimento-e-destaque-no-festival-de-gramado','senado',2025],
+ ['Agência Senado · áudio','Filme sobre Abdias do Nascimento será exibido no Festival de Gramado','https://www12.senado.leg.br/noticias/audios/2025/08/filme-sobre-abdias-do-nascimento-sera-exibido-no-festival-de-gramado','senado',2025],
+ ['Brasília com Crianças','Experiência imersiva no Senado com realidade virtual','https://brasiliacomcriancas.com.br/experiencia-imersiva-no-senado-com-realidade-virtual/','senado',2024],
+ ['Senado Federal','Visita guiada ao Congresso já inclui filme sobre Abdias Nascimento','https://www12.senado.leg.br/assessoria-de-imprensa/releases/visita-guiada-ao-congresso-inclui-filme-sobre-abdias-nascimento','senado',2024],
+ ['Agência Senado','Visitantes já podem assistir filme 3D sobre Abdias Nascimento','https://www12.senado.leg.br/noticias/materias/2024/11/22/visitantes-ja-podem-assistir-filme-3d-sobre-abdias-nascimento','senado',2024],
+ ['Correio Braziliense','Programa de visitação do Senado inclui filme com realidade virtual','https://www.correiobraziliense.com.br/euestudante/cultura/2024/11/6991451-programa-de-visitacao-do-senado-inclui-filme-com-realidade-virtual.html','senado',2024],
+ ['Senado Federal','Programa de visitação do Senado incorpora filme de realidade virtual','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual','senado',2024],
+ ['g1 Bem Estar','Realidade virtual leva idosos a cenários exuberantes com narração de autores conhecidos','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml','zen',2024],
+ ['Agência Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen',2023],
+ ['Jornal de Brasília','Projeto leva realidade virtual a estações do Metrô-DF','https://jornaldebrasilia.com.br/brasilia/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/','zen',2023],
+ ['Neoenergia','Projeto aposta em realidade virtual para levar ao público do DF experiências lúdicas sobre vida e felicidade','https://www.neoenergia.com/web/brasilia/w/projeto-aposta-realidade-virtual-levar-publico-df-experiencias-ludicas-vida-felicidade','zen',2023],
+ ['Agência Brasília','Espaços culturais do DF oferecem opções para todas as idades','https://agenciabrasilia.df.gov.br/2023/11/16/espacos-culturais-do-df-oferecem-opcoes-aos-brasilienses-de-todas-as-idades/','zen',2023],
+ ['Metrô-DF','VR.Zen nas estações do Metrô-DF','https://metro.df.gov.br/?p=65642','zen',2023],
+ ['Setor Produtivo','Projeto leva realidade virtual a estações do Metrô-DF','https://www.setorprodutivo.com.br/2023/11/projeto-leva-realidade-virtual-estacoes.html','zen',2023],
+ ['Correio Braziliense','Mostra na Praça dos Três Poderes redimensiona Brasília pelo cinema','https://www.correiobraziliense.com.br/diversao-e-arte/2023/03/5081937-mostra-na-praca-dos-tres-poderes-redimensiona-brasilia-pelo-cinema.html','mostra',2023],
+ ['g1 DF1 · vídeo','Diversão e Arte, com Márcia Witczak','https://g1.globo.com/df/distrito-federal/df1/video/diversao-e-arte-com-marcia-witczak-11476449.ghtml','mostra',2023],
+ ['Agência Brasília','Panteão exibe filmes em realidade virtual','https://www.agenciabrasilia.df.gov.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/','mostra',2023],
+ ['Correio Braziliense · Capital S/A','Panteão reaberto com filmes imersivos','https://blogs.correiobraziliense.com.br/capital-sa/2023/03/20/panteao-reaberto-com-filmes-imersivos/','mostra',2023],
+ ['Secec-DF','Panteão exibe filmes em realidade virtual','https://www.cultura.df.gov.br/panteao-exibe-filmes-em-realidade-virtual/','mostra',2023],
+ ['Visite Brasília','Panteão da Pátria é reaberto ao público com Mostra de Realidade Virtual Brasiliense','https://visitebrasilia.com.br/noticias/panteao-da-patria-e-reaberto-ao-publico-com-mostra-de-realidade-virtual-brasiliense','mostra',2023],
+ ['Mais Brasília','Panteão exibe filmes em realidade virtual com entrada gratuita','https://www.maisbrasilia.com/divirta-se/em-brasilia-panteao-exibe-filmes-em-realidade-virtual-com-entrada-gratuita/','mostra',2023],
+ ['Meu Quadradinho','12 filmes de realidade virtual no Panteão','https://meuquadradinho.com.br/noticia/10199/12-filmes-de-realidade-virtual-no-panteao.html','mostra',2023],
+ ['Resenha de Brasília','Panteão exibe filmes em realidade virtual','https://resenhadebrasilia.com.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/','mostra',2023],
+ ['Gazeta de Taguatinga','Panteão da Pátria, nas Praça dos Três Poderes, exibe filmes em realidade virtual','https://www.gazetadetaguatinga.com.br/2023/03/25/panteao-da-patria-nas-praca-dos-tres-poderes-exibe-filmes-em-realidade-virtual/','mostra',2023],
+ ['TV Câmara Distrital · vídeo','Reportagem sobre a Mostra de Realidade Virtual Brasiliense','https://www.youtube.com/watch?v=pvD6THJPJ1k','mostra',2023],
+ ['Vertentes do Cinema','Tudo Sobre a Mostra CVR do Festival Curta Brasília 2022','https://vertentesdocinema.com/tudo-sobre-a-mostra-cvr-do-festival-curta-brasilia-2022/','mostra',2022],
+ ['61 News','Festival Curta Brasília começa nesta quinta-feira (1), na Infinu (506 Sul), com filmes inéditos em realidade virtual','https://61news.com.br/festival-curta-brasilia-comeca-nesta-quinta-feira-1-na-infinu-506-sul-com-filmes-ineditos-em-realidade-virtual/','mostra',2022],
+ ['Visite Brasília','12 filmes de realidade virtual brasilienses movimentam programação cultural da cidade','https://visitebrasilia.com.br/noticias/12-filmes-de-realidade-virtual-brasilienses-movimentam-programacao-cultural-da-cidade','mostra',2022],
+ ['TV Globo · Bom Dia DF','Tecnologia ajuda o turismo na pandemia','https://globoplay.globo.com/v/9071089/','patrimonio',2020],
+ ['CBN','Brasília é escolhida para projeto pioneiro de realidade virtual','https://cbn.globoradio.globo.com/media/audio/324498/brasilia-e-escolhida-para-projeto-pioneiro-de-real.htm','patrimonio',2020],
+ ['Correio Braziliense','Brasília será pioneira de projeto de realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2020/11/4891770-brasilia-sera-pioneira-de-projeto-de-realidade-virtual.html','patrimonio',2020],
+ ['Correio Braziliense','Projeto permitirá passeio pela arquitetura de Brasília em realidade virtual','https://www.correiobraziliense.com.br/cidades-df/2021/01/4902764-projeto-permitira-passeio-pela-arquitetura-de-brasilia-em-realidade-virtual.html','patrimonio',2021],
+ ['Metrópoles · Janela Indiscreta','Brasília será a 1ª capital a ganhar roteiro turístico em realidade virtual','https://www.metropoles.com/colunas-blogs/janela-indiscreta/brasilia-sera-a-1a-capital-a-ganhar-roteiro-turistico-em-realidade-virtual','patrimonio',2021],
+ ['Agência Brasília','Brasília estreará projeto nacional de realidade virtual','https://www.agenciabrasilia.df.gov.br/2021/01/26/brasilia-estreara-projeto-nacional-de-realidade-virtual/','patrimonio',2021],
+ ['Jornal de Brasília','Brasília atinge meta e larga na frente em projeto de realidade virtual','https://jornaldebrasilia.com.br/cidades/brasilia-atinge-meta-e-larga-na-frente-em-projeto-de-realidade-virtual/','patrimonio',2021],
+ ['Jornal de Brasília','Turismo sem sair de casa','https://jornaldebrasilia.com.br/brasilia/turismo-sem-sair-de-casa/','patrimonio',2020],
+ ['Visite Brasília','Brasília larga na frente em projeto de realidade virtual nos patrimônios mundiais brasileiros','https://visitebrasilia.com.br/noticia/brasilia-atinge-meta-de-arrecadacao-e-larga-na-frente-em-projeto-de-realidade-virtual-nos-patrimonios-mundiais-brasileiros/','patrimonio',2021],
+ ['Mercado & Eventos','Brasília fará parte de projeto de realidade virtual da OCBPM','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/brasilia-fara-parte-de-projeto-de-realidade-virtual-da-ocbpm/','patrimonio',2020],
+ ['Mercado & Eventos','Setur-DF lança tecnologia 3D no encontro das cidades Patrimônio Mundial','https://www.mercadoeeventos.com.br/_destaque_/destinos-destaque/setur-df-vai-lancar-tecnologia-3d-durante-encontro-das-cidades-patrimonio-mundial/','patrimonio',2021],
+ ['Imprensa Pública','Brasília será pioneira em projeto de realidade virtual','https://imprensapublica.com.br/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio',2020],
+ ['SOS Brasília','Brasília será pioneira em projeto de realidade virtual','https://sosbrasilia.com.br/tecnologia/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio',2020],
+ ['Times Brasília','Brasília será pioneira em projeto de realidade virtual','https://timesbrasilia.com.br/2020/12/04/brasilia-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio',2020],
+ ['Estilozzo','33 anos: Brasília é Patrimônio Mundial e será pioneira em projeto de realidade virtual','https://www.estilozzo.com/33-anos-brasilia-e-patrimonio-mundial-pela-unesco-e-sera-pioneira-em-projeto-de-realidade-virtual/','patrimonio',2020],
+ ['Blog do Paulo Melo','Brasília Patrimônio Mundial: conheça o projeto','https://www.paulomelo.blog.br/2020/12/brasilia-patrimonio-mundial-conheca.html','patrimonio',2020],
+ ['Nicaporai','Brasília atinge meta de arrecadação em projeto de realidade virtual','https://www.nicaporai.com/2021/01/brasilia-atinge-meta-de-arrecadacao-em.html','patrimonio',2021],
+ ['Aqui em Brasília','Brasília estreará projeto nacional de realidade virtual','https://aquiembrasilia.com.br/brasilia-estreara-projeto-nacional-de-realidade-virtual/','patrimonio',2021],
+ ['Metrópoles','Curta brasiliense ganha prêmio em festival de cinema na África do Sul','https://www.metropoles.com/entretenimento/cinema/curta-brasiliense-ganha-premio-em-festival-de-cinema-na-africa-do-sul','heroina',2019],
+ ['g1','Festival Curta Brasília chega à 7ª edição com cem filmes do Brasil e do mundo','https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2018/12/13/festival-curta-brasilia-chega-a-7a-edicao-com-cem-filmes-do-brasil-e-do-mundo.ghtml','heroina',2018],
+ ['g1 · vídeo','G1 Cultural: diretores de Brasília gravam curta em realidade virtual com câmera 360°','http://g1.globo.com/distrito-federal/videos/v/g1-cultural-diretores-de-brasilia-gravam-curta-em-realidade-virtual-com-camera-360o/7180048/','heroina',2018],
+ ['Cofen','“Quando nasce uma heroína” ganha prêmio de melhor experiência em realidade virtual','https://www.cofen.gov.br/quando-nasce-uma-heroina-ganha-premio-de-melhor-experiencia-em-realidade-virtual/','heroina',2019],
+ ['Cofen','Cofen participa de Congresso de Enfermagem no Paraguai','https://www.cofen.gov.br/cofen-participa-de-congresso-de-enfermagem-no-paraguai/','heroina',2019],
+ ['Cofen','Coren-PR leva a campanha Nursing Now a Curitiba','https://cofen.gov.br/coren-pr-leva-a-campanha-nursing-now-a-curitiba_74279.html','heroina',2019],
+ ['Tela Viva','Ficção brasileira em realidade virtual interativa será lançada em novembro','https://telaviva.com.br/01/11/2019/ficcao-brasileira-em-realidade-virtual-interativa-sera-lancada-em-novembro/','herois',2019],
+ ['Jornal de Brasília','Festival Curta Brasília apresenta experiências inéditas em realidade virtual trazendo a natureza e mudanças climáticas como tema central','https://jornaldebrasilia.com.br/clica-brasilia/cinema-clica-brasilia/festival-curta-brasilia-apresenta-experiencias-ineditas-em-realidade-virtual-trazendo-a-natureza-e-mudancas-climaticas-como-tema-central/','herois',2019],
+ ['Manual do Usuário','Lugar de realidade virtual é fora de casa','https://manualdousuario.net/realidade-virtual-domestica/','herois',2019],
+ ['Correio Braziliense','Vídeos com tecnologia de realidade virtual têm Brasília como cenário','https://www.correiobraziliense.com.br/app/noticia/tecnologia/2015/09/17/interna_tecnologia,499070/videos-com-tecnologia-de-realidade-virtual-tem-brasilia-como-cenario.shtml','b360',2015],
+ ['g1','Campanha rejeitada por cliente no DF vira projeto de realidade virtual','http://g1.globo.com/distrito-federal/noticia/2016/01/campanha-rejeitada-por-cliente-no-df-vira-projeto-de-realidade-virtual-videos.html','b360',2016],
+ ['R7','Jovens empreendedores de Brasília criam janela para o mundo com realidade virtual','https://noticias.r7.com/distrito-federal/jovens-empreendedores-de-brasilia-criam-janela-para-o-mundo-com-realidade-virtual-09112015','b360',2015],
+ ['Manual do Usuário','Realidade virtual e conteúdo','https://manualdousuario.net/realidade-virtual-conteudo/','b360',2016],
+ ['Artefato · jornal-laboratório','Brasília – um outro olhar','https://artefatojornal.wordpress.com/2017/06/08/brasilia-um-outro-olhar/','b360',2017]
 ];
 /* clipping */
 {
@@ -1151,7 +1170,7 @@ const CL=[
  const draw=()=>{
   const rows=cur==='all'?MIX:CL.filter(c=>c[3]===cur);
   const show=(cur==='all'&&!open)?rows.slice(0,LIM):rows;
-  clip.innerHTML=show.map(c=>`<li><a ${c[2]?`href="${c[2]}" target="_blank" rel="noopener"`:'class="nl"'}><span class="src">${esc(c[0])}${cur==='all'?`<span class="pj">${esc(PJ[c[3]])}</span>`:''}</span><span class="tt">${esc(c[1])}</span>${c[2]?`<span class="go">${arrow}</span>`:''}</a></li>`).join('');
+  clip.innerHTML=show.map(c=>`<li><a ${c[2]?`href="${c[2]}" target="_blank" rel="noopener"`:'class="nl"'}><span class="src">${esc(c[0])}${c[4]?' · '+c[4]:''}${cur==='all'?`<span class="pj">${esc(PJ[c[3]])}</span>`:''}</span><span class="tt">${esc(c[1])}</span>${c[2]?`<span class="go">${arrow}</span>`:''}</a></li>`).join('');
   more.hidden=!(cur==='all'&&!open&&rows.length>LIM);
   more.textContent=`Ver todas as ${rows.length} matérias`;
  };

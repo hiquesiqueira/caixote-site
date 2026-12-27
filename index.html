@@ -3,19 +3,20 @@
 <head>
 <script>
 (function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+if(location.hash.length>1)return;
 var top=function(){var d=document.documentElement,b=d.style.scrollBehavior;d.style.scrollBehavior='auto';window.scrollTo(0,0);d.scrollTop=0;if(document.body)document.body.scrollTop=0;d.style.scrollBehavior=b};
 top();document.addEventListener('DOMContentLoaded',top);
 addEventListener('load',function(){top();setTimeout(top,60);setTimeout(top,300)});
-addEventListener('pageshow',function(){top()});
-if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}})();
+addEventListener('pageshow',function(){top()});})();
 </script>
 <meta charset="utf-8">
-<title>Caixote Histórias Imersivas</title>
+<title>Caixote Histórias Imersivas · Cinema em realidade virtual em Brasília</title>
 <meta name="description" content="Estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Caixote Histórias Imersivas">
-<meta property="og:title" content="Caixote Histórias Imersivas">
+<meta property="og:title" content="Caixote Histórias Imersivas · Cinema em realidade virtual em Brasília">
 <meta property="og:description" content="Estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.">
 <meta property="og:url" content="https://caixotexr.com/">
 <meta property="og:image" content="https://caixotexr.com/img/og.jpg">
@@ -25,11 +26,20 @@ if(location.hash){try{history.replaceState(null,'',location.pathname+location.se
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pessoa com óculos de realidade virtual cercada por cenas dos filmes da Caixote">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Caixote Histórias Imersivas">
+<meta name="twitter:title" content="Caixote Histórias Imersivas · Cinema em realidade virtual em Brasília">
 <meta name="twitter:description" content="Estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.">
 <meta name="twitter:image" content="https://caixotexr.com/img/og.jpg">
-<meta name="claude:search" content="Apresentação publicitária de um estúdio brasiliense de cinema em realidade virtual, em fundo preto e visual limpo inspirado nas páginas Pro da Apple: abertura com foto real, quem somos, o que fazemos com um Quest 3 real e ícones abstratos, presença, narrativa e empatia, panorama 360° que gira com a rolagem num quadro próprio, portfólio filtrável com imagem e texto separados, laurels dos prêmios, exibição e circulação com a Ilha VR Autônoma, clipping, parceiros, direção e contato.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://caixotexr.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://caixotexr.com/">
+<link rel="alternate" hreflang="en" href="https://caixotexr.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://caixotexr.com/">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Caixote Histórias Imersivas","url":"https://caixotexr.com/","logo":"https://caixotexr.com/icon-192.png","description":"Estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Brasília","addressRegion":"DF","addressCountry":"BR"},"founder":[{"@type":"Person","name":"Henrique Siqueira"},{"@type":"Person","name":"Filipe Gontijo"}],"sameAs":["https://www.instagram.com/caixotexr/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -384,7 +394,7 @@ footer img{height:20px;width:auto;opacity:.7}
 
 /* panorama 360 */
 .r360{position:relative;height:clamp(460px,84svh,800px);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#111}
-.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.jpg) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
+.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.webp) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
 .r360-view.drag{cursor:grabbing}
 .r360::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(8,8,10,0) 18%,rgba(8,8,10,0) 50%,rgba(8,8,10,.55) 78%,var(--bg) 100%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(8,8,10,.55) 100%)}
 .r360 .wrap{pointer-events:none;padding-bottom:clamp(30px,5vw,64px)}
@@ -889,6 +899,7 @@ a.card .ext{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;c
 .dslide figcaption img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px rgba(10,28,36,1),0 0 0 3px rgba(43,184,230,.6)}
 .dslide figcaption b{display:block;font-size:17px;font-weight:600;color:var(--ink)}
 .dslide figcaption span{display:block;font-size:14px;color:var(--mute);margin-top:2px}
+.dslide figcaption.semfoto{text-align:center;justify-content:center}.dslide figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .dctl{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
 .dctl button.dar{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;transition:background .25s,border-color .25s}
 .dctl button.dar:hover{background:var(--bg3);border-color:rgba(255,255,255,.3)}
@@ -982,6 +993,30 @@ footer{background:rgba(0,0,0,.35)}
 .r360{background:rgba(22,22,23,.82)}
 .circ .station,.circ .tile,.station .where div{background:rgba(0,0,0,.45)}
 .awards::before{content:"";display:block;position:absolute;inset:0;z-index:-1;pointer-events:none;background:url(img/topo.svg) right bottom/cover no-repeat;opacity:.22;transform:none}
+
+/* ajustes dez/2026 */
+.films .pfl{margin-top:clamp(28px,4vw,44px);display:flex;justify-content:center}
+nav .navc{display:none}
+@media (max-width:700px){
+nav .navc{display:inline-flex;flex:none;align-items:center;min-height:30px;padding:0 13px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px;letter-spacing:-.01em;text-decoration:none}
+nav ul.navl li.lc{display:none}
+nav .wrap{gap:12px}
+}
+footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .flinks a{color:var(--mute);text-decoration:none}
+footer .flinks a:hover{color:#fff;text-decoration:underline}
+.btn svg.ic{width:17px;height:17px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+/* frase na primeira tela */
+.hero{padding-top:calc(48px + clamp(20px,4.5vh,56px))}
+.hero .hlogo{width:clamp(130px,13vw,190px);margin-bottom:clamp(14px,2.4vh,26px)}
+.hero h1{font-size:clamp(38px,min(5.6vw,8.4vh),80px)}
+.hero .hstick{margin-top:clamp(18px,3vh,34px)}
+.hero .wrap.after{margin-top:clamp(24px,3.4vw,44px)}.hero .wrap.after p{margin-top:0}
+@media (min-width:901px){.hero .frame{width:min(var(--w),calc(100% - 48px),max(620px,calc((100svh - 380px)*16/9)))}}
+@media (max-width:520px){.hero .hlogo{width:min(42vw,170px)}.hero h1{font-size:clamp(38px,11.4vw,56px)}}
+/* idioma */
+nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:40px;padding:0 11px;border:1px solid rgba(234,245,250,.28);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:border-color .2s}
+nav .lang:hover{border-color:var(--ink)}
 </style>
 </head>
 <body>
@@ -999,20 +1034,22 @@ footer{background:rgba(0,0,0,.35)}
    <li><a href="#exibicao">Exibição</a></li>
    <li><a href="#direcao">Quem somos</a></li>
    <li><a href="#artigos">Blog</a></li>
-   <li><a href="#contato">Contato</a></li>
+   <li class="lc"><a href="#contato">Contato</a></li>
   </ul>
+  <a class="navc" href="#contato">Contato</a>
+  <a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a>
  </div>
 </nav>
 
 <header class="hero" id="topo">
   <div class="wrap">
   <img class="hlogo" src="img/logo.png" alt="Caixote" width="700" height="306">
+  <h1 class="disp">Você não assiste. <span class="serif">Você está lá.</span></h1>
  </div>
  <div class="hstick">
- <div class="frame"><div class="bg" data-hero><img src="img/hero.jpg" alt="Jovem com óculos de realidade virtual cercado por um carrossel de cenas dos filmes da Caixote" width="1920" height="1080"><div class="h3d" aria-hidden="true"><div class="h3i"><canvas class="cb" width="1920" height="1080"></canvas><img class="hp" src="img/hero-person.webp" alt="" width="1581" height="1035"><canvas class="cf" width="1920" height="1080"></canvas></div></div></div></div>
+ <div class="frame"><div class="bg" data-hero><img src="img/hero.webp" fetchpriority="high" alt="Jovem com óculos de realidade virtual cercado por um carrossel de cenas dos filmes da Caixote" width="1920" height="1080"><div class="h3d" aria-hidden="true"><div class="h3i"><canvas class="cb" width="1920" height="1080"></canvas><img class="hp" src="img/hero-person.webp" alt="" width="1581" height="1035"><canvas class="cf" width="1920" height="1080"></canvas></div></div></div></div>
  </div>
  <div class="wrap after">
-  <h1 class="disp">Você não assiste. <span class="serif">Você está lá.</span></h1>
   <p>Caixote Histórias Imersivas é um estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.</p>
  </div>
 </header>
@@ -1025,10 +1062,10 @@ footer{background:rgba(0,0,0,.35)}
   <span class="tag rv"><i></i>360°</span>
   <h2 class="disp rv">Olhe para onde quiser.</h2>
   <p class="rv">No cinema em realidade virtual, o enquadramento é de quem assiste. Role a página ou arraste para dar uma volta completa, e use o botão para trocar de cena.</p>
-  <div class="r3data" hidden><i data-pano="img/pano-annanery.jpg" data-ar="2.857" data-alt="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery"></i><i data-pano="img/pano-roda.jpg" data-ar="2.702" data-alt="Panorama em 360 graus de dentro da cabine de uma roda-gigante em Brasília, ao pôr do sol"></i><i data-pano="img/pano-dentro.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma quadra de futebol cercada de casas coloridas, com crianças jogando bola"></i><i data-pano="img/pano-eunice.jpg" data-ar="2.856" data-alt="Panorama em 360 graus do banco de trás de um carro antigo, com duas mulheres a bordo"></i><i data-pano="img/pano-darcy.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma mata com riacho, onde duas pessoas conversam sentadas nas pedras"></i><i data-pano="img/pano-abdias.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de um plenário cenográfico com bancadas cheias de público, piso azul e teto de luzes"></i><i data-pano="img/pano-agua.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma cozinha antiga com mesa posta de café da manhã e um homem ao lado"></i><i data-pano="img/pano-amizade.jpg" data-ar="2.513" data-alt="Panorama em 360 graus de três amigas num conversível azul atravessando a Ponte JK, em Brasília, com fumaça colorida"></i></div>
+  <div class="r3data" hidden><i data-pano="img/pano-annanery.webp" data-ar="2.857" data-alt="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery"></i><i data-pano="img/pano-roda.webp" data-ar="2.702" data-alt="Panorama em 360 graus de dentro da cabine de uma roda-gigante em Brasília, ao pôr do sol"></i><i data-pano="img/pano-dentro.webp" data-ar="2.856" data-alt="Panorama em 360 graus de uma quadra de futebol cercada de casas coloridas, com crianças jogando bola"></i><i data-pano="img/pano-eunice.webp" data-ar="2.856" data-alt="Panorama em 360 graus do banco de trás de um carro antigo, com duas mulheres a bordo"></i><i data-pano="img/pano-darcy.jpg" data-ar="2.856" data-alt="Panorama em 360 graus de uma mata com riacho, onde duas pessoas conversam sentadas nas pedras"></i><i data-pano="img/pano-abdias.webp" data-ar="2.856" data-alt="Panorama em 360 graus de um plenário cenográfico com bancadas cheias de público, piso azul e teto de luzes"></i><i data-pano="img/pano-agua.webp" data-ar="2.856" data-alt="Panorama em 360 graus de uma cozinha antiga com mesa posta de café da manhã e um homem ao lado"></i><i data-pano="img/pano-amizade.webp" data-ar="2.513" data-alt="Panorama em 360 graus de três amigas num conversível azul atravessando a Ponte JK, em Brasília, com fumaça colorida"></i></div>
  </div>
  <div class="r3frame rv">
-  <div class="r360-view" data-r360 role="img" data-ar="2.857" aria-label="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery" style="background-image:url(img/pano-annanery.jpg)"></div>
+  <div class="r360-view" data-r360 role="img" data-ar="2.857" aria-label="Panorama em 360 graus de uma tenda médica do século 19 iluminada por velas, com a enfermeira Anna Nery" style="background-image:url(img/pano-annanery.webp)"></div>
   <button type="button" class="r3swap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7"/><path d="M20 3.5v5.2h-5.2"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.3"/><path d="M4 20.5v-5.2h5.2"/></svg>Trocar panorama</button>
   <span class="drag-hint" aria-hidden="true">Role ou arraste para girar</span>
   <span class="deg" aria-hidden="true" data-deg>0°</span>
@@ -1047,10 +1084,13 @@ footer{background:rgba(0,0,0,.35)}
   </blockquote>
   <div class="dcar rv" id="depoimentos" aria-roledescription="carrossel" aria-label="Depoimentos do público">
    <div class="dvp"><div class="dtrack" aria-live="off">
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 4"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.jpg" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="2 de 4" aria-hidden="true"><blockquote><p>Uma experiência tão profunda, tão linda. Ver Tom Jobim e Vinicius de Moraes criando arte. E ver artistas criarem isso em VR com essa qualidade... me deixou arrepiada.</p></blockquote><figcaption><img src="img/dep-mariapaula.jpg" alt="Maria Paula" width="240" height="240" loading="lazy" decoding="async"><div><b>Maria Paula</b><span>Atriz, apresentadora e Embaixadora da Paz</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="3 de 4" aria-hidden="true"><blockquote><p>É como entrar no túnel do tempo, uma super experiência, tocante, comovente. Estou deslumbrado. É pouco tempo e passa tão rápido.</p></blockquote><figcaption><img src="img/dep-bartolomeu.jpg" alt="Bartolomeu Rodrigues" width="240" height="240" loading="lazy" decoding="async"><div><b>Bartolomeu Rodrigues</b><span>Secretário de Cultura do DF</span></div></figcaption></figure>
-   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="4 de 4" aria-hidden="true"><blockquote><p>Amei demais. Se eu já achava bonita, agora estou achando ainda mais bonita a natureza.</p></blockquote><figcaption><img src="img/dep-elvira.jpg" alt="Elvira Araújo" width="240" height="240" loading="lazy" decoding="async"><div><b>Elvira Araújo</b><span>Aposentada, 89 anos</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="1 de 7"><blockquote><p>Eu achei de uma sensibilidade incrível o filme, ele realmente resgata a essência e identidade de ser enfermeiro. E emociona.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption><img src="img/dep-marcelo.webp" alt="Marcelo Chanes" width="240" height="240" loading="lazy" decoding="async"><div><b>Marcelo Chanes</b><span>Criador do projeto Revolução do Cuidar</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="2 de 7" aria-hidden="true"><blockquote><p>Uma experiência tão profunda, tão linda. Ver Tom Jobim e Vinicius de Moraes criando arte. E ver artistas criarem isso em VR com essa qualidade... me deixou arrepiada.</p></blockquote><div class="dsob">Sobre Água de Beber</div><figcaption><img src="img/dep-mariapaula.webp" alt="Maria Paula" width="240" height="240" loading="lazy" decoding="async"><div><b>Maria Paula</b><span>Atriz, apresentadora e Embaixadora da Paz</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="3 de 7" aria-hidden="true"><blockquote><p>Muita gente saiu emocionada, contando que se sentiu ao lado do Abdias, no Plenário do Senado, vivendo a história em primeira pessoa.</p></blockquote><div class="dsob">Sobre O Sonho de Abdias</div><figcaption class="semfoto"><div><b>Ranz Enberg</b><span>Curador da mostra de RV do Festival de Gramado, à <a href="https://www12.senado.leg.br/noticias/materias/2025/08/27/filme-sobre-abdias-nascimento-e-destaque-no-festival-de-gramado" target="_blank" rel="noopener">Agência Senado</a></span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="4 de 7" aria-hidden="true"><blockquote><p>A imersão é muito grande. Quando ela fala com você, parece que está olhando nos seus olhos. Dá vontade de responder de volta. Em alguns momentos eu precisei lembrar que aquilo era um filme.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption class="semfoto"><div><b>Luar Moreira Rodrigues</b><span>Visitante do Panteão da Pátria, ao <a href="https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html" target="_blank" rel="noopener">Correio Braziliense</a></span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="5 de 7" aria-hidden="true"><blockquote><p>É como entrar no túnel do tempo, uma super experiência, tocante, comovente. Estou deslumbrado. É pouco tempo e passa tão rápido.</p></blockquote><div class="dsob">Sobre Água de Beber</div><figcaption><img src="img/dep-bartolomeu.webp" alt="Bartolomeu Rodrigues" width="240" height="240" loading="lazy" decoding="async"><div><b>Bartolomeu Rodrigues</b><span>Então secretário de Cultura do DF</span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="6 de 7" aria-hidden="true"><blockquote><p>A gente estuda muito, mas essa história específica eu não conhecia. Gostei bastante e estou voltando para casa com mais conhecimento.</p></blockquote><div class="dsob">Sobre Quando Nasce uma Heroína</div><figcaption class="semfoto"><div><b>Rafael Garcia Rodrigues</b><span>Professor de história, ao <a href="https://www.correiobraziliense.com.br/cidades-df/2026/07/7466750-experiencia-imersiva-no-panteao-da-patria-recria-atuacao-de-anna-nery.html" target="_blank" rel="noopener">Correio Braziliense</a></span></div></figcaption></figure>
+   <figure class="dslide" role="group" aria-roledescription="depoimento" aria-label="7 de 7" aria-hidden="true"><blockquote><p>Amei demais. Se eu já achava bonita, agora estou achando ainda mais bonita a natureza.</p></blockquote><div class="dsob">Sobre VR.Zen</div><figcaption><img src="img/dep-elvira.webp" alt="Elvira Araújo" width="240" height="240" loading="lazy" decoding="async"><div><b>Elvira Araújo</b><span>Aposentada, 89 anos</span></div></figcaption></figure>
    </div></div>
    <div class="dctl"><button type="button" class="dar" data-d="-1" aria-label="Depoimento anterior">&#8249;</button><div class="ddots" role="group" aria-label="Escolher depoimento"></div><button type="button" class="dar" data-d="1" aria-label="Próximo depoimento">&#8250;</button></div>
   </div>
@@ -1113,6 +1153,7 @@ footer{background:rgba(0,0,0,.35)}
    <button class="chip" data-f="bem" aria-pressed="false">Bem-estar</button>
   </div>
   <ul id="list"></ul>
+  
  </div>
 </section>
 
@@ -1151,13 +1192,13 @@ footer{background:rgba(0,0,0,.35)}
      <ul class="where" aria-label="Onde está instalada">
       <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.3" r="2.4"/></svg>Museu do Catetinho</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.3" r="2.4"/></svg>Panteão da Pátria</li>
-      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.3" r="2.4"/></svg>Centro Cultural Universo Grãos</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21.5s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.2-6.5 11.2z"/><circle cx="12" cy="10.3" r="2.4"/></svg>Espaço do Universo Grãos</li>
      </ul>
     </div>
    </article>
    <article class="tile t5 rv">
     <div class="cart-w"><svg class="art cart" viewBox="0 0 480 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><radialGradient id="d3g"><stop offset="0" stop-color="#18b4e2" stop-opacity=".85"/><stop offset=".35" stop-color="#18b4e2" stop-opacity=".22"/><stop offset="1" stop-color="#18b4e2" stop-opacity="0"/></radialGradient></defs><circle class="glow" cx="240" cy="115" r="130" fill="url(#d3g)" opacity=".5"/><g fill="none" stroke="#eaf5fa" stroke-width="1"><path d="M196 84L60 -6M284 84L420 -6M196 146L60 236M284 146L420 236" stroke-opacity=".5"/><path d="M128 39H352M128 191H352M128 39V191M352 39V191" stroke-opacity=".14"/><path class="dash" d="M218 146L170 240M262 146L310 240M240 146V240" stroke-opacity=".16" stroke-dasharray="2 5"/><path d="M110 190L140 172L176 186L146 204Z M110 190V164L140 146L176 160V186 M140 146V172" stroke-opacity=".55"/><path d="M332 200L356 186L384 198L360 212Z M332 200V150 M356 186V136 M384 198V148 M332 150L356 136L384 148L360 162Z M360 162V212" stroke-opacity=".5"/></g><rect x="196" y="84" width="88" height="62" fill="#0a1117" stroke="#18b4e2" stroke-opacity=".9" stroke-width="1.3"/><g fill="none" stroke="#18b4e2" stroke-opacity=".75" stroke-width="1.2"><path class="dash" d="M196 98L100 70M284 98L392 74M214 146L150 222M266 146L330 226" stroke-dasharray="2 5"/></g><path d="M232 103l18 12-18 12z" fill="#18b4e2" fill-opacity=".85"/><g></g><circle class="dot" style="animation-delay:-1.3s" cx="100" cy="70" r="3.2" fill="#eaf5fa"/><circle class="dot" style="animation-delay:-2.6s" cx="392" cy="74" r="3.2" fill="#eaf5fa"/><circle class="dot" style="animation-delay:-0.3s" cx="150" cy="222" r="4" fill="#18b4e2"/><circle class="dot" style="animation-delay:-1.9s" cx="330" cy="226" r="4" fill="#18b4e2"/></svg></div>
-    <div class="in"><h3>Realidade expandida XR</h3><p>Desenvolvemos instalações hiperimersivas em que a experiência também acontece fora da tela. Antes e depois dos óculos, a cenografia leva o público para dentro da história e amplia a imersão.</p></div>
+    <div class="in"><h3>A experiência fora da tela</h3><p>Desenvolvemos instalações hiperimersivas em que a experiência também acontece fora da tela. Antes e depois dos óculos, a cenografia leva o público para dentro da história e amplia a imersão.</p></div>
    </article>
    <article class="tile t4 rv">
     <div class="cart-w"><svg class="art cart" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><defs><radialGradient id="d2g"><stop offset="0" stop-color="#18b4e2" stop-opacity=".85"/><stop offset=".35" stop-color="#18b4e2" stop-opacity=".22"/><stop offset="1" stop-color="#18b4e2" stop-opacity="0"/></radialGradient></defs><circle class="glow" cx="200" cy="100" r="110" fill="url(#d2g)" opacity=".7"/><g class="sway" fill="none" stroke="#eaf5fa"><ellipse cx="200" cy="100" rx="150" ry="34" transform="rotate(-14 200 100)" stroke-opacity="0.45" stroke-width="1"/><ellipse cx="200" cy="100" rx="118" ry="46" transform="rotate(22 200 100)" stroke-opacity="0.3" stroke-width="1"/><ellipse class="dash" cx="200" cy="100" rx="170" ry="24" transform="rotate(6 200 100)" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="2 6"/><ellipse cx="200" cy="100" rx="90" ry="60" transform="rotate(-40 200 100)" stroke-opacity="0.22" stroke-width="1"/></g><circle cx="200" cy="100" r="16" fill="none" stroke="#eaf5fa" stroke-opacity=".7"/><circle class="dot" style="animation-delay:-1.3s" cx="200" cy="100" r="4.5" fill="#18b4e2"/><circle class="dot" style="animation-delay:-2.6s" cx="341.5" cy="75.1" r="5" fill="#18b4e2"/><circle class="dot" style="animation-delay:-0.3s" cx="65.8" cy="117.9" r="3" fill="#eaf5fa"/><circle class="dot" style="animation-delay:-1.6s" cx="148.3" cy="126.1" r="3.5" fill="#eaf5fa"/><circle class="dot" style="animation-delay:-2.9s" cx="153.9" cy="60.8" r="3.5" fill="#18b4e2"/></svg></div>
@@ -1176,9 +1217,9 @@ footer{background:rgba(0,0,0,.35)}
   <div class="kick rv">Quem somos</div>
   <h2 class="disp rv">Quem está por trás da câmera.</h2>
   <div class="grid">
-   <figure class="rv"><img src="img/diretores.jpg" alt="Henrique Siqueira e Filipe Gontijo sentados no cenário de Quando Nasce uma Heroína, com a câmera 360° à frente" width="1600" height="1066"><figcaption>Henrique e Filipe no cenário de Quando Nasce uma Heroína</figcaption></figure>
+   <figure class="rv"><img loading="lazy" decoding="async" src="img/diretores.webp" alt="Henrique Siqueira e Filipe Gontijo sentados no cenário de Quando Nasce uma Heroína, com a câmera 360° à frente" width="1600" height="1066"><figcaption>Henrique e Filipe no cenário de Quando Nasce uma Heroína</figcaption></figure>
    <div class="rv duo">
-    <div class="person"><h3>Henrique Siqueira</h3><div class="role">Diretor e produtor executivo</div><p>São mais de 20 anos de publicidade, com documentários, animações, filmes interativos e experimentos sociais para marcas como Banco do Brasil, Embratur, Unicef, Red Bull e Greenpeace. Fundou a Caixote com Filipe em 2015 e usa a tecnologia para aproximar o público das histórias pela empatia.</p><p>Codirigiu Quando Nasce uma Heroína, premiado no México, na África do Sul e na Argentina, e Água de Beber. Cuida para que cada filme chegue a quem precisa vê-lo e esteve à frente das ilhas VR autônomas do Museu do Catetinho, do Panteão da Pátria e do Centro Cultural Universo Grãos.</p></div>
+    <div class="person"><h3>Henrique Siqueira</h3><div class="role">Diretor e produtor executivo</div><p>São mais de 20 anos de publicidade, com documentários, animações, filmes interativos e experimentos sociais para marcas como Banco do Brasil, Embratur, Unicef, Red Bull e Greenpeace. Fundou a Caixote com Filipe em 2015 e usa a tecnologia para aproximar o público das histórias pela empatia.</p><p>Codirigiu Quando Nasce uma Heroína, premiado no México, na África do Sul e na Argentina, e Água de Beber. Cuida para que cada filme chegue a quem precisa vê-lo e esteve à frente das ilhas VR autônomas do Museu do Catetinho, do Panteão da Pátria e do Espaço do Universo Grãos.</p></div>
     <div class="person"><h3>Filipe Gontijo</h3><div class="role">Diretor e roteirista</div><p>Trocou as produções para a internet pelo cinema em 2006 e, no mesmo ano, levou o prêmio do júri oficial de melhor direção de curta no 39º Festival de Brasília, com A Volta do Candango. Gosta de misturar formatos: criou um filme-jogo interativo visto por mais de 400 mil pessoas no cinema, em aplicativo e na internet. É roteirista e diretor do longa Capitão Astúcia, premiado pelo público em festivais, e dirigiu Entrequadras.</p><p>Na Caixote, escreveu e dirigiu O Sonho de Abdias e Encontro com Darcy, dirigiu Eunice e codirigiu Quando Nasce uma Heroína e Água de Beber.</p></div>
    </div>
   </div>
@@ -1205,7 +1246,7 @@ footer{background:rgba(0,0,0,.35)}
   <div class="pgroup rv"><h3>Parceiros de exibição e distribuição</h3><div class="logos">
    <div><img src="img/logo/catetinho.png" alt="Museu do Catetinho"></div>
    <div><img class="tall" src="img/logo/ccbr.png" alt="Centro Cultural Três Poderes"></div>
-   <div><img class="tall ug" src="img/logo/universograos.png" alt="Centro Cultural Universo Grãos" width="480" height="537"></div>
+   <div><img class="tall ug" src="img/logo/universograos.png" alt="Espaço do Universo Grãos" width="480" height="537"></div>
    <div><img class="tall" src="img/logo/setima.png" alt="Sétima Cinema" width="600" height="238"></div>
    <div><img class="tall" src="img/logo/festbsb.png" alt="59º Festival de Brasília do Cinema Brasileiro" width="600" height="263"></div>
    <div><img class="tall" src="img/logo/ccbb.png" alt="CCBB, Centro Cultural Banco do Brasil" width="600" height="217"></div>
@@ -1233,18 +1274,17 @@ footer{background:rgba(0,0,0,.35)}
 </section>
 <section class="contact dk" id="contato">
  <div class="wrap">
-  <img class="clogo rv" src="img/logo-circulo.png" alt="Logo da Caixote: um menino dentro de uma caixa olhando as estrelas com uma câmera" width="636" height="640">
+  <img class="clogo rv" src="img/logo-circulo.webp" loading="lazy" decoding="async" alt="Logo da Caixote: um menino dentro de uma caixa olhando as estrelas com uma câmera" width="636" height="640">
   <h2 class="disp rv">Vamos levar juntos o público para dentro da história?</h2>
   <div class="cta rv">
-   <a class="btn ghost" href="mailto:henrique@megustafilmes.com.br?subject=Projeto%20com%20a%20Caixote">Escreva para a gente</a>
-   <a class="btn ghost" href="https://wa.me/5561981689036?text=Ol%C3%A1%2C%20Henrique!%20Vi%20a%20apresenta%C3%A7%C3%A3o%20da%20Caixote%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
-   <a class="btn ghost" href="https://caixotexr.com/" target="_blank" rel="noopener">caixotexr.com</a>
-   <a class="btn ghost" href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">@caixotexr</a>
+   <a class="btn ghost" href="mailto:henrique@megustafilmes.com.br?subject=Projeto%20com%20a%20Caixote"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg>Envie um email</a>
+   <a class="btn ghost" href="https://wa.me/5561981689036?text=Ol%C3%A1%2C%20Henrique!%20Vi%20o%20site%20da%20Caixote%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.5-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 9.2c0 3 2.6 5.6 5.6 5.6"/></svg>Falar no WhatsApp</a>
+   <a class="btn ghost" href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><path d="M17 7h.01"/></svg>@caixotexr</a>
   </div>
  </div>
 </section>
 
-<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
+<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><div class="flinks"><a href="portfolio.html">Portfólio</a><a href="clipping.html">Clipping</a><a href="vrzen/">VR.Zen para empresas</a><a href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">Instagram</a><a href="en/" lang="en" hreflang="en">English</a></div><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
 
 <dialog id="dlg" aria-labelledby="dtitle">
  <button class="x" id="dx" aria-label="Fechar">×</button>
@@ -1255,53 +1295,53 @@ footer{background:rgba(0,0,0,.35)}
 {
 const YT='Assistir no YouTube';
 const F=[
- {id:'dentro-de-casa',t:'Dentro de Casa',y:2026,c:['senado','doc'],g:'Documentário',d:'12 min',f:'360° 3D (6K)',img:'dentro2.jpg',pos:'center 55%',credit:'Foto: Ana Alexandrino',
+ {id:'dentro-de-casa',t:'Dentro de Casa',y:2026,c:['senado','doc'],g:'Documentário',d:'12 min',f:'360° 3D',img:'dentro2.webp',pos:'center 55%',credit:'Foto: Ana Alexandrino',
   s:'Um documentário em realidade virtual sobre violência doméstica, conduzido pela delegada Juliana Domingues, que atuou na DEAM-RJ. O filme também ouve Nilma Costa, moradora da comunidade Tavares Bastos, e coloca o espectador frente a frente com quem viveu e acolheu essa realidade.',
   fi:['Entrevistadas: Juliana Domingues e Nilma Costa','Direção: Filipe Gontijo','Direção de fotografia: Gustavo Serrate'],
   ex:['Realização: Senado Federal e Caixote Histórias Imersivas'],L:[]},
- {id:'eunice',t:'Eunice, a primeira senadora',y:2026,c:['senado','historica'],g:'Ficção Histórica',d:'9 min',f:'360° 3D (6K)',img:'eunice.jpg',pos:'center 30%',
+ {id:'eunice',t:'Eunice, a primeira senadora',y:2026,c:['senado','historica'],g:'Ficção Histórica',d:'9 min',f:'360° 3D',img:'eunice.webp',pos:'center 30%',
   s:'Congresso Nacional, 1982. De óculos, você acompanha Eunice Michiles, a primeira mulher a ocupar uma cadeira no Senado, num ambiente dominado por homens, e testemunha a força com que ela abriu caminho para outras mulheres na política.',
   fi:['Elenco: Carolina Monte Rosa (Eunice Michiles)','Direção, roteiro e edição: Filipe Gontijo'],
   ex:['Série Visita 360, exibida nas visitas ao Congresso Nacional','Realização: Senado Federal e Caixote Histórias Imersivas'],
   L:[[YT,'https://www.youtube.com/watch?v=WQ8E_lfrFnA',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles']]},
- {id:'darcy',t:'Encontro com Darcy',y:2025,c:['senado','historica'],g:'Ficção',d:'10 min',f:'360° estereoscópico',img:'darcy.jpg',pos:'center 22%',
+ {id:'darcy',t:'Encontro com Darcy',y:2025,c:['senado','historica'],g:'Ficção',d:'10 min',f:'360° 3D',img:'darcy.webp',pos:'center 22%',
   s:'Você presencia a conversa entre Darcy Ribeiro e Yandara, uma jovem indígena urbana. O encontro passa pelo Memorial dos Povos Indígenas, por uma paisagem natural e pelo Salão Negro do Congresso, e Darcy provoca Yandara a escolher entre se resignar ou se indignar.',
   fi:['Elenco: Zé Carlos Machado (Darcy Ribeiro) e Dandara Queiroz (Yandara)','Direção e roteiro: Filipe Gontijo'],
   ex:['Série Visita 360, exibida nas visitas ao Congresso Nacional','Sessões na UnB, no Pixel Show e no 59º Festival de Brasília','Realização: Senado Federal e Caixote Histórias Imersivas'],
   L:[[YT,'https://www.youtube.com/watch?v=eeyoYx6gcr8',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360']]},
- {id:'abdias',t:'O Sonho de Abdias',y:2024,c:['senado','historica'],g:'Ficção',d:'8 min',f:'360° estereoscópico',img:'abdias3.jpg',pos:'center 22%',
+ {id:'abdias',t:'O Sonho de Abdias',y:2024,c:['senado','historica'],g:'Ficção',d:'8 min',f:'360° 3D',img:'abdias3.webp',pos:'center 22%',
   s:'Uma estudante em visita ao Senado vive um encontro mágico com Abdias Nascimento, ativista e escritor que dedicou a vida à defesa dos direitos da população negra no Brasil.',
   fi:['Elenco: Rocco Pitanga (Abdias Nascimento)','Direção e roteiro: Filipe Gontijo'],
   ex:['Filmado no Plenário do Senado','Primeiro filme da série Visita 360, no Programa de Visitação ao Congresso Nacional'],
   L:[[YT,'https://www.youtube.com/watch?v=xIwZVQ78lUA',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual']]},
- {id:'vrzen',t:'VR.Zen: de volta à casa interior',y:2023,c:['bem'],g:'Bem-estar',d:'9 episódios de até 10 min',f:'360° estereoscópico',img:'vrzen.jpg',pos:'28% center',
+ {id:'vrzen',t:'VR.Zen: de volta à casa interior',y:2023,c:['bem'],g:'Bem-estar',d:'9 episódios de até 10 min',f:'360° 3D',img:'vrzen.webp',pos:'28% center',
   s:'Uma pausa no meio da cidade. O VR.Zen leva o público a paisagens paradisíacas em 360°, com a voz de nove pensadores brasileiros dedicados ao autoconhecimento, à espiritualidade e ao bem viver.',
-  ctx:['Cada episódio é um convite para desacelerar e voltar para dentro de si. Os pensadores que conduzem a temporada são Fabrício Carpinejar, Monja Coen, Carolina Young, Cláudio Thebas, Waldemar Falcão, Caio Fábio, Ana Cláudia Quintana, Gabriela Casellato e Roberto Crema.','Em 2023 o projeto virou um circuito itinerante e gratuito: as sessões foram montadas em estações do metrô de Brasília, no caminho de quem volta do trabalho. Depois, o VR.Zen chegou a grupos de pessoas idosas, em sessões mostradas pelo g1 e pela TV Cultura.'],
+  ctx:['Cada episódio é um convite para desacelerar e voltar para dentro de si. Os pensadores que conduzem a temporada são Fabrício Carpinejar, Monja Coen, Carolina Young, Cláudio Thebas, Waldemar Falcão, Caio Fábio, Ana Claudia Quintana Arantes, Gabriela Casellato e Roberto Crema.','Em 2023 o projeto virou um circuito itinerante e gratuito: as sessões foram montadas em estações do metrô de Brasília, no caminho de quem volta do trabalho. Depois, o VR.Zen chegou a grupos de pessoas idosas, em sessões mostradas pelo g1 e pela TV Cultura.'],
   fi:[],
   ex:['Circuito gratuito em estações do metrô de Brasília, em 2023','Sessões com pessoas idosas, mostradas pelo g1 Bem Estar e pela TV Cultura','Versões com acessibilidade'],
-  L:[['Assistir ao case no YouTube','https://www.youtube.com/watch?v=TTQXmgQJZi8',1],['Versões com acessibilidade','https://www.youtube.com/playlist?list=PLo4kZBq1vP4pOzBHNTyXji7bZr_Ot5hfq'],['Matéria no g1','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml'],['Agência Brasília','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/']]},
- {id:'agua',t:'Água de Beber',y:2022,c:['historica'],g:'Ficção Histórica',d:'8 min',f:'360° estereoscópico',lang:'Português, inglês e espanhol',award:'Prêmio José Aparecido de Oliveira',img:'agua.jpg',
+  L:[['Assistir ao case no YouTube','https://www.youtube.com/watch?v=TTQXmgQJZi8',1],['VR.Zen para empresas','vrzen/'],['Versões com acessibilidade','https://www.youtube.com/playlist?list=PLo4kZBq1vP4pOzBHNTyXji7bZr_Ot5hfq'],['Matéria no g1','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml'],['Agência Brasília','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/']]},
+ {id:'agua',t:'Água de Beber',y:2022,c:['historica'],g:'Ficção Histórica',d:'8 min',f:'360° 3D',lang:'Português, inglês e espanhol',award:'Prêmio José Aparecido de Oliveira',img:'agua.webp',
   s:'Setembro de 1960. No Catetinho, em Brasília, Tom Jobim e Vinicius de Moraes compõem “Água de Beber”, e você está na sala com eles. Filmado no próprio Museu do Catetinho.',
   fi:['Direção: Filipe Gontijo e Henrique Siqueira','Roteiro: Filipe Gontijo','Parcerias: Sétima Cinema e Secec-DF'],
   ex:['Estreia nos 66 anos do Museu do Catetinho','1º lugar no Prêmio José Aparecido de Oliveira (Secec-DF), 2023','Ilha VR Autônoma no Museu do Catetinho desde abril de 2026'],L:[[YT,'https://www.youtube.com/watch?v=jnRGIkdv24Y',1],['Recepção do público na estreia','https://www.youtube.com/watch?v=_SenlFj4HAI']]},
- {id:'patrimonio',t:'Brasília Patrimônio Mundial',y:2021,c:['turismo'],g:'Turismo',f:'360° estereoscópico',lang:'Português, espanhol e inglês',img:'bsb2.jpg',pos:'30% 40%',
+ {id:'patrimonio',t:'Brasília Patrimônio Mundial',y:2021,c:['turismo'],g:'Turismo',f:'360° 3D',lang:'Português, espanhol e inglês',img:'bsb2.webp',pos:'30% 40%',
   s:'Brasília é Patrimônio Mundial da Unesco e um ícone da arquitetura moderna. Em formato de ensaio, o filme apresenta a história e a arquitetura da capital por meio de encontros com figuras locais.',
   fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=V-ymQBSmkK0',1]]},
- {id:'madeira',t:'Heróis do Rio Madeira',y:2019,c:['interativo','historica'],g:'Ficção interativa',d:'cerca de 10 min',f:'360° estereoscópico, versão linear e interativa',img:'madeira.jpg',pos:'52% 30%',
+ {id:'madeira',t:'Heróis do Rio Madeira',y:2019,c:['interativo','historica'],g:'Ficção interativa',d:'cerca de 10 min',f:'360° 3D, versão linear e interativa',img:'madeira.webp',pos:'52% 30%',
   s:'Na Amazônia, a enfermeira Maria Rita procura alguém para continuar o seu trabalho junto às comunidades do Rio Madeira. A história muda conforme as decisões do espectador, com quatro finais diferentes.',
   fi:['Elenco: Marcella Muniz','Realização: Caixote e Klimt, com patrocínio do Cofen'],
   ex:['Filmado na Amazônia'],L:[['Trailer no YouTube','https://www.youtube.com/watch?v=MJqKQBrawik',1],['Recepção do público','https://www.youtube.com/watch?v=pqBTqNtvhwg']]},
- {id:'local',t:'Do Local ao Virtual',y:2019,c:['turismo'],g:'Arquitetura',f:'Tour virtual 360°',img:'local.jpg',
+ {id:'local',t:'Do Local ao Virtual',y:2019,c:['turismo'],g:'Arquitetura',f:'Tour virtual 360°',img:'local.webp',
   s:'Um tour virtual por espaços de arquitetura e design de interiores de Brasília, na companhia dos autores de cada projeto: Social Lab (Bloco Arquitetos), Casa 28 (Equipe Lamas), Paróquia Sagrada Família (ArqBr) e Casa Arte Solo (Beta Martins e Cláudio Jacintho).',
-  fi:[],ex:[],L:[['Assistir à série no YouTube','https://www.youtube.com/watch?v=Uvf93IFydRs&list=PLo4kZBq1vP4rq4VAQCiAHaEcnNkTOkSWy',1]]},{id:'heroina',t:'Quando Nasce uma Heroína',y:2018,c:['historica'],g:'Ficção Histórica',d:'5 min',f:'360° estereoscópico',lang:'Português, espanhol e inglês',award:'Premiado em 3 países',img:'heroina.jpg',pos:'22% center',
+  fi:[],ex:[],L:[['Assistir à série no YouTube','https://www.youtube.com/watch?v=Uvf93IFydRs&list=PLo4kZBq1vP4rq4VAQCiAHaEcnNkTOkSWy',1]]},{id:'heroina',t:'Quando Nasce uma Heroína',y:2018,c:['historica'],g:'Ficção Histórica',d:'5 min',f:'360° 3D',lang:'Português, espanhol e inglês',award:'Premiado em 3 países',img:'heroina.webp',pos:'22% center',
   s:'1868. Levado para uma tenda médica da Guerra do Paraguai, você conhece a enfermeira voluntária Anna Nery, a primeira mulher inscrita no Livro dos Heróis da Pátria.',
   fi:['Direção: Filipe Gontijo e Henrique Siqueira','Realização: Caixote e Klimt, com patrocínio do Cofen e apoio do FAC/Secec-DF'],
   ex:['Vencedor da competição oficial no VR Fest MX 2021 (México), no SA Indie Film Fest 2019 (África do Sul) e no XRAR 2019 (Argentina)','Marché du Film, em Cannes, e Festival de Gramado','Festivais em mais de 15 países e feiras de saúde na América Latina','Estreia no principal congresso de enfermagem do país, numa réplica da tenda do filme','Ilha VR Autônoma no Panteão da Pátria desde junho de 2026'],
   L:[[YT,'https://www.youtube.com/watch?v=mDClwEa52wM',1],['Making of','https://www.youtube.com/watch?v=Y38ZmI4Vvsk'],['Depoimento sobre o filme','https://youtu.be/GGVdjsY0GlM?t=200']]},
  
- {id:'amizade',t:'Amizade 01',y:2015,c:['doc'],g:'Documentário experimental',d:'4 min',f:'360° monoscópico',img:'amizade.jpg',pos:'45% center',
+ {id:'amizade',t:'Amizade 01',y:2015,c:['doc'],g:'Documentário experimental',d:'4 min',f:'360° monoscópico',img:'amizade.webp',pos:'45% center',
   s:'Você entra num grupo real de amigas e conhece de perto a amizade entre as brasilienses Isabela Manara e Maria Clara.',fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=pCPocJuhbUY',1]]},
- {id:'roda',t:'Brasília 360: Roda Gigante',y:2015,c:['doc'],g:'Experiência pessoal',d:'3 min',f:'360° monoscópico',img:'roda.jpg',pos:'64% 75%',
+ {id:'roda',t:'Brasília 360: Roda Gigante',y:2015,c:['doc'],g:'Experiência pessoal',d:'3 min',f:'360° monoscópico',img:'roda.webp',pos:'64% 75%',
   s:'Luisa leva você para uma experiência contemplativa na roda gigante de Brasília. Um momento de calma e intimidade para desanuviar a cabeça.',fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=GgXA1gXylCc',1]]}
 ];
 
@@ -1460,7 +1500,7 @@ const list=document.getElementById('list');
 list.innerHTML=F.map(f=>{
  const watch=f.L.some(l=>l[2]);
  const inner=f.img
-  ?`<img src="img/${f.img}" alt="" width="800" height="1000" decoding="async"${f.pos?` style="object-position:${f.pos}"`:''}>`
+  ?`<img src="img/${f.img}" alt="" width="800" height="1000" loading="lazy" decoding="async"${f.pos?` style="object-position:${f.pos}"`:''}>`
   :`<span class="big" aria-hidden="true">${esc(f.t)}</span><span class="ring" aria-hidden="true"></span>`;
  if(f.site)return `<li data-c="${f.c.join(' ')}"><a class="card${f.img?'':' type'}" href="${f.site}" target="_blank" rel="noopener" aria-label="${esc(f.t)}: abrir o case no site do VR.Zen, em nova aba"><span class="cimg">${inner}</span><span class="txt"><span class="yr">${f.y}</span><h3>${esc(f.t)}</h3><span class="g">${esc(f.g)}</span><span class="ext">Ver o case ↗</span></span></a></li>`;
  return `<li data-c="${f.c.join(' ')}"><button class="card${f.img?'':' type'}" data-id="${f.id}" aria-haspopup="dialog"><span class="cimg">${inner}${!watch&&f.award?'<span class="badge">Premiado</span>':''}</span><span class="txt"><span class="yr">${f.y||'Tour virtual'}</span><h3>${esc(f.t)}</h3><span class="g">${esc(f.g)}</span></span></button></li>`;
@@ -1482,6 +1522,7 @@ function open(id){
  db.innerHTML=(f.img?`<div class="dimg"><img src="img/${f.img}" alt=""${f.pos?` style="object-position:${f.pos}"`:''}></div>`:'<div class="dimg" style="aspect-ratio:16/5"></div>')+
   `<div class="dbody"><h3 id="dtitle">${esc(f.t)}</h3><div class="meta">${meta}</div><p class="syn">${esc(f.s)}</p>${f.ctx?`<div class="ctx">${f.ctx.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:''}${links?`<div class="dlinks">${links}</div>`:''}${sec('Ficha',f.fi)}${sec('Trajetória',f.ex)}${f.credit?`<p class="credit">${esc(f.credit)}</p>`:''}</div>`;
  dlg.showModal();dlg.scrollTop=0;
+ try{history.replaceState(null,'','#filme-'+f.id)}catch(e){}
 }
 list.addEventListener('click',e=>{const b=e.target.closest('.card');if(b&&!b.href)open(b.dataset.id)});
 document.getElementById('dx').addEventListener('click',()=>dlg.close());
@@ -1570,6 +1611,14 @@ if(RM.addEventListener)RM.addEventListener('change',()=>{if(RM.matches){[heroBg,
 frame();
 
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>open(b.dataset.open)));
+
+/* endereços com #: seções e fichas de filme */
+{let H='';try{H=decodeURIComponent(location.hash.slice(1))}catch(e){}
+ const jump=el=>{if(!el)return;const go=()=>{try{el.scrollIntoView({behavior:'instant',block:'start'})}catch(e){el.scrollIntoView()}};go();addEventListener('load',()=>{go();setTimeout(go,150)})};
+ if(H.indexOf('filme-')===0){const id=H.slice(6);if(F.some(x=>x.id===id)){jump(document.getElementById('filmes'));open(id)}}
+ else if(/^[\w-]+$/.test(H))jump(document.getElementById(H));
+ dlg.addEventListener('close',()=>{if(location.hash.indexOf('#filme-')===0){try{history.replaceState(null,'',location.pathname+location.search+'#filmes')}catch(e){}}});
+}
 addEventListener('claude:export',e=>e.detail.setRows('#list',F.map(f=>({Filme:f.t,Ano:f.y||'',Gênero:f.g,Duração:f.d||'',Formato:f.f,Sinopse:f.s,Trajetória:f.ex.join('; '),Ficha:f.fi.join('; '),Links:f.L.map(l=>l[1]).join(' ')}))));
 }
 </script>
@@ -1579,7 +1628,7 @@ const cB=cb.getContext('2d'),cF=cf.getContext('2d');[cB,cF].forEach(c=>{c.imageS
 const NM=['eunice','c-darcy3','heroina','c-bsb2','abdias','c-agua4','agua','c-madeira2','vrzen','c-heroina2','c-bsb3','c-bsb4','madeira','c-agua2','amizade','c-roda2','roda','c-darcy4','local','c-amizade2','bsb','dentro'];
 const N=NM.length,CX=968,RS=740,D=3.2,YH=658,A=198,HB=190,TW=232,TH=190,GAP=8,L=TW*N,TP=2*Math.PI,PT=Math.acos(1/D),SW=2;
 const FY={'c-agua2':0,'c-agua3':.08,'c-darcy4':.1},imgs={};
-const load=n=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>{imgs[n]=im;ok()};im.onerror=no;im.src='img/'+n+'.jpg'});
+const load=n=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>{imgs[n]=im;ok()};im.onerror=no;im.src='img/t/'+n+'.webp'});
 function fit(){const w=bg.clientWidth;if(!w)return;box.style.transform='scale('+(w/1920).toFixed(4)+')'}
 let T=null;function tex(){const c=document.createElement('canvas');c.width=L;c.height=TH;const g=c.getContext('2d');g.fillStyle='#08080a';g.fillRect(0,0,L,TH);const cw=TW-GAP,ar=cw/TH;
  NM.forEach((n,i)=>{const im=imgs[n],w0=im.naturalWidth,h0=im.naturalHeight;let sx=0,sy=0,sw=w0,sh=h0;if(w0/h0>ar){sw=h0*ar;sx=(w0-sw)/2}else{sh=w0/ar;sy=(h0-sh)*(n in FY?FY[n]:.4)}g.drawImage(im,sx,sy,sw,sh,i*TW+GAP/2,0,cw,TH)});T=c}
@@ -1684,7 +1733,7 @@ addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(paint)},{passiv
    const a=links[k]||null;if(a===cur)return;
    links.forEach(l=>l.removeAttribute('aria-current'));
    cur=a;if(!a)return;a.setAttribute('aria-current','true');
-   const l=a.offsetLeft,w=a.offsetWidth;
+   const l=a.offsetLeft,w=a.offsetWidth;if(!w)return;
    if(l<ul.scrollLeft||l+w>ul.scrollLeft+ul.clientWidth)ul.scrollTo({left:l-ul.clientWidth/2+w/2,behavior:'smooth'});
   };
   let t=0;addEventListener('scroll',()=>{if(!t)t=requestAnimationFrame(()=>{t=0;pick()})},{passive:true});
@@ -1708,7 +1757,7 @@ dots.innerHTML=S.map((s,k)=>`<button type="button" aria-label="Depoimento ${k+1}
 const D=[...dots.children];
 const go=k=>{i=(k+n)%n;tr.style.transform=`translateX(${-100*i}%)`;S.forEach((s,j)=>s.setAttribute('aria-hidden',j!==i));D.forEach((d,j)=>d.setAttribute('aria-current',j===i))};
 const stop=()=>{clearInterval(tm);tm=0};
-const start=()=>{stop();if(RM.matches||hold||document.hidden)return;tm=setInterval(()=>go(i+1),6500)};
+const start=()=>{stop();if(RM.matches||hold||document.hidden)return;tm=setInterval(()=>go(i+1),8500)};
 c.querySelectorAll('.dar').forEach(b=>b.addEventListener('click',()=>{go(i+ +b.dataset.d);start()}));
 D.forEach((d,k)=>d.addEventListener('click',()=>{go(k);start()}));
 c.addEventListener('mouseenter',()=>{hold=1;stop()});c.addEventListener('mouseleave',()=>{hold=0;start()});

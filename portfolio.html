@@ -3,17 +3,18 @@
 <head>
 <script>
 (function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}
+if(location.hash.length>1)return;
 var top=function(){var d=document.documentElement,b=d.style.scrollBehavior;d.style.scrollBehavior='auto';window.scrollTo(0,0);d.scrollTop=0;if(document.body)document.body.scrollTop=0;d.style.scrollBehavior=b};
 top();document.addEventListener('DOMContentLoaded',top);
 addEventListener('load',function(){top();setTimeout(top,60);setTimeout(top,300)});
-addEventListener('pageshow',function(){top()});
-if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}})();
+addEventListener('pageshow',function(){top()});})();
 </script>
 <meta charset="utf-8">
 <title>Portfólio · Caixote Histórias Imersivas</title>
 <meta name="description" content="Filmes, séries, tours virtuais e mostras em realidade virtual da Caixote Histórias Imersivas, de 2015 a 2026.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Caixote Histórias Imersivas">
 <meta property="og:title" content="Portfólio · Caixote Histórias Imersivas">
 <meta property="og:description" content="Filmes, séries, tours virtuais e mostras em realidade virtual da Caixote Histórias Imersivas, de 2015 a 2026.">
@@ -28,8 +29,16 @@ if(location.hash){try{history.replaceState(null,'',location.pathname+location.se
 <meta name="twitter:title" content="Portfólio · Caixote Histórias Imersivas">
 <meta name="twitter:description" content="Filmes, séries, tours virtuais e mostras em realidade virtual da Caixote Histórias Imersivas, de 2015 a 2026.">
 <meta name="twitter:image" content="https://caixotexr.com/img/og.jpg">
-<meta name="claude:search" content="Portfólio da Caixote Histórias Imersivas: Filmes, séries, tours virtuais e mostras em realidade virtual da Caixote Histórias Imersivas, de 2015 a 2026.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://caixotexr.com/portfolio.html">
+<link rel="alternate" hreflang="pt-BR" href="https://caixotexr.com/portfolio.html">
+<link rel="alternate" hreflang="en" href="https://caixotexr.com/en/portfolio.html">
+<link rel="alternate" hreflang="x-default" href="https://caixotexr.com/portfolio.html">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -384,7 +393,7 @@ footer img{height:20px;width:auto;opacity:.7}
 
 /* panorama 360 */
 .r360{position:relative;height:clamp(460px,84svh,800px);overflow:hidden;isolation:isolate;display:flex;align-items:flex-end;background:#111}
-.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.jpg) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
+.r360-view{position:absolute;inset:-4% 0;z-index:-2;background:url(img/pano-roda.webp) 0 50%/auto 100% repeat-x;cursor:grab;touch-action:pan-y;user-select:none}
 .r360-view.drag{cursor:grabbing}
 .r360::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(8,8,10,0) 18%,rgba(8,8,10,0) 50%,rgba(8,8,10,.55) 78%,var(--bg) 100%),radial-gradient(120% 90% at 50% 50%,transparent 55%,rgba(8,8,10,.55) 100%)}
 .r360 .wrap{pointer-events:none;padding-bottom:clamp(30px,5vw,64px)}
@@ -994,12 +1003,22 @@ h1.disp{font-size:clamp(40px,5.6vw,80px);max-width:18ch}
 .films.pf .lead{margin-top:26px}
 .pf .chip em{font-style:normal;opacity:.6;margin-left:6px}
 .pf .dimg{background:var(--bg2)}
+
+/* ajustes dez/2026 */
+footer .flinks{display:flex;flex-wrap:wrap;gap:4px 18px}
+footer .flinks a{color:var(--mute);text-decoration:none}
+footer .flinks a:hover{color:#fff;text-decoration:underline}
+/* idioma */
+nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:40px;padding:0 11px;border:1px solid rgba(234,245,250,.28);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:border-color .2s}
+nav .lang:hover{border-color:var(--ink)}
+nav.cnav .back{margin-left:auto}nav.cnav .lang{margin-left:16px}
 </style></head>
 <body>
 <nav id="nav" class="cnav solid" aria-label="Caixote">
  <div class="wrap">
   <a class="logo" href="index.html" aria-label="Caixote Histórias Imersivas, início"><img src="img/logo.png" alt="Caixote" width="700" height="306"></a>
-  <a class="back" href="index.html">Voltar ao site</a>
+  <a class="back" href="index.html#filmes">Voltar ao site</a>
+  <a class="lang" href="en/portfolio.html" lang="en" hreflang="en" aria-label="English version">EN</a>
  </div>
 </nav>
 <main>
@@ -1021,7 +1040,7 @@ h1.disp{font-size:clamp(40px,5.6vw,80px);max-width:18ch}
  </div>
 </section>
 </main>
-<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
+<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><div class="flinks"><a href="index.html">Início</a><a href="clipping.html">Clipping</a><a href="vrzen/">VR.Zen para empresas</a><a href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">Instagram</a><a href="en/portfolio.html" lang="en" hreflang="en">English</a></div><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
 <dialog id="dlg" aria-labelledby="dtitle">
  <button class="x" id="dx" aria-label="Fechar">×</button>
  <div id="dbody"></div>
@@ -1030,73 +1049,73 @@ h1.disp{font-size:clamp(40px,5.6vw,80px);max-width:18ch}
 {
 const YT='Assistir no YouTube';
 const F=[
- {id:'dentro-de-casa',t:'Dentro de Casa',y:2026,c:['senado','doc'],g:'Documentário',d:'12 min',f:'360° 3D (6K)',img:'dentro2.jpg',pos:'center 55%',credit:'Foto: Ana Alexandrino',
+ {id:'dentro-de-casa',t:'Dentro de Casa',y:2026,c:['senado','doc'],g:'Documentário',d:'12 min',f:'360° 3D',img:'dentro2.webp',pos:'center 55%',credit:'Foto: Ana Alexandrino',
   s:'Um documentário em realidade virtual sobre violência doméstica, conduzido pela delegada Juliana Domingues, que atuou na DEAM-RJ. O filme também ouve Nilma Costa, moradora da comunidade Tavares Bastos, e coloca o espectador frente a frente com quem viveu e acolheu essa realidade.',
   fi:['Entrevistadas: Juliana Domingues e Nilma Costa','Direção: Filipe Gontijo','Direção de fotografia: Gustavo Serrate'],
   ex:['Realização: Senado Federal e Caixote Histórias Imersivas'],L:[]},
- {id:'eunice',t:'Eunice, a primeira senadora',y:2026,c:['senado','historica'],g:'Ficção Histórica',d:'9 min',f:'360° 3D (6K)',img:'eunice.jpg',pos:'center 30%',
+ {id:'eunice',t:'Eunice, a primeira senadora',y:2026,c:['senado','historica'],g:'Ficção Histórica',d:'9 min',f:'360° 3D',img:'eunice.webp',pos:'center 30%',
   s:'Congresso Nacional, 1982. De óculos, você acompanha Eunice Michiles, a primeira mulher a ocupar uma cadeira no Senado, num ambiente dominado por homens, e testemunha a força com que ela abriu caminho para outras mulheres na política.',
   fi:['Elenco: Carolina Monte Rosa (Eunice Michiles)','Direção, roteiro e edição: Filipe Gontijo'],
   ex:['Série Visita 360, exibida nas visitas ao Congresso Nacional','Realização: Senado Federal e Caixote Histórias Imersivas'],
   L:[[YT,'https://www.youtube.com/watch?v=WQ8E_lfrFnA',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles']]},
- {id:'darcy',t:'Encontro com Darcy',y:2025,c:['senado','historica'],g:'Ficção',d:'10 min',f:'360° estereoscópico',img:'darcy.jpg',pos:'center 22%',
+ {id:'darcy',t:'Encontro com Darcy',y:2025,c:['senado','historica'],g:'Ficção',d:'10 min',f:'360° 3D',img:'darcy.webp',pos:'center 22%',
   s:'Você presencia a conversa entre Darcy Ribeiro e Yandara, uma jovem indígena urbana. O encontro passa pelo Memorial dos Povos Indígenas, por uma paisagem natural e pelo Salão Negro do Congresso, e Darcy provoca Yandara a escolher entre se resignar ou se indignar.',
   fi:['Elenco: Zé Carlos Machado (Darcy Ribeiro) e Dandara Queiroz (Yandara)','Direção e roteiro: Filipe Gontijo'],
   ex:['Série Visita 360, exibida nas visitas ao Congresso Nacional','Sessões na UnB, no Pixel Show e no 59º Festival de Brasília','Realização: Senado Federal e Caixote Histórias Imersivas'],
   L:[[YT,'https://www.youtube.com/watch?v=eeyoYx6gcr8',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360']]},
-  {id:'curandeira',t:'Mukatu’hary (Curandeira)',y:2025,c:['historica'],g:'Ficção',d:'7 min',f:'360° monoscópico',img:'p-curandeira.jpg',wide:'p-curandeira-w.jpg',
+  {id:'curandeira',t:'Mukatu’hary (Curandeira)',y:2025,c:['historica'],g:'Ficção',d:'7 min',f:'360° monoscópico',img:'p-curandeira.webp',wide:'p-curandeira-w.webp',
   s:'Dentro de uma oca, o filme leva o espectador a uma aldeia indígena de paisagem milenar. A experiência convida para uma imersão na musicalidade e nos rituais ancestrais de Maputyra Guajajara, numa prática de cura.',
   fi:['Direção e roteiro: Sissa Aneleh','Curandeira: Maputyra Guajajara','Direção de fotografia: Kleber Macedo','Produção: Caixote Histórias Imersivas'],
   ex:['Gravado na Aldeia Multiétnica'],L:[]},
- {id:'abdias',t:'O Sonho de Abdias',y:2024,c:['senado','historica'],g:'Ficção',d:'8 min',f:'360° estereoscópico',img:'abdias3.jpg',pos:'center 22%',
+ {id:'abdias',t:'O Sonho de Abdias',y:2024,c:['senado','historica'],g:'Ficção',d:'8 min',f:'360° 3D',img:'abdias3.webp',pos:'center 22%',
   s:'Uma estudante em visita ao Senado vive um encontro mágico com Abdias Nascimento, ativista e escritor que dedicou a vida à defesa dos direitos da população negra no Brasil.',
   fi:['Elenco: Rocco Pitanga (Abdias Nascimento)','Direção e roteiro: Filipe Gontijo'],
   ex:['Filmado no Plenário do Senado','Primeiro filme da série Visita 360, no Programa de Visitação ao Congresso Nacional'],
   L:[[YT,'https://www.youtube.com/watch?v=xIwZVQ78lUA',1],['Matéria do Senado','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual']]},
- {id:'vrzen',t:'VR.Zen: de volta à casa interior',y:2023,c:['bem'],g:'Bem-estar',d:'9 episódios de até 10 min',f:'360° estereoscópico',img:'vrzen.jpg',pos:'28% center',
+ {id:'vrzen',t:'VR.Zen: de volta à casa interior',y:2023,c:['bem'],g:'Bem-estar',d:'9 episódios de até 10 min',f:'360° 3D',img:'vrzen.webp',pos:'28% center',
   s:'Uma pausa no meio da cidade. O VR.Zen leva o público a paisagens paradisíacas em 360°, com a voz de nove pensadores brasileiros dedicados ao autoconhecimento, à espiritualidade e ao bem viver.',
-  ctx:['Cada episódio é um convite para desacelerar e voltar para dentro de si. Os pensadores que conduzem a temporada são Fabrício Carpinejar, Monja Coen, Carolina Young, Cláudio Thebas, Waldemar Falcão, Caio Fábio, Ana Cláudia Quintana, Gabriela Casellato e Roberto Crema.','Em 2023 o projeto virou um circuito itinerante e gratuito: as sessões foram montadas em estações do metrô de Brasília, no caminho de quem volta do trabalho. Depois, o VR.Zen chegou a grupos de pessoas idosas, em sessões mostradas pelo g1 e pela TV Cultura.'],
+  ctx:['Cada episódio é um convite para desacelerar e voltar para dentro de si. Os pensadores que conduzem a temporada são Fabrício Carpinejar, Monja Coen, Carolina Young, Cláudio Thebas, Waldemar Falcão, Caio Fábio, Ana Claudia Quintana Arantes, Gabriela Casellato e Roberto Crema.','Em 2023 o projeto virou um circuito itinerante e gratuito: as sessões foram montadas em estações do metrô de Brasília, no caminho de quem volta do trabalho. Depois, o VR.Zen chegou a grupos de pessoas idosas, em sessões mostradas pelo g1 e pela TV Cultura.'],
   fi:[],
   ex:['Circuito gratuito em estações do metrô de Brasília, em 2023','Sessões com pessoas idosas, mostradas pelo g1 Bem Estar e pela TV Cultura','Versões com acessibilidade'],
-  L:[['Assistir ao case no YouTube','https://www.youtube.com/watch?v=TTQXmgQJZi8',1],['Versões com acessibilidade','https://www.youtube.com/playlist?list=PLo4kZBq1vP4pOzBHNTyXji7bZr_Ot5hfq'],['Matéria no g1','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml'],['Agência Brasília','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/']]},
-  {id:'mostra',t:'Mostra de Realidade Virtual Brasiliense',y:2023,c:['mostra'],g:'Mostra de cinema',d:'12 experiências',img:'p-mostra.jpg',wide:'p-mostra-w.jpg',wpos:'50% 30%',
+  L:[['Assistir ao case no YouTube','https://www.youtube.com/watch?v=TTQXmgQJZi8',1],['VR.Zen para empresas','vrzen/'],['Versões com acessibilidade','https://www.youtube.com/playlist?list=PLo4kZBq1vP4pOzBHNTyXji7bZr_Ot5hfq'],['Matéria no g1','https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2024/02/29/realidade-virtual-leva-idosos-a-cenarios-exuberantes-com-narracao-de-autores-conhecidos.ghtml'],['Agência Brasília','https://agenciabrasilia.df.gov.br/2023/11/18/projeto-leva-realidade-virtual-a-estacoes-do-metro-df/']]},
+  {id:'mostra',t:'Mostra de Realidade Virtual Brasiliense',y:2023,c:['mostra'],g:'Mostra de cinema',d:'12 experiências',img:'p-mostra.webp',wide:'p-mostra-w.webp',wpos:'50% 30%',
   s:'Doze experiências em realidade virtual de realizadores de Brasília, reunidas em quatro dias de sessões abertas ao público no Panteão da Pátria, na Praça dos Três Poderes.',
   fi:[],ex:['Panteão da Pátria, de 23 a 26 de março de 2023'],
   L:[['Reportagem da TV Câmara Distrital','https://www.youtube.com/watch?v=pvD6THJPJ1k',1],['Agência Brasília','https://www.agenciabrasilia.df.gov.br/2023/03/25/panteao-exibe-filmes-em-realidade-virtual/']]},
- {id:'agua',t:'Água de Beber',y:2022,c:['historica'],g:'Ficção Histórica',d:'8 min',f:'360° estereoscópico',lang:'Português, inglês e espanhol',award:'Prêmio José Aparecido de Oliveira',img:'agua.jpg',
+ {id:'agua',t:'Água de Beber',y:2022,c:['historica'],g:'Ficção Histórica',d:'8 min',f:'360° 3D',lang:'Português, inglês e espanhol',award:'Prêmio José Aparecido de Oliveira',img:'agua.webp',
   s:'Setembro de 1960. No Catetinho, em Brasília, Tom Jobim e Vinicius de Moraes compõem “Água de Beber”, e você está na sala com eles. Filmado no próprio Museu do Catetinho.',
   fi:['Direção: Filipe Gontijo e Henrique Siqueira','Roteiro: Filipe Gontijo','Parcerias: Sétima Cinema e Secec-DF'],
   ex:['Estreia nos 66 anos do Museu do Catetinho','1º lugar no Prêmio José Aparecido de Oliveira (Secec-DF), 2023','Ilha VR Autônoma no Museu do Catetinho desde abril de 2026'],L:[[YT,'https://www.youtube.com/watch?v=jnRGIkdv24Y',1],['Recepção do público na estreia','https://www.youtube.com/watch?v=_SenlFj4HAI']]},
-  {id:'zoo',t:'Tour virtual do Zoológico de Brasília',y:2022,c:['interativo','turismo'],g:'Tour virtual interativo',f:'Fotos em 360°',img:'p-zoo.jpg',wide:'p-zoo-w.jpg',
+  {id:'zoo',t:'Tour virtual do Zoológico de Brasília',y:2022,c:['interativo','turismo'],g:'Tour virtual interativo',f:'Fotos em 360°',img:'p-zoo.webp',wide:'p-zoo-w.webp',
   s:'O zoológico inteiro para visitar pela internet. A partir do mapa do parque, o visitante passeia por fotos em 360° ligadas entre si e abre textos e imagens sobre os bichos.',
   fi:['Realização: Sema-DF, Fundação Jardim Zoológico de Brasília e CITinova'],ex:['Lançado na Semana do Meio Ambiente'],
   L:[['Fazer o tour','https://app.lapentor.com/sphere/zoologico-de-brasilia',1]]},
- {id:'patrimonio',t:'Brasília Patrimônio Mundial',y:2021,c:['turismo'],g:'Turismo',f:'360° estereoscópico',lang:'Português, espanhol e inglês',img:'bsb2.jpg',pos:'30% 40%',
+ {id:'patrimonio',t:'Brasília Patrimônio Mundial',y:2021,c:['turismo'],g:'Turismo',f:'360° 3D',lang:'Português, espanhol e inglês',img:'bsb2.webp',pos:'30% 40%',
   s:'Brasília é Patrimônio Mundial da Unesco e um ícone da arquitetura moderna. Em formato de ensaio, o filme apresenta a história e a arquitetura da capital por meio de encontros com figuras locais.',
   fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=V-ymQBSmkK0',1]]},
-  {id:'aereo',t:'Tour aéreo de Brasília',y:2020,c:['turismo'],g:'Turismo',f:'Vídeo em 360°',img:'p-aereo.jpg',wide:'p-aereo-w.jpg',wpos:'50% 45%',
+  {id:'aereo',t:'Tour aéreo de Brasília',y:2020,c:['turismo'],g:'Turismo',f:'Vídeo em 360°',img:'p-aereo.webp',wide:'p-aereo-w.webp',wpos:'50% 45%',
   s:'Um voo panorâmico em 360° pelos atrativos da capital: águas minerais, cachoeiras, esportes no lago, templos e arquitetura.',
   fi:['Realização: vídeo feito para o Ministério do Turismo'],ex:[],L:[]},
- {id:'madeira',t:'Heróis do Rio Madeira',y:2019,c:['interativo','historica'],g:'Ficção interativa',d:'cerca de 10 min',f:'360° estereoscópico, versão linear e interativa',img:'madeira.jpg',pos:'52% 30%',
+ {id:'madeira',t:'Heróis do Rio Madeira',y:2019,c:['interativo','historica'],g:'Ficção interativa',d:'cerca de 10 min',f:'360° 3D, versão linear e interativa',img:'madeira.webp',pos:'52% 30%',
   s:'Na Amazônia, a enfermeira Maria Rita procura alguém para continuar o seu trabalho junto às comunidades do Rio Madeira. A história muda conforme as decisões do espectador, com quatro finais diferentes.',
   fi:['Elenco: Marcella Muniz','Realização: Caixote e Klimt, com patrocínio do Cofen'],
   ex:['Filmado na Amazônia'],L:[['Trailer no YouTube','https://www.youtube.com/watch?v=MJqKQBrawik',1],['Recepção do público','https://www.youtube.com/watch?v=pqBTqNtvhwg']]},
- {id:'local',t:'Do Local ao Virtual',y:2019,c:['turismo'],g:'Arquitetura',f:'Tour virtual 360°',img:'local.jpg',
+ {id:'local',t:'Do Local ao Virtual',y:2019,c:['turismo'],g:'Arquitetura',f:'Tour virtual 360°',img:'local.webp',
   s:'Um tour virtual por espaços de arquitetura e design de interiores de Brasília, na companhia dos autores de cada projeto: Social Lab (Bloco Arquitetos), Casa 28 (Equipe Lamas), Paróquia Sagrada Família (ArqBr) e Casa Arte Solo (Beta Martins e Cláudio Jacintho).',
   fi:[],ex:[],L:[['Assistir à série no YouTube','https://www.youtube.com/watch?v=Uvf93IFydRs&list=PLo4kZBq1vP4rq4VAQCiAHaEcnNkTOkSWy',1]]},
- {id:'holanda',t:'Experiências Brasil-Holanda',y:'2018 e 2019',c:['mostra','doc'],g:'Experiências coletivas',f:'Realidade virtual',img:'p-holanda.jpg',wide:'p-holanda-w.jpg',
+ {id:'holanda',t:'Experiências Brasil-Holanda',y:'2018 e 2019',c:['mostra','doc'],g:'Experiências coletivas',f:'Realidade virtual',img:'p-holanda.webp',wide:'p-holanda-w.webp',
   s:'Duas obras que uniram realizadores dos dois países no Festival Curta Brasília. “VR Brasil-Holanda, uma viagem retrofuturista” liga Brasília a Amsterdã, e “Políticas da Natureza” trata da água.',
   fi:['VR Brasil-Holanda: direção coletiva de Ana Arruda, Filipe Gontijo, Henrique Siqueira, Ricardo Laganaro e Steye Hallema'],
   ex:['Festival Curta Brasília, com apoio da Embaixada dos Países Baixos'],L:[]},
- {id:'heroina',t:'Quando Nasce uma Heroína',y:2018,c:['historica'],g:'Ficção Histórica',d:'5 min',f:'360° estereoscópico',lang:'Português, espanhol e inglês',award:'Premiado em 3 países',img:'heroina.jpg',pos:'22% center',
+ {id:'heroina',t:'Quando Nasce uma Heroína',y:2018,c:['historica'],g:'Ficção Histórica',d:'5 min',f:'360° 3D',lang:'Português, espanhol e inglês',award:'Premiado em 3 países',img:'heroina.webp',pos:'22% center',
   s:'1868. Levado para uma tenda médica da Guerra do Paraguai, você conhece a enfermeira voluntária Anna Nery, a primeira mulher inscrita no Livro dos Heróis da Pátria.',
   fi:['Direção: Filipe Gontijo e Henrique Siqueira','Realização: Caixote e Klimt, com patrocínio do Cofen e apoio do FAC/Secec-DF'],
   ex:['Vencedor da competição oficial no VR Fest MX 2021 (México), no SA Indie Film Fest 2019 (África do Sul) e no XRAR 2019 (Argentina)','Marché du Film, em Cannes, e Festival de Gramado','Festivais em mais de 15 países e feiras de saúde na América Latina','Estreia no principal congresso de enfermagem do país, numa réplica da tenda do filme','Ilha VR Autônoma no Panteão da Pátria desde junho de 2026'],
   L:[[YT,'https://www.youtube.com/watch?v=mDClwEa52wM',1],['Making of','https://www.youtube.com/watch?v=Y38ZmI4Vvsk'],['Depoimento sobre o filme','https://youtu.be/GGVdjsY0GlM?t=200']]},
  
- {id:'amizade',t:'Amizade 01',y:2015,c:['doc'],g:'Documentário experimental',d:'4 min',f:'360° monoscópico',img:'amizade.jpg',pos:'45% center',
+ {id:'amizade',t:'Amizade 01',y:2015,c:['doc'],g:'Documentário experimental',d:'4 min',f:'360° monoscópico',img:'amizade.webp',pos:'45% center',
   s:'Você entra num grupo real de amigas e conhece de perto a amizade entre as brasilienses Isabela Manara e Maria Clara.',fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=pCPocJuhbUY',1]]},
- {id:'roda',t:'Brasília 360: Roda Gigante',y:2015,c:['doc'],g:'Experiência pessoal',d:'3 min',f:'360° monoscópico',img:'roda.jpg',pos:'64% 75%',
+ {id:'roda',t:'Brasília 360: Roda Gigante',y:2015,c:['doc'],g:'Experiência pessoal',d:'3 min',f:'360° monoscópico',img:'roda.webp',pos:'64% 75%',
   s:'Luisa leva você para uma experiência contemplativa na roda gigante de Brasília. Um momento de calma e intimidade para desanuviar a cabeça.',fi:[],ex:[],L:[[YT,'https://www.youtube.com/watch?v=GgXA1gXylCc',1]]}
 ];
 
@@ -1110,7 +1129,7 @@ const list=document.getElementById('list');
 list.innerHTML=F.map(f=>{
  const watch=f.L.some(l=>l[2]);
  const inner=f.img
-  ?`<img src="img/${f.img}" alt="" width="800" height="1000" decoding="async"${f.pos?` style="object-position:${f.pos}"`:''}>`
+  ?`<img src="img/${f.img}" alt="" width="800" height="1000" loading="lazy" decoding="async"${f.pos?` style="object-position:${f.pos}"`:''}>`
   :`<span class="big" aria-hidden="true">${esc(f.t)}</span><span class="ring" aria-hidden="true"></span>`;
  if(f.site)return `<li data-c="${f.c.join(' ')}"><a class="card${f.img?'':' type'}" href="${f.site}" target="_blank" rel="noopener" aria-label="${esc(f.t)}: abrir o case no site do VR.Zen, em nova aba"><span class="cimg">${inner}</span><span class="txt"><span class="yr">${f.y}</span><h3>${esc(f.t)}</h3><span class="g">${esc(f.g)}</span><span class="ext">Ver o case ↗</span></span></a></li>`;
  return `<li data-c="${f.c.join(' ')}"><button class="card${f.img?'':' type'}" data-id="${f.id}" aria-haspopup="dialog"><span class="cimg">${inner}${!watch&&f.award?'<span class="badge">Premiado</span>':''}</span><span class="txt"><span class="yr">${f.y}</span><h3>${esc(f.t)}</h3><span class="g">${esc(f.g)}</span></span></button></li>`;
@@ -1132,10 +1151,17 @@ function open(id){
  db.innerHTML=(f.img?`<div class="dimg"><img src="img/${f.wide||f.img}" alt=""${(f.wide?f.wpos:f.pos)?` style="object-position:${f.wide?f.wpos:f.pos}"`:''}></div>`:'<div class="dimg" style="aspect-ratio:16/5"></div>')+
   `<div class="dbody"><h3 id="dtitle">${esc(f.t)}</h3><div class="meta">${meta}</div><p class="syn">${esc(f.s)}</p>${f.ctx?`<div class="ctx">${f.ctx.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:''}${links?`<div class="dlinks">${links}</div>`:''}${sec('Ficha',f.fi)}${sec('Trajetória',f.ex)}${f.credit?`<p class="credit">${esc(f.credit)}</p>`:''}</div>`;
  dlg.showModal();dlg.scrollTop=0;
+ try{history.replaceState(null,'','#filme-'+f.id)}catch(e){}
 }
 list.addEventListener('click',e=>{const b=e.target.closest('.card');if(b&&!b.href)open(b.dataset.id)});
 document.getElementById('dx').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+
+/* endereço próprio de cada ficha */
+{let H='';try{H=decodeURIComponent(location.hash.slice(1))}catch(e){}
+ if(H.indexOf('filme-')===0&&F.some(x=>x.id===H.slice(6)))open(H.slice(6));
+ dlg.addEventListener('close',()=>{if(location.hash.indexOf('#filme-')===0){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}});
+}
 document.querySelectorAll('.chip').forEach(b=>{const k=b.dataset.f;b.insertAdjacentHTML('beforeend',`<em>${k==='all'?F.length:F.filter(f=>f.c.includes(k)).length}</em>`)});
 }
 </script>

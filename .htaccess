@@ -1,0 +1,8 @@
+# Caixote: página de erro própria e endereço único (sem www)
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.caixotexr\.com$ [NC]
+RewriteRule ^(.*)$ https://caixotexr.com/$1 [R=301,L]
+</IfModule>
