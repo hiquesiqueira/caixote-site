@@ -1383,7 +1383,7 @@ function open(id){
  const links=f.L.map(l=>`<a class="btn ${l[2]?'solid':'ghost'}" href="${l[1]}" target="_blank" rel="noopener">${l[2]?play:''}${esc(l[0])}</a>`).join('');
  db.innerHTML=(f.img?`<div class="dimg"><img src="../img/${f.img}" alt=""${f.pos?` style="object-position:${f.pos}"`:''}></div>`:'<div class="dimg" style="aspect-ratio:16/5"></div>')+
   `<div class="dbody"><h3 id="dtitle">${esc(f.t)}</h3><div class="meta">${meta}</div><p class="syn">${esc(f.s)}</p>${f.ctx?`<div class="ctx">${f.ctx.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:''}${links?`<div class="dlinks">${links}</div>`:''}${sec('Credits',f.fi)}${sec('Journey',f.ex)}${f.credit?`<p class="credit">${esc(f.credit)}</p>`:''}</div>`;
- dlg.showModal();dlg.scrollTop=0;
+ if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
  try{history.replaceState(null,'','#filme-'+f.id)}catch(e){}
 }
 list.addEventListener('click',e=>{const b=e.target.closest('.card');if(b&&!b.href)open(b.dataset.id)});
@@ -1479,6 +1479,9 @@ document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',(
  const jump=el=>{if(!el)return;const go=()=>{try{el.scrollIntoView({behavior:'instant',block:'start'})}catch(e){el.scrollIntoView()}};go();addEventListener('load',()=>{go();setTimeout(go,150)})};
  if(H.indexOf('filme-')===0){const id=H.slice(6);if(F.some(x=>x.id===id)){jump(document.getElementById('filmes'));open(id)}}
  else if(/^[\w-]+$/.test(H))jump(document.getElementById(H));
+ addEventListener('hashchange',()=>{let N='';try{N=decodeURIComponent(location.hash.slice(1))}catch(e){}
+  if(N.indexOf('filme-')===0){const id=N.slice(6);if(F.some(x=>x.id===id)){if(!dlg.open){const el=document.getElementById('filmes');try{el.scrollIntoView({behavior:'instant',block:'start'})}catch(e){el.scrollIntoView()}}open(id)}}
+  else if(dlg.open)dlg.close()});
  dlg.addEventListener('close',()=>{if(location.hash.indexOf('#filme-')===0){try{history.replaceState(null,'',location.pathname+location.search+'#filmes')}catch(e){}}});
 }
 addEventListener('claude:export',e=>e.detail.setRows('#list',F.map(f=>({Film:f.t,Year:f.y||'',Genre:f.g,Length:f.d||'',Format:f.f,Synopsis:f.s,Journey:f.ex.join('; '),Credits:f.fi.join('; '),Links:f.L.map(l=>l[1]).join(' ')}))));
