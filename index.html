@@ -15,6 +15,7 @@ addEventListener('pageshow',function(){top()});})();
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
 <meta property="og:site_name" content="Caixote Histórias Imersivas">
 <meta property="og:title" content="Caixote Histórias Imersivas · Cinema em realidade virtual em Brasília">
 <meta property="og:description" content="Estúdio de cinema em realidade virtual de Brasília. Desde 2015, colocamos o público dentro da história.">
@@ -33,6 +34,7 @@ addEventListener('pageshow',function(){top()});})();
 <link rel="canonical" href="https://caixotexr.com/">
 <link rel="alternate" hreflang="pt-BR" href="https://caixotexr.com/">
 <link rel="alternate" hreflang="en" href="https://caixotexr.com/en/">
+<link rel="alternate" hreflang="es" href="https://caixotexr.com/es/">
 <link rel="alternate" hreflang="x-default" href="https://caixotexr.com/">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -1015,8 +1017,10 @@ footer .flinks a:hover{color:#fff;text-decoration:underline}
 @media (min-width:901px){.hero .frame{width:min(var(--w),calc(100% - 48px),max(620px,calc((100svh - 380px)*16/9)))}}
 @media (max-width:520px){.hero .hlogo{width:min(42vw,170px)}.hero h1{font-size:clamp(38px,11.4vw,56px)}}
 /* idioma */
-nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:40px;padding:0 11px;border:1px solid rgba(234,245,250,.28);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:border-color .2s}
+nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:30px;min-width:36px;padding:0 9px;border:1px solid rgba(234,245,250,.28);border-radius:999px;color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.02em;text-decoration:none;transition:border-color .2s}
 nav .lang:hover{border-color:var(--ink)}
+nav .langs{flex:none;display:inline-flex;align-items:center;gap:6px}
+@media (max-width:430px){nav .wrap{gap:10px}nav .langs{gap:4px}nav .lang{min-width:32px;padding:0 7px}}
 </style>
 </head>
 <body>
@@ -1037,7 +1041,7 @@ nav .lang:hover{border-color:var(--ink)}
    <li class="lc"><a href="#contato">Contato</a></li>
   </ul>
   <a class="navc" href="#contato">Contato</a>
-  <a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a>
+  <span class="langs"><a class="lang" href="en/" lang="en" hreflang="en" aria-label="English version">EN</a><a class="lang" href="es/" lang="es" hreflang="es" aria-label="Versión en español">ES</a></span>
  </div>
 </nav>
 
@@ -1284,7 +1288,7 @@ nav .lang:hover{border-color:var(--ink)}
  </div>
 </section>
 
-<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><div class="flinks"><a href="portfolio.html">Portfólio</a><a href="clipping.html">Clipping</a><a href="vrzen/">VR.Zen para empresas</a><a href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">Instagram</a><a href="en/" lang="en" hreflang="en">English</a></div><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
+<footer><div class="wrap"><img src="img/logo.png" alt="Caixote" width="700" height="306"><div class="flinks"><a href="portfolio.html">Portfólio</a><a href="clipping.html">Clipping</a><a href="vrzen/">VR.Zen para empresas</a><a href="https://www.instagram.com/caixotexr/" target="_blank" rel="noopener">Instagram</a><a href="en/" lang="en" hreflang="en">English</a><a href="es/" lang="es" hreflang="es">Español</a></div><span>Caixote Histórias Imersivas, Brasília. Imagens do acervo da Caixote.</span></div></footer>
 
 <dialog id="dlg" aria-labelledby="dtitle">
  <button class="x" id="dx" aria-label="Fechar">×</button>
