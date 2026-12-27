@@ -1454,7 +1454,7 @@ function frame(){
   const d=(box.top+box.height/2-vh/2)/vh;
   im.style.setProperty('--py',(d*-60).toFixed(1)+'px');
  });
- if(pano){
+ if(pano&&panoImg){
   const r=pano.getBoundingClientRect();
   if(inView(r)){
    const t=Math.min(Math.max((vh-r.top)/(vh+r.height),0),1);
