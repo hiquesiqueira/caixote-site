@@ -1021,6 +1021,9 @@ nav .lang{flex:none;display:inline-flex;align-items:center;justify-content:cente
 nav .lang:hover{border-color:var(--ink)}
 nav .langs{flex:none;display:inline-flex;align-items:center;gap:6px}
 @media (max-width:430px){nav .wrap{gap:10px}nav .langs{gap:4px}nav .lang{min-width:32px;padding:0 7px}}
+/* assinatura depois da imagem de abertura */
+.hero .wrap.after p.assin{max-width:none;margin:0 auto;color:var(--ink);font-size:clamp(30px,4.2vw,56px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
+.hero .wrap.after p.assin+p{margin-top:clamp(12px,1.6vw,20px)}
 </style>
 </head>
 <body>
@@ -1054,6 +1057,7 @@ nav .langs{flex:none;display:inline-flex;align-items:center;gap:6px}
  <div class="frame"><div class="bg" data-hero><img src="../img/hero.webp" fetchpriority="high" alt="Joven con gafas de realidad virtual rodeado por un carrusel de escenas de las películas de Caixote" width="1920" height="1080"><div class="h3d" aria-hidden="true"><div class="h3i"><canvas class="cb" width="1920" height="1080"></canvas><img class="hp" src="../img/hero-person.webp" alt="" width="1581" height="1035"><canvas class="cf" width="1920" height="1080"></canvas></div></div></div></div>
  </div>
  <div class="wrap after">
+  <p class="assin">Entra en la historia</p>
   <p>Caixote Histórias Imersivas es un estudio de cine en realidad virtual de Brasilia, Brasil. Desde 2015, ponemos al público dentro de la historia.</p>
  </div>
 </header>
