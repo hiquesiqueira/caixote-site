@@ -1024,6 +1024,10 @@ nav .langs{flex:none;display:inline-flex;align-items:center;gap:6px}
 /* assinatura depois da imagem de abertura */
 .hero .wrap.after p.assin{max-width:none;margin:0 auto;color:var(--ink);font-size:clamp(30px,4.2vw,56px);font-weight:700;letter-spacing:-.035em;line-height:1.05}
 .hero .wrap.after p.assin+p{margin-top:clamp(12px,1.6vw,20px)}
+/* filme em exibição */
+.dlinks{align-items:center}
+.dlinks .now{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 18px;border-radius:999px;background:var(--bg3);color:var(--ink);font-size:17px;font-weight:500;letter-spacing:-.01em;line-height:1.25}
+.dlinks .now::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#18b4e2}
 </style>
 </head>
 <body>
@@ -1311,17 +1315,17 @@ const F=[
   s:'Congreso Nacional de Brasil, 1982. Con las gafas puestas, acompañas a Eunice Michiles, la primera mujer en ocupar un escaño en el Senado, en un ambiente dominado por hombres, y eres testigo de la fuerza con la que abrió camino para otras mujeres en la política.',
   fi:['Elenco: Carolina Monte Rosa (Eunice Michiles)','Dirección, guion y edición: Filipe Gontijo'],
   ex:['Serie Visita 360, exhibida en las visitas al Congreso Nacional de Brasil','Realización: Senado Federal de Brasil y Caixote Histórias Imersivas'],
-  L:[[YT,'https://www.youtube.com/watch?v=WQ8E_lfrFnA',1],['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles']]},
+  now:'En exhibición en Visita 360, del Senado Federal de Brasil',L:[['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-resgata-pioneirismo-feminino-com-filme-imersivo-em-realidade-virtual-sobre-eunice-michiles']]},
  {id:'darcy',t:'Encuentro con Darcy',ot:'Encontro com Darcy',y:2025,c:['senado','historica'],g:'Ficción',d:'10 min',f:'360° 3D',img:'darcy.webp',pos:'center 22%',
   s:'Presencias la conversación entre el antropólogo y senador brasileño Darcy Ribeiro y Yandara, una joven indígena urbana. El encuentro pasa por el Memorial dos Povos Indígenas, por un paisaje natural y por el Salón Negro del Congreso, y Darcy desafía a Yandara a elegir entre resignarse o indignarse.',
   fi:['Elenco: Zé Carlos Machado (Darcy Ribeiro) y Dandara Queiroz (Yandara)','Dirección y guion: Filipe Gontijo'],
   ex:['Serie Visita 360, exhibida en las visitas al Congreso Nacional de Brasil','Funciones en la Universidad de Brasilia, en el Pixel Show y en el 59º Festival de Brasilia','Realización: Senado Federal de Brasil y Caixote Histórias Imersivas'],
-  L:[['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360']]},
+  now:'En exhibición en Visita 360, del Senado Federal de Brasil',L:[['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/senado-apresenta-encontro-com-darcy-filme-em-realidade-virtual-do-projeto-visite-360']]},
  {id:'abdias',t:'El sueño de Abdias',ot:'O Sonho de Abdias',y:2024,c:['senado','historica'],g:'Ficción',d:'8 min',f:'360° 3D',img:'abdias3.webp',pos:'center 22%',
   s:'Una estudiante de visita en el Senado vive un encuentro mágico con Abdias Nascimento, activista y escritor que dedicó su vida a la defensa de los derechos de la población negra en Brasil.',
   fi:['Elenco: Rocco Pitanga (Abdias Nascimento)','Dirección y guion: Filipe Gontijo'],
   ex:['Filmada en el Plenario del Senado','Primera película de la serie Visita 360, en el Programa de Visitas al Congreso Nacional de Brasil'],
-  L:[[YT,'https://www.youtube.com/watch?v=xIwZVQ78lUA',1],['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual']]},
+  now:'En exhibición en Visita 360, del Senado Federal de Brasil',L:[['Artículo del Senado, en portugués','https://www12.senado.leg.br/assessoria-de-imprensa/releases/programa-de-visitacao-do-senado-incorpora-filme-de-realidade-virtual']]},
  {id:'vrzen',t:'VR.Zen: de vuelta a la casa interior',ot:'VR.Zen: de volta à casa interior',y:2023,c:['bem'],g:'Bienestar',d:'9 episodios de hasta 10 min',f:'360° 3D',img:'vrzen.webp',pos:'28% center',
   s:'Una pausa en medio de la ciudad. VR.Zen lleva al público a paisajes paradisíacos en 360°, con la voz de nueve pensadores brasileños dedicados al autoconocimiento, la espiritualidad y el buen vivir.',
   ctx:['Cada episodio es una invitación a desacelerar y volver hacia adentro. Los pensadores que conducen la temporada son Fabrício Carpinejar, Monja Coen, Carolina Young, Cláudio Thebas, Waldemar Falcão, Caio Fábio, Ana Claudia Quintana Arantes, Gabriela Casellato y Roberto Crema.','En 2023 el proyecto se convirtió en un circuito itinerante y gratuito: las funciones se montaron en estaciones del metro de Brasilia, en el camino de quienes vuelven del trabajo. Después, VR.Zen llegó a grupos de personas mayores, en sesiones mostradas por g1 y por TV Cultura.'],
@@ -1390,7 +1394,7 @@ function open(id){
  const meta=[f.ot&&'“'+f.ot+'”',f.y,f.g,f.d,f.f,f.lang].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('');
  const links=f.L.map(l=>`<a class="btn ${l[2]?'solid':'ghost'}" href="${l[1]}" target="_blank" rel="noopener">${l[2]?play:''}${esc(l[0])}</a>`).join('');
  db.innerHTML=(f.img?`<div class="dimg"><img src="../img/${f.img}" alt=""${f.pos?` style="object-position:${f.pos}"`:''}></div>`:'<div class="dimg" style="aspect-ratio:16/5"></div>')+
-  `<div class="dbody"><h3 id="dtitle">${esc(f.t)}</h3><div class="meta">${meta}</div><p class="syn">${esc(f.s)}</p>${f.ctx?`<div class="ctx">${f.ctx.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:''}${links?`<div class="dlinks">${links}</div>`:''}${sec('Ficha',f.fi)}${sec('Trayectoria',f.ex)}${f.credit?`<p class="credit">${esc(f.credit)}</p>`:''}</div>`;
+  `<div class="dbody"><h3 id="dtitle">${esc(f.t)}</h3><div class="meta">${meta}</div><p class="syn">${esc(f.s)}</p>${f.ctx?`<div class="ctx">${f.ctx.map(x=>`<p>${esc(x)}</p>`).join('')}</div>`:''}${(f.now||links)?`<div class="dlinks">${f.now?`<span class="now">${esc(f.now)}</span>`:''}${links}</div>`:''}${sec('Ficha',f.fi)}${sec('Trayectoria',f.ex)}${f.credit?`<p class="credit">${esc(f.credit)}</p>`:''}</div>`;
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
  try{history.replaceState(null,'','#filme-'+f.id)}catch(e){}
 }
